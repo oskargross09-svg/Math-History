@@ -1,0 +1,248 @@
+{
+ "slug": "fermat-randnotiz",
+ "date": "2026-11-29",
+ "thema": "Fermats Randnotiz: „Der Rand ist zu schmal“",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Wie kann eine Randnotiz über 350 Jahre lang Ärger machen?",
+   "en": "How did one margin note cause over 350 years of trouble?"
+  },
+  {
+   "id": "ort",
+   "de": "Toulouse, in den 1630er-Jahren. Pierre de Fermat ist Jurist. Mathe ist sein Hobby.",
+   "en": "Toulouse, in the 1630s. Pierre de Fermat is a lawyer. Math is his hobby."
+  },
+  {
+   "id": "buch",
+   "de": "Er liest die Arithmetica des alten Griechen Diophant.",
+   "en": "He's reading Arithmetica, by the ancient Greek Diophantus."
+  },
+  {
+   "id": "quadrat",
+   "de": "Eine Aufgabe: ein Quadrat als Summe zweier Quadrate. Etwa drei hoch zwei plus vier hoch zwei gleich fünf hoch zwei.",
+   "en": "One problem: split a square into two squares. Like three squared plus four squared equals five squared."
+  },
+  {
+   "id": "notiz",
+   "de": "Fermat kritzelt an den Rand: Mit Kubikzahlen oder höheren Potenzen geht das nie!",
+   "en": "Fermat scribbles in the margin: with cubes or higher powers, it's impossible!"
+  },
+  {
+   "id": "rand",
+   "de": "Dazu: Ich habe einen wahrhaft wunderbaren Beweis. Aber der Rand ist zu schmal.",
+   "en": "He adds: I have a truly marvelous proof. But this margin is too narrow to contain it."
+  },
+  {
+   "id": "sohn",
+   "de": "Nach seinem Tod veröffentlicht sein Sohn Samuel 1670 die Notizen.",
+   "en": "After his death, his son Samuel publishes the notes in 1670."
+  },
+  {
+   "id": "jagd",
+   "de": "Generationen von Mathematikern suchen den Beweis. Keiner findet ihn.",
+   "en": "Generations of mathematicians hunt for that proof. No one finds it."
+  },
+  {
+   "id": "wiles",
+   "de": "Erst 1994 gelingt es Andrew Wiles – mit ganz neuer Mathematik.",
+   "en": "Only in 1994 does Andrew Wiles crack it – with brand-new mathematics."
+  },
+  {
+   "id": "funfact",
+   "de": "Übrigens: Sein Beweis hat über hundert Seiten. Kein Rand hätte gereicht.",
+   "en": "Fun fact: his proof runs over a hundred pages. No margin could ever hold that."
+  }
+ ],
+ "say": {
+  "de": {
+   "1630er-Jahren": "sechzehnhundertdreißiger Jahren",
+   "1670": "sechzehnhundertsiebzig",
+   "1994": "neunzehnhundertvierundneunzig",
+   "350": "dreihundertfünfzig",
+   "Toulouse": "Tuluhs",
+   "Pierre de Fermat": "Pjär de Fermah",
+   "Fermat": "Fermah",
+   "Arithmetica": "Arithmetika",
+   "Andrew Wiles": "Ändru Weils"
+  },
+  "en": {
+   "1630s": "sixteen-thirties",
+   "1670": "sixteen seventy",
+   "1994": "nineteen ninety-four",
+   "350": "three hundred and fifty",
+   "Fermat": "Fair-mah",
+   "Toulouse": "Too-looz"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Wie kann eine Randnotiz über 350 Jahre lang Ärger machen?",
+   "jahre": "350 Jahre",
+   "ort": "Toulouse, 1630er-Jahre",
+   "name": "Pierre de Fermat",
+   "jurist": "Jurist",
+   "hobby": "Mathe: als Hobby",
+   "buch": "Arithmetica",
+   "dioph": "Diophant von Alexandria",
+   "uralt": "uralt!",
+   "quadrat": "Quadrat = Quadrat + Quadrat",
+   "q9": "9 + 16 = 25",
+   "notiz": "Die Randnotiz",
+   "hoeher": "… und höher: nie!",
+   "nie": "Nie!",
+   "rand": "„… wahrhaft wunderbar …“",
+   "zitat1": "Einen wunderbaren",
+   "zitat2": "Beweis habe ich …",
+   "schmal": "Rand zu schmal!",
+   "sohn": "1670: Samuel druckt sie",
+   "samuel": "Samuel de Fermat",
+   "ausgabe": "mit Fermats Notizen",
+   "jagd": "Generationen suchen …",
+   "keiner": "kein Beweis",
+   "wiles": "1994: Andrew Wiles",
+   "bewiesen": "bewiesen!",
+   "neu": "ganz neue Mathematik",
+   "fun": "Übrigens",
+   "seiten": "über 100 Seiten",
+   "randklein": "Fermats Rand",
+   "quelle": "Quellen: MacTutor (St Andrews) · Britannica · A. Wiles, Annals 1995",
+   "kw": {
+    "rand": "Randnotiz",
+    "jahre": "350",
+    "jurist": "Jurist",
+    "freizeit": "Hobby",
+    "fermat": "Pierre",
+    "arith": "Arithmetica",
+    "uralt": "alten",
+    "dioph": "Diophant",
+    "aufgabe": "Aufgabe",
+    "summe": "Summe",
+    "q3": "drei hoch zwei",
+    "q4": "vier hoch zwei",
+    "q5": "fünf hoch zwei",
+    "kritzelt": "kritzelt",
+    "kubik": "Kubikzahlen",
+    "hoeher": "höheren",
+    "nie": "nie",
+    "wunder": "wunderbaren",
+    "beweis": "Beweis",
+    "schmal": "Rand ist",
+    "tod": "Tod",
+    "samuel": "Samuel",
+    "jahr": "1670",
+    "notizen": "Notizen",
+    "gen": "Generationen",
+    "suchen": "suchen",
+    "keiner": "Keiner",
+    "jahr94": "1994",
+    "wiles": "Wiles",
+    "neu": "neuer",
+    "hundert": "hundert",
+    "welt": "Kein Rand"
+   }
+  },
+  "en": {
+   "hook": "How did one margin note cause over 350 years of trouble?",
+   "jahre": "350 years",
+   "ort": "Toulouse, France, 1630s",
+   "name": "Pierre de Fermat",
+   "jurist": "Lawyer",
+   "hobby": "math: just a hobby",
+   "buch": "Arithmetica",
+   "dioph": "Diophantus of Alexandria",
+   "uralt": "ancient!",
+   "quadrat": "square = square + square",
+   "q9": "9 + 16 = 25",
+   "notiz": "The margin note",
+   "hoeher": "… and higher: never!",
+   "nie": "Never!",
+   "rand": "“… truly marvelous …”",
+   "zitat1": "A truly marvelous",
+   "zitat2": "proof I have …",
+   "schmal": "Margin too narrow!",
+   "sohn": "1670: Samuel prints them",
+   "samuel": "Samuel de Fermat",
+   "ausgabe": "with Fermat's notes",
+   "jagd": "Generations search …",
+   "keiner": "no proof",
+   "wiles": "1994: Andrew Wiles",
+   "bewiesen": "proved!",
+   "neu": "brand-new mathematics",
+   "fun": "Fun fact",
+   "seiten": "over 100 pages",
+   "randklein": "Fermat's margin",
+   "quelle": "Sources: MacTutor (St Andrews) · Britannica · A. Wiles, Annals 1995",
+   "kw": {
+    "rand": "margin note",
+    "jahre": "350",
+    "jurist": "lawyer",
+    "freizeit": "hobby",
+    "fermat": "Pierre",
+    "arith": "Arithmetica",
+    "uralt": "ancient",
+    "dioph": "Diophantus",
+    "aufgabe": "problem",
+    "summe": "two squares",
+    "q3": "three squared",
+    "q4": "four squared",
+    "q5": "five squared",
+    "kritzelt": "scribbles",
+    "kubik": "cubes",
+    "hoeher": "higher",
+    "nie": "impossible",
+    "wunder": "marvelous",
+    "beweis": "proof",
+    "schmal": "margin is",
+    "tod": "death",
+    "samuel": "Samuel",
+    "jahr": "1670",
+    "notizen": "notes",
+    "gen": "Generations",
+    "suchen": "hunt",
+    "keiner": "No one",
+    "jahr94": "1994",
+    "wiles": "Wiles",
+    "neu": "brand-new",
+    "hundert": "hundred",
+    "welt": "No margin"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Fermats Randnotiz: „Der Rand ist zu schmal“",
+   "description": "In den 1630er-Jahren kritzelt der Jurist Pierre de Fermat in seine Ausgabe von Diophants Arithmetica: Für Kubikzahlen und höhere Potenzen gibt es keine Lösung – und einen wunderbaren Beweis, für den der Rand zu schmal sei. Über 350 Jahre sucht man diesen Beweis vergeblich, bis Andrew Wiles 1994 (mit Hilfe von Richard Taylor) Fermats letzten Satz endgültig beweist.",
+   "tags": [
+    "Fermat",
+    "Fermats letzter Satz",
+    "Andrew Wiles",
+    "Diophant",
+    "Zahlentheorie",
+    "Beweis",
+    "Geschichte der Mathematik",
+    "Mathe"
+   ]
+  },
+  "en": {
+   "title": "Fermat's margin note: “This margin is too narrow”",
+   "description": "In the 1630s, the lawyer Pierre de Fermat scribbled in his copy of Diophantus' Arithmetica that cubes and higher powers can never be split this way – and that he had a marvelous proof the margin was too narrow to hold. For over 350 years nobody found it, until Andrew Wiles (with help from Richard Taylor) finally proved Fermat's Last Theorem in 1994.",
+   "tags": [
+    "Fermat",
+    "Fermat's Last Theorem",
+    "Andrew Wiles",
+    "Diophantus",
+    "number theory",
+    "proof",
+    "math history",
+    "history of math"
+   ]
+  }
+ },
+ "quellen": [
+  "J. J. O'Connor, E. F. Robertson, Fermat's last theorem (MacTutor History of Mathematics, St Andrews)",
+  "J. J. O'Connor, E. F. Robertson, Pierre de Fermat (MacTutor History of Mathematics, St Andrews)",
+  "Encyclopaedia Britannica, Fermat's last theorem",
+  "A. Wiles, Modular elliptic curves and Fermat's Last Theorem, Annals of Mathematics 141 (1995)"
+ ]
+}
