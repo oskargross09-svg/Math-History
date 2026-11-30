@@ -1,0 +1,258 @@
+{
+ "slug": "galois-duell",
+ "date": "2026-11-30",
+ "thema": "Évariste Galois: die Nacht vor dem Duell",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Was schreibt ein Zwanzigjähriger in der Nacht vor einem Duell?",
+   "en": "What does a twenty-year-old write the night before a duel?"
+  },
+  {
+   "id": "ort",
+   "de": "Paris, Mai 1832. Évariste Galois ist zwanzig und ein Mathe-Genie.",
+   "en": "Paris, May 1832. Évariste Galois is twenty, and a math genius."
+  },
+  {
+   "id": "akademie",
+   "de": "Doch keiner versteht ihn. Ein Manuskript geht verloren, ein anderes lehnt Poisson ab: zu unklar.",
+   "en": "But nobody gets him. One manuscript gets lost. Poisson rejects another: too unclear."
+  },
+  {
+   "id": "duell",
+   "de": "Am Morgen soll er sich duellieren. Warum, weiss bis heute niemand.",
+   "en": "In the morning, he must fight a duel. Why? Nobody knows, even today."
+  },
+  {
+   "id": "nacht",
+   "de": "Also schreibt er die ganze Nacht an seinen Freund Auguste Chevalier.",
+   "en": "So he spends the night writing to his friend Auguste Chevalier."
+  },
+  {
+   "id": "inhalt",
+   "de": "Er fasst seine Ideen zusammen: Wann ist eine Gleichung mit Wurzeln lösbar – und wann nicht?",
+   "en": "He sums up his ideas: when can an equation be solved with roots – and when not?"
+  },
+  {
+   "id": "zeit",
+   "de": "Auf ein Manuskript kritzelt er: Ich habe keine Zeit.",
+   "en": "In the margin of a manuscript, he scribbles: I have no time."
+  },
+  {
+   "id": "legende",
+   "de": "Der Sage nach erfand er alles in dieser Nacht. Falsch: Das meiste war schon geschrieben.",
+   "en": "Legend says he invented it all that night. Not true: most of it was already written."
+  },
+  {
+   "id": "tod",
+   "de": "Am dreissigsten Mai wird er verwundet und stirbt am Tag darauf.",
+   "en": "On May thirtieth, he is wounded. He dies the next day."
+  },
+  {
+   "id": "funfact",
+   "de": "Übrigens: Erst vierzehn Jahre später druckt Liouville seine Arbeiten. Heute heisst das Galois-Theorie.",
+   "en": "Fun fact: Liouville doesn't publish his work until fourteen years later. Today we call it Galois theory."
+  }
+ ],
+ "say": {
+  "de": {
+   "1832": "achtzehnhundertzweiunddreißig",
+   "Évariste Galois": "Ewarist Galoa",
+   "Galois": "Galoa",
+   "Auguste Chevalier": "Ogüst Schewalje",
+   "Poisson": "Poassong",
+   "Liouville": "Liuwill",
+   "weiss": "weiß",
+   "dreissigsten": "dreißigsten",
+   "heisst": "heißt"
+  },
+  "en": {
+   "1832": "eighteen thirty-two",
+   "Évariste Galois": "Ay-va-reest Gal-wah",
+   "Galois": "Gal-wah",
+   "Auguste Chevalier": "Oh-goost Shuh-val-yay",
+   "Poisson": "Pwah-sohn",
+   "Liouville": "Lyoo-veel"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Was schreibt ein Zwanzigjähriger in der Nacht vor einem Duell?",
+   "ort": "Paris, Mai 1832",
+   "name": "Évariste Galois",
+   "alter": "20 Jahre alt",
+   "genie": "Genie!",
+   "akademie": "Keiner versteht ihn",
+   "verloren": "verloren",
+   "poisson": "Poisson",
+   "unklar": "zu unklar!",
+   "duell": "Morgen: Duell",
+   "warum": "Grund: bis heute unklar",
+   "nacht": "Die letzte Nacht",
+   "chevalier": "an Auguste Chevalier",
+   "lieber": "Lieber Freund …",
+   "inhalt": "Wann ist sie lösbar?",
+   "g2": "Grad 2: Formel mit √",
+   "g5": "Grad 5: oft unmöglich",
+   "idee": "Galois' Idee",
+   "zeit": "„Ich habe keine Zeit.“",
+   "franz": "„Je n'ai pas le temps.“",
+   "legende": "Legende?",
+   "einenacht": "alles in 1 Nacht",
+   "falsch": "Falsch!",
+   "jahre": "geschrieben 1829–1831",
+   "tod": "30. Mai 1832",
+   "verwundet": "verwundet",
+   "stirbt": "† 31. Mai 1832",
+   "zwanzig": "mit 20 Jahren",
+   "fun": "Übrigens",
+   "druck": "1846: Liouville druckt sie",
+   "journal": "JOURNAL",
+   "theorie": "Galois-Theorie",
+   "quelle": "Quellen: MacTutor (St Andrews) · Britannica · P. M. Neumann 2011",
+   "kw": {
+    "zwanzig": "Zwanzigjähriger",
+    "nacht": "Nacht",
+    "duell": "Duell",
+    "galois": "Galois",
+    "zwanzig2": "zwanzig",
+    "genie": "Mathe-Genie",
+    "keiner": "keiner",
+    "verloren": "verloren",
+    "poisson": "Poisson",
+    "unklar": "lehnt",
+    "morgen": "Morgen",
+    "duellieren": "duellieren",
+    "warum": "Warum",
+    "niemand": "niemand",
+    "ganze": "ganze Nacht",
+    "freund": "Freund",
+    "chevalier": "Chevalier",
+    "ideen": "Ideen",
+    "gleichung": "Gleichung",
+    "wurzeln": "Wurzeln",
+    "nicht": "wann nicht",
+    "manuskript": "Manuskript",
+    "kritzelt": "kritzelt",
+    "zeit": "keine Zeit",
+    "sage": "Sage",
+    "alles": "alles",
+    "falsch": "Falsch",
+    "schon": "schon geschrieben",
+    "mai": "Mai",
+    "verwundet": "verwundet",
+    "stirbt": "stirbt",
+    "vierzehn": "vierzehn",
+    "liouville": "Liouville",
+    "theorie": "Galois-Theorie"
+   }
+  },
+  "en": {
+   "hook": "What does a twenty-year-old write the night before a duel?",
+   "ort": "Paris, May 1832",
+   "name": "Évariste Galois",
+   "alter": "age 20",
+   "genie": "Genius!",
+   "akademie": "Nobody gets him",
+   "verloren": "lost",
+   "poisson": "Poisson",
+   "unklar": "too unclear!",
+   "duell": "Tomorrow: a duel",
+   "warum": "Reason: still unclear",
+   "nacht": "The last night",
+   "chevalier": "to Auguste Chevalier",
+   "lieber": "Dear friend …",
+   "inhalt": "When is it solvable?",
+   "g2": "Degree 2: a formula with √",
+   "g5": "Degree 5: often impossible",
+   "idee": "Galois' idea",
+   "zeit": "“I have no time.”",
+   "franz": "“Je n'ai pas le temps.”",
+   "legende": "Legend?",
+   "einenacht": "all in 1 night",
+   "falsch": "False!",
+   "jahre": "written 1829–1831",
+   "tod": "May 30, 1832",
+   "verwundet": "wounded",
+   "stirbt": "† May 31, 1832",
+   "zwanzig": "aged 20",
+   "fun": "Fun fact",
+   "druck": "1846: Liouville prints it",
+   "journal": "JOURNAL",
+   "theorie": "Galois theory",
+   "quelle": "Sources: MacTutor (St Andrews) · Britannica · P. M. Neumann 2011",
+   "kw": {
+    "zwanzig": "twenty-year-old",
+    "nacht": "night",
+    "duell": "duel",
+    "galois": "Galois",
+    "zwanzig2": "twenty",
+    "genie": "math genius",
+    "keiner": "nobody",
+    "verloren": "lost",
+    "poisson": "Poisson",
+    "unklar": "rejects",
+    "morgen": "morning",
+    "duellieren": "fight a duel",
+    "warum": "Why",
+    "niemand": "Nobody",
+    "ganze": "night",
+    "freund": "friend",
+    "chevalier": "Chevalier",
+    "ideen": "ideas",
+    "gleichung": "equation",
+    "wurzeln": "roots",
+    "nicht": "when not",
+    "manuskript": "manuscript",
+    "kritzelt": "scribbles",
+    "zeit": "no time",
+    "sage": "Legend",
+    "alles": "all",
+    "falsch": "Not true",
+    "schon": "already written",
+    "mai": "May",
+    "verwundet": "wounded",
+    "stirbt": "dies",
+    "vierzehn": "fourteen",
+    "liouville": "Liouville",
+    "theorie": "Galois theory"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Galois: Was schrieb er in der Nacht vor dem Duell?",
+   "description": "Paris, 29. Mai 1832: Am Morgen muss der zwanzigjährige Évariste Galois zu einem Duell, dessen Grund bis heute unklar ist. In der Nacht fasst er in einem Brief an seinen Freund Auguste Chevalier seine Ideen über die Lösbarkeit von Gleichungen zusammen. Dass er alles in dieser einen Nacht erfand, ist eine Legende – 1846 druckte Joseph Liouville seine Arbeiten, heute heisst das Gebiet Galois-Theorie.",
+   "tags": [
+    "Galois",
+    "Évariste Galois",
+    "Galois-Theorie",
+    "Gleichungen",
+    "Duell",
+    "Algebra",
+    "Geschichte der Mathematik",
+    "Mathe"
+   ]
+  },
+  "en": {
+   "title": "Galois: what did he write the night before his duel?",
+   "description": "Paris, May 1832: on the morning of May 30, twenty-year-old Évariste Galois must fight a duel whose cause is still unclear. The night before, he sums up his ideas on when equations can be solved in a letter to his friend Auguste Chevalier. The story that he invented it all in that one night is a legend – Joseph Liouville published his work in 1846, and today the field is called Galois theory.",
+   "tags": [
+    "Galois",
+    "Évariste Galois",
+    "Galois theory",
+    "equations",
+    "duel",
+    "algebra",
+    "math history",
+    "history of math"
+   ]
+  }
+ },
+ "quellen": [
+  "J. J. O'Connor, E. F. Robertson, Évariste Galois (MacTutor History of Mathematics, St Andrews)",
+  "Encyclopaedia Britannica, Évariste Galois",
+  "P. M. Neumann, The Mathematical Writings of Évariste Galois (EMS, 2011)",
+  "W. B. Ashworth, Scientist of the Day: Évariste Galois (Linda Hall Library)"
+ ]
+}
