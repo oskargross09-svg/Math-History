@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-11-30_galois-duell.json
+run: 20261130T005413
+Fertig: https://youtu.be/JHUnDQt6Xv8
+Status: private
+VIDEO_ID=JHUnDQt6Xv8
+Veröffentlichung geplant: 2026-11-30T21:00:00Z
+rc=0
