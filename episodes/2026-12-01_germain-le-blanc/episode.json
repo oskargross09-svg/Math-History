@@ -1,0 +1,268 @@
+{
+ "slug": "germain-le-blanc",
+ "date": "2026-12-01",
+ "thema": "Sophie Germain schreibt als „Monsieur Le Blanc“ an Gauss",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Warum unterschrieb Sophie Germain ihre Briefe an Gauss mit einem Männernamen?",
+   "en": "Why did Sophie Germain sign her letters to Gauss with a man's name?"
+  },
+  {
+   "id": "ort",
+   "de": "Paris, um 1790. Sophie liest über Archimedes und will Mathematikerin werden.",
+   "en": "Paris, around 1790. Sophie reads about Archimedes and wants to be a mathematician."
+  },
+  {
+   "id": "eltern",
+   "de": "Die Eltern nehmen ihr nachts das Licht weg. Sie lernt trotzdem – angeblich bei gefrorener Tinte.",
+   "en": "Her parents take away her candles at night. She studies anyway – supposedly with frozen ink."
+  },
+  {
+   "id": "schule",
+   "de": "Doch die neue Elite-Hochschule nimmt keine Frauen.",
+   "en": "But the new elite school won't admit women."
+  },
+  {
+   "id": "leblanc",
+   "de": "Also nutzt sie den Namen eines Studenten: Monsieur Le Blanc.",
+   "en": "So she borrows a student's name: Monsieur Le Blanc."
+  },
+  {
+   "id": "gauss",
+   "de": "1804 schreibt Le Blanc an Gauss. Der ist beeindruckt.",
+   "en": "In 1804, Le Blanc writes to Gauss. Gauss is impressed."
+  },
+  {
+   "id": "krieg",
+   "de": "1806 erobern Napoleons Truppen Braunschweig, wo Gauss lebt. Sophie denkt an Archimedes: getötet von einem Soldaten!",
+   "en": "In 1806, Napoleon's troops take Gauss's town. Sophie thinks of Archimedes – killed by a soldier!"
+  },
+  {
+   "id": "offizier",
+   "de": "Ein General schickt einen Offizier zu Gauss. Der staunt: Sophie Germain? Nie gehört!",
+   "en": "A general sends an officer to Gauss. He's baffled: Sophie Germain? Never heard of her!"
+  },
+  {
+   "id": "brief",
+   "de": "Sie verrät, wer sie ist. Gauss antwortet: Sie habe edelsten Mut und überragendes Genie.",
+   "en": "She reveals who she is. Gauss replies: she has the noblest courage and superior genius."
+  },
+  {
+   "id": "funfact",
+   "de": "Übrigens: Ist p prim und zwei p plus eins auch, heisst p Sophie-Germain-Primzahl.",
+   "en": "Fun fact: if p and two p plus one are both prime, p is a Sophie Germain prime."
+  }
+ ],
+ "say": {
+  "de": {
+   "Sophie Germain": "Sofi Schermäng",
+   "Sophie-Germain-Primzahl": "Sofi-Schermäng-Primzahl",
+   "Sophie": "Sofi",
+   "Monsieur Le Blanc": "Mösjö Lö Blang",
+   "Le Blanc": "Lö Blang",
+   "Gauss": "Gauß",
+   "heisst p": "heißt Pe",
+   "Ist p prim": "Ist Pe prim",
+   "zwei p": "zwei Pe",
+   "1790": "siebzehnhundertneunzig",
+   "1804": "achtzehnhundertvier",
+   "1806": "achtzehnhundertsechs"
+  },
+  "en": {
+   "Sophie Germain prime": "Sophie Zhair-man prime",
+   "Sophie Germain": "Sophie Zhair-man",
+   "Monsieur Le Blanc": "Muh-syur Luh Blahn",
+   "Le Blanc": "Luh Blahn",
+   "Gauss's": "Gowss's",
+   "Gauss": "Gowss",
+   "two p": "two pee",
+   ", p is": ", pee is",
+   "1790": "seventeen ninety",
+   "1804": "eighteen oh four",
+   "1806": "eighteen oh six",
+   "if p and": "if pee and"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Warum unterschrieb Sophie Germain ihre Briefe an Gauss mit einem Männernamen?",
+   "sig": "M. Le Blanc",
+   "ort": "Paris, um 1790",
+   "name": "Sophie Germain",
+   "alter": "geboren 1776",
+   "ziel": "Ich will Mathematikerin werden!",
+   "eltern": "Die Eltern: Nein!",
+   "tinte": "gefrorene Tinte",
+   "angeblich": "(so wird erzählt)",
+   "trotzdem": "trotzdem!",
+   "schule": "Paris, 1794",
+   "poly": "École Polytechnique",
+   "frauen": "Frauen: nicht zugelassen",
+   "trick": "Der Trick",
+   "student": "Name eines Studenten:",
+   "leblanc": "Monsieur Le Blanc",
+   "gauss": "1804: Post für Gauss",
+   "absender": "von: M. Le Blanc",
+   "beeindruckt": "beeindruckt!",
+   "krieg": "Braunschweig, 1806",
+   "truppen": "Napoleons Truppen",
+   "archi": "Archimedes, † 212 v. Chr.",
+   "besuch": "Besuch bei Gauss",
+   "frage": "Sophie Germain?",
+   "nie": "Nie gehört!",
+   "brief": "Gauss antwortet, 1807",
+   "gleich": "Le Blanc = Sophie Germain",
+   "mut": "edelster Mut",
+   "genie": "überragendes Genie",
+   "fun": "Übrigens",
+   "regel": "p prim und 2p + 1 prim",
+   "sgp": "Sophie-Germain-Primzahl",
+   "quelle": "Quellen: MacTutor (St Andrews) · Bucciarelli & Dworsky 1980 · Wikipedia",
+   "kw": {
+    "unterschrieb": "unterschrieb",
+    "gauss": "Gauss",
+    "maenner": "Männernamen",
+    "liest": "liest",
+    "archimedes": "Archimedes",
+    "mathe": "Mathematikerin",
+    "dagegen": "Eltern",
+    "feuer": "Licht",
+    "tinte": "Tinte",
+    "trotzdem": "trotzdem",
+    "hochschule": "Elite-Hochschule",
+    "frauen": "keine Frauen",
+    "arbeiten": "Namen",
+    "studenten": "Studenten",
+    "leblanc": "Monsieur Le Blanc",
+    "schreibt": "schreibt",
+    "grossen": "an Gauss",
+    "beeindruckt": "beeindruckt",
+    "truppen": "Truppen",
+    "braunschweig": "Braunschweig",
+    "archimedes2": "Archimedes",
+    "soldat": "Soldat",
+    "general": "General",
+    "offizier": "Offizier",
+    "staunt": "staunt",
+    "nie": "Nie gehört",
+    "verraet": "verrät",
+    "antwortet": "antwortet",
+    "mut": "Mut",
+    "genie": "Genie",
+    "prim": "prim",
+    "zwei": "zwei p plus eins",
+    "sgp": "Sophie-Germain-Primzahl",
+    "angeblich": "angeblich",
+    "getoetet": "getötet"
+   }
+  },
+  "en": {
+   "hook": "Why did Sophie Germain sign her letters to Gauss with a man's name?",
+   "sig": "M. Le Blanc",
+   "ort": "Paris, c. 1790",
+   "name": "Sophie Germain",
+   "alter": "born 1776",
+   "ziel": "I'll be a mathematician!",
+   "eltern": "Her parents: No!",
+   "tinte": "frozen ink",
+   "angeblich": "(so the story goes)",
+   "trotzdem": "anyway!",
+   "schule": "Paris, 1794",
+   "poly": "École Polytechnique",
+   "frauen": "Women: not admitted",
+   "trick": "The trick",
+   "student": "a student's name:",
+   "leblanc": "Monsieur Le Blanc",
+   "gauss": "1804: mail for Gauss",
+   "absender": "from: M. Le Blanc",
+   "beeindruckt": "impressed!",
+   "krieg": "Brunswick, 1806",
+   "truppen": "Napoleon's troops",
+   "archi": "Archimedes, † 212 BC",
+   "besuch": "A visit to Gauss",
+   "frage": "Sophie Germain?",
+   "nie": "Never heard of her!",
+   "brief": "Gauss replies, 1807",
+   "gleich": "Le Blanc = Sophie Germain",
+   "mut": "noblest courage",
+   "genie": "superior genius",
+   "fun": "Fun fact",
+   "regel": "p prime and 2p + 1 prime",
+   "sgp": "Sophie Germain prime",
+   "quelle": "Sources: MacTutor (St Andrews) · Bucciarelli & Dworsky 1980 · Wikipedia",
+   "kw": {
+    "unterschrieb": "sign",
+    "gauss": "Gauss",
+    "maenner": "man's name",
+    "liest": "reads",
+    "archimedes": "Archimedes",
+    "mathe": "mathematician",
+    "dagegen": "parents",
+    "feuer": "candles",
+    "tinte": "ink",
+    "trotzdem": "anyway",
+    "hochschule": "elite school",
+    "frauen": "women",
+    "arbeiten": "borrows",
+    "studenten": "student",
+    "leblanc": "Monsieur Le Blanc",
+    "schreibt": "writes",
+    "grossen": "to Gauss",
+    "beeindruckt": "impressed",
+    "truppen": "troops",
+    "braunschweig": "Gauss's town",
+    "archimedes2": "Archimedes",
+    "soldat": "soldier",
+    "general": "general",
+    "offizier": "officer",
+    "staunt": "baffled",
+    "nie": "Never heard",
+    "verraet": "reveals",
+    "antwortet": "replies",
+    "mut": "courage",
+    "genie": "genius",
+    "prim": "prime",
+    "zwei": "two p plus one",
+    "sgp": "Sophie Germain prime",
+    "angeblich": "supposedly",
+    "getoetet": "killed"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Warum schrieb Sophie Germain als „Monsieur Le Blanc“ an Gauss?",
+   "description": "Paris um 1790: Sophie Germain will Mathematikerin werden, doch die neue École Polytechnique nimmt keine Frauen. Unter dem Namen eines Studenten, Monsieur Le Blanc, schreibt sie ab 1804 an Carl Friedrich Gauss. Als Napoleons Truppen 1806 Braunschweig erobern, fliegt ihr Geheimnis auf – und Gauss antwortet voller Bewunderung.",
+   "tags": [
+    "Sophie Germain",
+    "Gauss",
+    "Le Blanc",
+    "Frauen in der Mathematik",
+    "Zahlentheorie",
+    "Primzahlen",
+    "Geschichte der Mathematik",
+    "Mathe"
+   ]
+  },
+  "en": {
+   "title": "Why did Sophie Germain write to Gauss as “Monsieur Le Blanc”?",
+   "description": "Paris, around 1790: Sophie Germain wants to be a mathematician, but the École Polytechnique doesn't admit women. Using a student's name, Monsieur Le Blanc, she starts writing to Carl Friedrich Gauss in 1804. When Napoleon's troops occupy Brunswick in 1806, her secret comes out – and Gauss replies full of admiration.",
+   "tags": [
+    "Sophie Germain",
+    "Gauss",
+    "Le Blanc",
+    "women in math",
+    "number theory",
+    "prime numbers",
+    "math history",
+    "history of math"
+   ]
+  }
+ },
+ "quellen": [
+  "J. J. O'Connor, E. F. Robertson, Marie-Sophie Germain (MacTutor History of Mathematics, St Andrews)",
+  "L. L. Bucciarelli, N. Dworsky, Sophie Germain: An Essay in the History of the Theory of Elasticity (Reidel, 1980)",
+  "Wikipedia, Sophie Germain"
+ ]
+}
