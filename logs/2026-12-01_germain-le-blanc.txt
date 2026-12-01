@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-01_germain-le-blanc.json
+run: 20261201T005449
+Fertig: https://youtu.be/l8Tbu7ouEBU
+Status: private
+VIDEO_ID=l8Tbu7ouEBU
+Veröffentlichung geplant: 2026-12-01T21:00:00Z
+rc=0
