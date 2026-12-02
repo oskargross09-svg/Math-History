@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-02_thales-pyramide.json
+run: 20261202T005340
+Fertig: https://youtu.be/JKvfCyi_x8M
+Status: private
+VIDEO_ID=JKvfCyi_x8M
+Veröffentlichung geplant: 2026-12-02T21:00:00Z
+rc=0
