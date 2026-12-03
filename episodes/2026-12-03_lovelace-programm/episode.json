@@ -1,0 +1,244 @@
+{
+ "slug": "lovelace-programm",
+ "date": "2026-12-03",
+ "thema": "Ada Lovelace schreibt das erste Computerprogramm",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Wie schrieb Ada Lovelace ein Computerprogramm – hundert Jahre vor dem ersten Computer?",
+   "en": "How did Ada Lovelace write a computer program a century before the first computer?"
+  },
+  {
+   "id": "ort",
+   "de": "London, 1833: Die 17-jährige Ada, Tochter des Dichters Lord Byron, trifft den Erfinder Charles Babbage.",
+   "en": "London, 1833. Ada, seventeen-year-old daughter of the poet Lord Byron, meets the inventor Charles Babbage."
+  },
+  {
+   "id": "maschine",
+   "de": "Babbage plant eine Rechenmaschine, gesteuert mit Lochkarten wie ein Webstuhl. Gebaut wird sie nie.",
+   "en": "Babbage plans a calculating machine run by punched cards, like a loom. It never gets built."
+  },
+  {
+   "id": "artikel",
+   "de": "1842 beschreibt der Italiener Menabrea die Maschine auf Französisch. Ada übersetzt ins Englische.",
+   "en": "In 1842, the Italian Menabrea describes it in French. Ada translates it into English."
+  },
+  {
+   "id": "notizen",
+   "de": "Dazu schreibt sie eigene Notizen – dreimal so lang wie der ganze Artikel!",
+   "en": "She adds her own notes – three times longer than the article!"
+  },
+  {
+   "id": "noteg",
+   "de": "In Notiz G steht Schritt für Schritt, wie die Maschine Bernoulli-Zahlen berechnen soll.",
+   "en": "Note G lays out, step by step, how the machine would calculate Bernoulli numbers."
+  },
+  {
+   "id": "programm",
+   "de": "Veröffentlicht 1843 – das gilt heute als erstes Computerprogramm.",
+   "en": "Published in 1843, it's now seen as the first computer program."
+  },
+  {
+   "id": "musik",
+   "de": "Ada träumt noch weiter: Die Maschine könnte sogar Musik komponieren, nicht nur rechnen!",
+   "en": "Ada dreams bigger: the machine might compose music, not just crunch numbers!"
+  },
+  {
+   "id": "funfact",
+   "de": "Übrigens: In ihrer Tabelle sind zwei Werte vertauscht. Schon das erste Programm hatte einen Bug!",
+   "en": "Fun fact: two values in her table are swapped. Even the first program had a bug!"
+  }
+ ],
+ "say": {
+  "de": {
+   "Ada Lovelace": "Ada Lawlehs",
+   "Lord Byron": "Lord Bairen",
+   "Charles Babbage": "Tscharls Bäbbidsch",
+   "Babbage": "Bäbbidsch",
+   "17-jährige": "siebzehnjährige",
+   "1833": "achtzehnhundertdreiunddreißig",
+   "1842": "achtzehnhundertzweiundvierzig",
+   "1843": "achtzehnhundertdreiundvierzig",
+   "Notiz G": "Notiz Ge",
+   "Bernoulli": "Bernulli",
+   "Bug": "Bagg"
+  },
+  "en": {
+   "1833": "eighteen thirty-three",
+   "1842": "eighteen forty-two",
+   "1843": "eighteen forty-three",
+   "Menabrea": "Menna-bray-uh",
+   "Note G": "Note Gee"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Wie schrieb Ada Lovelace ein Computerprogramm – hundert Jahre vor dem ersten Computer?",
+   "jahre": "+ 100 Jahre",
+   "ort": "London, 1833",
+   "ada": "Ada Byron, 17",
+   "vater": "Tochter von Lord Byron",
+   "erfinder": "Erfinder",
+   "babbage": "Charles Babbage",
+   "maschine": "Analytische Maschine",
+   "karten": "gesteuert mit Lochkarten",
+   "webstuhl": "wie beim Webstuhl",
+   "nie": "nie gebaut!",
+   "artikel": "1842: Menabrea",
+   "menabrea": "beschreibt die Maschine",
+   "fr": "Französisch",
+   "en": "Englisch",
+   "uebersetzt": "Ada übersetzt",
+   "notizen": "Adas Notizen A bis G",
+   "artikelLbl": "Artikel",
+   "notizenLbl": "Notizen",
+   "mal3": "× 3",
+   "noteg": "Notiz G",
+   "bern": "Bernoulli-Zahlen",
+   "bwerte": "1/6 · −1/30 · 1/42 · …",
+   "programm": "1843",
+   "erstes": "erstes Computerprogramm",
+   "aal": "unterschrieben: A.A.L.",
+   "musik": "Ada träumt weiter",
+   "komponieren": "Musik komponieren?",
+   "rechnen": "nicht nur rechnen!",
+   "fun": "Übrigens",
+   "vertauscht": "zwei Werte vertauscht",
+   "bug": "schon ein Bug!",
+   "quelle": "Quellen: MacTutor (St Andrews) · Britannica · A. A. L., Notes (1843)",
+   "kw": {
+    "prog": "Computerprogramm",
+    "hundert": "hundert",
+    "comp": "ersten Computer",
+    "siebzehn": "17-jährige",
+    "byron": "Lord Byron",
+    "trifft": "trifft",
+    "babbage": "Charles Babbage",
+    "plant": "Rechenmaschine",
+    "karten": "Lochkarten",
+    "webstuhl": "Webstuhl",
+    "nie": "nie",
+    "menabrea": "Menabrea",
+    "fr": "Französisch",
+    "uebersetzt": "übersetzt",
+    "en": "Englische",
+    "notizen": "Notizen",
+    "dreimal": "dreimal",
+    "artikel": "Artikel",
+    "g": "Notiz G",
+    "schritt": "Schritt für Schritt",
+    "bern": "Bernoulli",
+    "jahr": "1843",
+    "erstes": "erstes Computerprogramm",
+    "weiter": "weiter",
+    "musik": "Musik",
+    "rechnen": "rechnen",
+    "tabelle": "Tabelle",
+    "vertauscht": "vertauscht",
+    "bug": "Bug"
+   }
+  },
+  "en": {
+   "hook": "How did Ada Lovelace write a computer program a century before the first computer?",
+   "jahre": "+ 100 years",
+   "ort": "London, 1833",
+   "ada": "Ada Byron, 17",
+   "vater": "daughter of Lord Byron",
+   "erfinder": "inventor",
+   "babbage": "Charles Babbage",
+   "maschine": "The Analytical Engine",
+   "karten": "run by punched cards",
+   "webstuhl": "just like a loom",
+   "nie": "never built!",
+   "artikel": "1842: Menabrea",
+   "menabrea": "describes the machine",
+   "fr": "French",
+   "en": "English",
+   "uebersetzt": "Ada translates",
+   "notizen": "Ada's Notes A to G",
+   "artikelLbl": "article",
+   "notizenLbl": "notes",
+   "mal3": "× 3",
+   "noteg": "Note G",
+   "bern": "Bernoulli numbers",
+   "bwerte": "1/6 · −1/30 · 1/42 · …",
+   "programm": "1843",
+   "erstes": "first computer program",
+   "aal": "signed: A.A.L.",
+   "musik": "Ada dreams bigger",
+   "komponieren": "compose music?",
+   "rechnen": "not just numbers!",
+   "fun": "Fun fact",
+   "vertauscht": "two values swapped",
+   "bug": "already a bug!",
+   "quelle": "Sources: MacTutor (St Andrews) · Britannica · A. A. L., Notes (1843)",
+   "kw": {
+    "prog": "computer program",
+    "hundert": "century",
+    "comp": "first computer",
+    "siebzehn": "seventeen",
+    "byron": "Lord Byron",
+    "trifft": "meets",
+    "babbage": "Charles Babbage",
+    "plant": "calculating machine",
+    "karten": "punched cards",
+    "webstuhl": "loom",
+    "nie": "never",
+    "menabrea": "Menabrea",
+    "fr": "French",
+    "uebersetzt": "translates",
+    "en": "English",
+    "notizen": "notes",
+    "dreimal": "three times",
+    "artikel": "article",
+    "g": "Note G",
+    "schritt": "step by step",
+    "bern": "Bernoulli",
+    "jahr": "1843",
+    "erstes": "first computer program",
+    "weiter": "bigger",
+    "musik": "music",
+    "rechnen": "numbers",
+    "tabelle": "table",
+    "vertauscht": "swapped",
+    "bug": "bug"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Ada Lovelace: ein Computerprogramm – 100 Jahre vor dem Computer?",
+   "description": "London 1833: Die junge Ada Byron, Tochter des Dichters Lord Byron, lernt den Erfinder Charles Babbage und seine Rechenmaschinen kennen. 1843 übersetzt sie einen Artikel über seine Analytische Maschine – und ihre eigenen Notizen werden dreimal so lang. In Notiz G steht ein Ablauf zur Berechnung der Bernoulli-Zahlen, heute oft das erste Computerprogramm genannt.",
+   "tags": [
+    "Ada Lovelace",
+    "Charles Babbage",
+    "Analytische Maschine",
+    "erstes Computerprogramm",
+    "Bernoulli-Zahlen",
+    "Frauen in der Mathematik",
+    "Informatik",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "Ada Lovelace: a computer program 100 years before computers?",
+   "description": "London, 1833: young Ada Byron, daughter of the poet Lord Byron, meets the inventor Charles Babbage. In 1843 she translates an article about his Analytical Engine – and her own notes end up three times as long. Note G sets out how to compute Bernoulli numbers, often called the first computer program.",
+   "tags": [
+    "Ada Lovelace",
+    "Charles Babbage",
+    "Analytical Engine",
+    "first computer program",
+    "Bernoulli numbers",
+    "women in math",
+    "computer science",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "J. J. O'Connor, E. F. Robertson, Augusta Ada King, Countess of Lovelace (MacTutor History of Mathematics, St Andrews)",
+  "Encyclopaedia Britannica, Ada Lovelace",
+  "L. F. Menabrea, Sketch of the Analytical Engine, with Notes by the Translator A. A. L. (Taylor's Scientific Memoirs, Bd. 3, 1843)",
+  "Wikipedia, Note G"
+ ]
+}
