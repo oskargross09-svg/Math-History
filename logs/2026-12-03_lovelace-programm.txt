@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-03_lovelace-programm.json
+run: 20261203T005356
+Fertig: https://youtu.be/8dR7x6GsElo
+Status: private
+VIDEO_ID=8dR7x6GsElo
+Veröffentlichung geplant: 2026-12-03T21:00:00Z
+rc=0
