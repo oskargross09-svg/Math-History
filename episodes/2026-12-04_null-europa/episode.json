@@ -1,0 +1,243 @@
+{
+ "slug": "null-europa",
+ "date": "2026-12-04",
+ "thema": "Die Null kommt nach Europa",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Wie kam die Null nach Europa – und warum war sie so verdächtig?",
+   "en": "How did zero reach Europe – and why was it so suspicious?"
+  },
+  {
+   "id": "indien",
+   "de": "Die Reise beginnt in Indien: Im Jahr 628 schreibt Brahmagupta Regeln zum Rechnen mit Null.",
+   "en": "It starts in India: in 628, Brahmagupta writes rules for calculating with zero."
+  },
+  {
+   "id": "bagdad",
+   "de": "Gelehrte in Bagdad übernehmen die indischen Ziffern. Die Null heisst auf Arabisch „sifr“ – leer.",
+   "en": "Scholars in Baghdad adopt the Indian numerals. In Arabic, zero is called “sifr” – empty."
+  },
+  {
+   "id": "leonardo",
+   "de": "Leonardo aus Pisa, später Fibonacci genannt, lernt die Ziffern in seiner Jugend in Nordafrika.",
+   "en": "Leonardo of Pisa – later called Fibonacci – learns them as a young man in North Africa."
+  },
+  {
+   "id": "buch",
+   "de": "1202 erklärt er sie in seinem Buch Liber Abaci: neun Ziffern – und das Zeichen Null.",
+   "en": "In 1202, his book Liber Abaci explains them: nine figures – plus the sign for zero."
+  },
+  {
+   "id": "florenz",
+   "de": "Doch 1299 verbietet die Bankiers-Zunft von Florenz die neuen Ziffern in offiziellen Büchern.",
+   "en": "But in 1299, Florence's bankers' guild bans the new numerals from official records."
+  },
+  {
+   "id": "betrug",
+   "de": "Die Sorge: Betrug! Eine Null angehängt, und schon wird aus 10 plötzlich 100.",
+   "en": "The worry: fraud! Add one zero, and 10 becomes 100."
+  },
+  {
+   "id": "sieg",
+   "de": "Gerechnet wird trotzdem damit. Nach Jahrhunderten setzt sich die Null überall durch.",
+   "en": "Merchants use them anyway. After centuries, zero wins everywhere."
+  },
+  {
+   "id": "funfact",
+   "de": "Übrigens: Aus „sifr“ wurde unser Wort „Ziffer“ – und auf Englisch „zero“.",
+   "en": "Fun fact: “sifr” gave English two words – “zero” and “cipher”!"
+  }
+ ],
+ "say": {
+  "de": {
+   "628": "sechshundertachtundzwanzig",
+   "1202": "Zwölfhundertzwei",
+   "1299": "zwölfhundertneunundneunzig",
+   "aus 10": "aus zehn",
+   "100": "hundert",
+   "heisst": "heißt",
+   "Brahmagupta": "Brahmaguppta",
+   "Fibonacci": "Fibonatschi",
+   "Abaci": "Abatschi",
+   "sifr": "Ssiffr",
+   "zero": "Sierou"
+  },
+  "en": {
+   "628": "six twenty-eight",
+   "1202": "twelve oh two",
+   "1299": "twelve ninety-nine",
+   "100": "a hundred",
+   "10": "ten",
+   "Abaci": "Abbachee",
+   "sifr": "siffer",
+   "Brahmagupta": "Brahma-goopta"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Wie kam die Null nach Europa – und warum war sie so verdächtig?",
+   "indien": "Indien, 628",
+   "brahma": "Brahmagupta",
+   "regeln": "Regeln für die Null",
+   "bagdad": "Bagdad",
+   "von": "Indien",
+   "ziffern": "indische Ziffern",
+   "leer": "= leer",
+   "leonardo": "Leonardo aus Pisa",
+   "pisa": "Pisa",
+   "bugia": "Bugia",
+   "afrika": "Nordafrika",
+   "buch": "Liber Abaci, 1202",
+   "neun": "neun Ziffern",
+   "zeichen": "+ das Zeichen 0",
+   "florenz": "Florenz, 1299",
+   "zunft": "Zunft der Bankiers",
+   "verboten": "verboten!",
+   "betrug": "Die Sorge: Betrug!",
+   "sieg": "Gerechnet wird trotzdem",
+   "ueberall": "überall!",
+   "fun": "Übrigens",
+   "w1": "Ziffer",
+   "w2": "zero",
+   "quelle": "Quellen: MacTutor · Fibonacci, Liber Abaci (1202) · N. Biggs",
+   "kw": {
+    "null": "Null",
+    "europa": "Europa",
+    "verdaechtig": "verdächtig",
+    "indien": "Indien",
+    "brahma": "Brahmagupta",
+    "regeln": "Regeln",
+    "rnull": "mit Null",
+    "bagdad": "Bagdad",
+    "ziffern": "Ziffern",
+    "sifr": "sifr",
+    "leer": "leer",
+    "leonardo": "Leonardo",
+    "fibonacci": "Fibonacci",
+    "lziffern": "Ziffern",
+    "afrika": "Nordafrika",
+    "buch": "Liber",
+    "neun": "neun",
+    "zeichen": "Zeichen",
+    "doch": "Doch",
+    "zunft": "Zunft",
+    "verbietet": "verbietet",
+    "buecher": "Büchern",
+    "betrug": "Betrug",
+    "angehaengt": "angehängt",
+    "aus10": "aus 10",
+    "hundert": "100",
+    "gerechnet": "Gerechnet",
+    "jahrhunderte": "Jahrhunderten",
+    "ueberall": "überall",
+    "fsifr": "sifr",
+    "ziffer": "Ziffer",
+    "zero": "zero"
+   },
+   "w2n": "(Englisch)",
+   "w1n": "(Deutsch)",
+   "fibo": "„Fibonacci“"
+  },
+  "en": {
+   "hook": "How did zero reach Europe – and why was it so suspicious?",
+   "indien": "India, 628",
+   "brahma": "Brahmagupta",
+   "regeln": "Rules for zero",
+   "bagdad": "Baghdad",
+   "von": "India",
+   "ziffern": "Indian numerals",
+   "leer": "= empty",
+   "leonardo": "Leonardo of Pisa",
+   "pisa": "Pisa",
+   "bugia": "Bugia",
+   "afrika": "North Africa",
+   "buch": "Liber Abaci, 1202",
+   "neun": "nine figures",
+   "zeichen": "+ the sign 0",
+   "florenz": "Florence, 1299",
+   "zunft": "Bankers' guild",
+   "verboten": "banned!",
+   "betrug": "The worry: fraud!",
+   "sieg": "People use them anyway",
+   "ueberall": "everywhere!",
+   "fun": "Fun fact",
+   "w1": "cipher",
+   "w2": "zero",
+   "quelle": "Sources: MacTutor · Fibonacci, Liber Abaci (1202) · N. Biggs",
+   "kw": {
+    "null": "zero",
+    "europa": "Europe",
+    "verdaechtig": "suspicious",
+    "indien": "India",
+    "brahma": "Brahmagupta",
+    "regeln": "rules",
+    "rnull": "with zero",
+    "bagdad": "Baghdad",
+    "ziffern": "numerals",
+    "sifr": "sifr",
+    "leer": "empty",
+    "leonardo": "Leonardo",
+    "fibonacci": "Fibonacci",
+    "lziffern": "learns",
+    "afrika": "North Africa",
+    "buch": "Liber",
+    "neun": "nine",
+    "zeichen": "sign",
+    "doch": "But",
+    "zunft": "guild",
+    "verbietet": "bans",
+    "buecher": "records",
+    "betrug": "fraud",
+    "angehaengt": "one zero",
+    "aus10": "10",
+    "hundert": "100",
+    "gerechnet": "use them",
+    "jahrhunderte": "centuries",
+    "ueberall": "everywhere",
+    "fsifr": "sifr",
+    "ziffer": "cipher",
+    "zero": "zero"
+   },
+   "w2n": "",
+   "w1n": "",
+   "fibo": "“Fibonacci”"
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Die Null: Warum Florenz die neuen Ziffern 1299 verbot",
+   "description": "Die Null hat eine weite Reise hinter sich: von Brahmaguptas Rechenregeln in Indien (628) über Bagdad, wo sie „sifr“ – leer – hiess, bis zu Fibonaccis Liber Abaci (1202). Doch 1299 verbot die Bankiers-Zunft von Florenz die neuen Ziffern in offiziellen Büchern – aus Sorge vor Betrug. Erst nach Jahrhunderten setzte sich die Null in Europa durch.",
+   "tags": [
+    "Null",
+    "Zahl Null",
+    "Brahmagupta",
+    "Fibonacci",
+    "Liber Abaci",
+    "arabische Ziffern",
+    "Florenz",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "Zero: why Florence banned the new numerals in 1299",
+   "description": "Zero travelled a long way: from Brahmagupta's rules in India (628) to Baghdad, where it was called “sifr” – empty – and on to Fibonacci's Liber Abaci (1202). But in 1299, the bankers' guild of Florence banned the new numerals from official records, fearing fraud. It took centuries before zero won all over Europe.",
+   "tags": [
+    "zero",
+    "history of zero",
+    "Brahmagupta",
+    "Fibonacci",
+    "Liber Abaci",
+    "Hindu-Arabic numerals",
+    "Florence",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "J. J. O'Connor, E. F. Robertson, A history of Zero (MacTutor History of Mathematics, St Andrews)",
+  "J. J. O'Connor, E. F. Robertson, Brahmagupta (MacTutor History of Mathematics, St Andrews)",
+  "Leonardo Pisano (Fibonacci), Liber abaci (1202); engl. L. E. Sigler, Fibonacci's Liber Abaci (2002)",
+  "N. Biggs, The Mathematics of Currency and Exchange (Gresham College, 2008)"
+ ]
+}
