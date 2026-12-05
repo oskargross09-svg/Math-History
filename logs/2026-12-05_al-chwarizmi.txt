@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-05_al-chwarizmi.json
+run: 20261205T005234
+Fertig: https://youtu.be/OaNQD2ypakE
+Status: private
+VIDEO_ID=OaNQD2ypakE
+Veröffentlichung geplant: 2026-12-05T21:00:00Z
+rc=0
