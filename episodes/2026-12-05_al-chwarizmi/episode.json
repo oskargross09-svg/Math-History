@@ -1,0 +1,239 @@
+{
+ "slug": "al-chwarizmi",
+ "date": "2026-12-05",
+ "thema": "Al-Chwarizmi: woher die Wörter Algebra und Algorithmus kommen",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Was haben Algebra und Algorithmus gemeinsam? Denselben Mann!",
+   "en": "What do algebra and algorithm have in common? The same man!"
+  },
+  {
+   "id": "bagdad",
+   "de": "Bagdad, im neunten Jahrhundert: Al-Chwarizmi forscht im Haus der Weisheit.",
+   "en": "Baghdad, ninth century: al-Khwarizmi works at the House of Wisdom."
+  },
+  {
+   "id": "buch",
+   "de": "Er schreibt ein Buch übers Rechnen mit Unbekannten. Im Titel: al-jabr – das Ergänzen.",
+   "en": "He writes a book on solving for unknowns. Its title contains al-jabr – completion."
+  },
+  {
+   "id": "worte",
+   "de": "Formeln gibt es noch nicht. Alles steht in Worten: Ein Quadrat und zehn Wurzeln sind gleich neununddreissig.",
+   "en": "There are no formulas yet. It's all in words: a square and ten roots equal thirty-nine."
+  },
+  {
+   "id": "loesung",
+   "de": "Er löst es Schritt für Schritt, wie ein Rezept: Die Wurzel ist drei.",
+   "en": "He solves it step by step, like a recipe: the root is three."
+  },
+  {
+   "id": "ziffern",
+   "de": "In einem zweiten Buch erklärt er die indischen Ziffern – samt der Null.",
+   "en": "A second book explains the Indian numerals – zero included."
+  },
+  {
+   "id": "latein",
+   "de": "Im zwölften Jahrhundert kommen seine Bücher nach Europa, ins Lateinische übersetzt.",
+   "en": "In the twelfth century, his books reach Europe, translated into Latin."
+  },
+  {
+   "id": "woerter",
+   "de": "Aus al-jabr wird Algebra. Und aus seinem Namen, lateinisch Algoritmi, wird Algorithmus.",
+   "en": "Al-jabr becomes algebra. And his name, in Latin Algoritmi, becomes algorithm."
+  },
+  {
+   "id": "funfact",
+   "de": "Übrigens: Im alten Spanisch war ein Algebrista auch ein Knocheneinrenker – al-jabr heisst eben: wieder zusammenfügen!",
+   "en": "Fun fact: in old Spanish, an algebrista was also a bonesetter – al-jabr means putting things back together!"
+  }
+ ],
+ "say": {
+  "de": {
+   "Al-Chwarizmi": "Al-Chwaarismi",
+   "al-jabr": "al-Dschabr",
+   "Algebrista": "Alchebrista",
+   "Algoritmi": "Algoritmie",
+   "neununddreissig": "neununddreißig",
+   "heisst": "heißt"
+  },
+  "en": {
+   "al-Khwarizmi": "al-Kwarizmee",
+   "Al-jabr": "Al jabber",
+   "al-jabr": "al jabber",
+   "algebrista": "al-heh-breesta",
+   "Algoritmi": "Algo-reetmee"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Was haben Algebra und Algorithmus gemeinsam? Denselben Mann!",
+   "w1": "Algebra",
+   "w2": "Algorithmus",
+   "bagdad": "Bagdad, 9. Jahrhundert",
+   "name": "Al-Chwarizmi",
+   "haus": "Haus der Weisheit",
+   "buch": "Rechnen mit Unbekannten",
+   "jabr": "al-jabr",
+   "ergaenzen": "= das Ergänzen",
+   "worte": "Keine Formeln – nur Worte",
+   "z1": "ein Quadrat",
+   "z2": "und zehn Wurzeln",
+   "z3": "sind gleich 39",
+   "heute": "heute: x² + 10x = 39",
+   "loesung": "Wie ein Rezept",
+   "wurzel": "Wurzel = 3",
+   "ziffern": "Das zweite Buch",
+   "indisch": "indische Ziffern",
+   "null": "+ die Null",
+   "latein": "Europa, 12. Jahrhundert",
+   "ar": "Arabisch",
+   "la": "Latein",
+   "woerter": "Aus Namen werden Wörter",
+   "lat": "(lateinisch)",
+   "fun": "Übrigens",
+   "algebrista": "algebrista",
+   "einrenker": "= Knocheneinrenker",
+   "fuegen": "wieder zusammenfügen",
+   "quelle": "Quellen: MacTutor (St Andrews) · Britannica · Merriam-Webster",
+   "kw": {
+    "algebra": "Algebra",
+    "algorithmus": "Algorithmus",
+    "mann": "Mann",
+    "bagdad": "Bagdad",
+    "name": "Al-Chwarizmi",
+    "haus": "Haus der Weisheit",
+    "buch": "Buch",
+    "unbek": "Unbekannten",
+    "jabr": "al-jabr",
+    "ergaenzen": "Ergänzen",
+    "formeln": "Formeln",
+    "worten": "Worten",
+    "quadrat": "Quadrat",
+    "wurzeln": "zehn Wurzeln",
+    "gleich": "gleich",
+    "schritt": "Schritt",
+    "rezept": "Rezept",
+    "drei": "drei",
+    "zweit": "zweiten Buch",
+    "indisch": "indischen Ziffern",
+    "null": "Null",
+    "jh": "zwölften",
+    "europa": "Europa",
+    "uebersetzt": "übersetzt",
+    "wjabr": "al-jabr",
+    "algebra2": "Algebra",
+    "namen": "Namen",
+    "algoritmi": "Algoritmi",
+    "algorithmus2": "Algorithmus",
+    "algebrista": "Algebrista",
+    "einrenker": "Knocheneinrenker",
+    "fuegen": "zusammenfügen"
+   },
+   "klick": "klick!"
+  },
+  "en": {
+   "hook": "What do algebra and algorithm have in common? The same man!",
+   "w1": "algebra",
+   "w2": "algorithm",
+   "bagdad": "Baghdad, 9th century",
+   "name": "al-Khwarizmi",
+   "haus": "House of Wisdom",
+   "buch": "Solving for unknowns",
+   "jabr": "al-jabr",
+   "ergaenzen": "= completion",
+   "worte": "No formulas – just words",
+   "z1": "a square",
+   "z2": "and ten roots",
+   "z3": "equal 39",
+   "heute": "today: x² + 10x = 39",
+   "loesung": "Like a recipe",
+   "wurzel": "root = 3",
+   "ziffern": "The second book",
+   "indisch": "Indian numerals",
+   "null": "+ zero",
+   "latein": "Europe, 12th century",
+   "ar": "Arabic",
+   "la": "Latin",
+   "woerter": "Names become words",
+   "lat": "(Latin)",
+   "fun": "Fun fact",
+   "algebrista": "algebrista",
+   "einrenker": "= bonesetter",
+   "fuegen": "putting back together",
+   "quelle": "Sources: MacTutor (St Andrews) · Britannica · Merriam-Webster",
+   "kw": {
+    "algebra": "algebra",
+    "algorithmus": "algorithm",
+    "mann": "man",
+    "bagdad": "Baghdad",
+    "name": "al-Khwarizmi",
+    "haus": "House of Wisdom",
+    "buch": "book",
+    "unbek": "unknowns",
+    "jabr": "al-jabr",
+    "ergaenzen": "completion",
+    "formeln": "formulas",
+    "worten": "words",
+    "quadrat": "square",
+    "wurzeln": "ten roots",
+    "gleich": "equal",
+    "schritt": "step",
+    "rezept": "recipe",
+    "drei": "three",
+    "zweit": "second book",
+    "indisch": "Indian numerals",
+    "null": "zero",
+    "jh": "twelfth",
+    "europa": "Europe",
+    "uebersetzt": "translated",
+    "wjabr": "Al-jabr",
+    "algebra2": "algebra",
+    "namen": "name",
+    "algoritmi": "Algoritmi",
+    "algorithmus2": "algorithm.",
+    "algebrista": "algebrista",
+    "einrenker": "bonesetter",
+    "fuegen": "back together"
+   },
+   "klick": "click!"
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Algebra und Algorithmus: zwei Wörter, ein Mathematiker",
+   "description": "Im 9. Jahrhundert schrieb Al-Chwarizmi im Haus der Weisheit in Bagdad ein Buch über das Rechnen mit Unbekannten – ganz ohne Formeln, nur in Worten. Aus „al-jabr“ im Titel wurde unser Wort Algebra, aus seinem latinisierten Namen „Algoritmi“ das Wort Algorithmus.",
+   "tags": [
+    "Al-Chwarizmi",
+    "Algebra",
+    "Algorithmus",
+    "Haus der Weisheit",
+    "Bagdad",
+    "quadratische Gleichung",
+    "Wortherkunft",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "Algebra and algorithm: two words, one mathematician",
+   "description": "In the 9th century, al-Khwarizmi wrote a book on solving for unknowns at Baghdad's House of Wisdom – with no formulas, only words. The “al-jabr” in its title gave us the word algebra, and his Latinised name “Algoritmi” gave us algorithm.",
+   "tags": [
+    "al-Khwarizmi",
+    "algebra",
+    "algorithm",
+    "House of Wisdom",
+    "Baghdad",
+    "quadratic equation",
+    "etymology",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "J. J. O'Connor, E. F. Robertson, Abu Ja'far Muhammad ibn Musa Al-Khwarizmi (MacTutor History of Mathematics, St Andrews)",
+  "Encyclopaedia Britannica, al-Khwārizmī",
+  "Merriam-Webster, Words from Arabic (algebra: al-jabr)",
+  "NPR, How 'algorithm' got its name from a 9th-century Persian mathematician (2026)"
+ ]
+}
