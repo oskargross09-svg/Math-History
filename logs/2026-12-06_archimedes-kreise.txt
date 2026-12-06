@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-06_archimedes-kreise.json
+run: 20261206T005340
+Fertig: https://youtu.be/c_hHQUsupnE
+Status: private
+VIDEO_ID=c_hHQUsupnE
+Veröffentlichung geplant: 2026-12-06T21:00:00Z
+rc=0
