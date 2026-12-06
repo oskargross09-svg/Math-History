@@ -1,0 +1,198 @@
+{
+ "slug": "archimedes-kreise",
+ "date": "2026-12-06",
+ "thema": "Archimedes: „Störe meine Kreise nicht!“ (Legende, um 212 v. Chr.)",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Störe meine Kreise nicht! Waren das die letzten Worte von Archimedes?",
+   "en": "Do not disturb my circles! Were those really Archimedes' last words?"
+  },
+  {
+   "id": "ort",
+   "de": "Syrakus, um 212 vor Christus. Die Römer belagern die Stadt.",
+   "en": "Syracuse, around 212 BC. The Romans are besieging the city."
+  },
+  {
+   "id": "kralle",
+   "de": "Doch Archimedes' Kräne packen ihre Schiffe und heben sie aus dem Wasser!",
+   "en": "But Archimedes' cranes grab their ships and lift them right out of the water!"
+  },
+  {
+   "id": "fall",
+   "de": "Dann fällt die Stadt. Feldherr Marcellus befiehlt: Verschont Archimedes!",
+   "en": "Then the city falls. General Marcellus orders: Spare Archimedes!"
+  },
+  {
+   "id": "sand",
+   "de": "Der aber merkt nichts. Er zeichnet Kreise in den Sand.",
+   "en": "But he notices nothing. He is drawing circles in the sand."
+  },
+  {
+   "id": "soldat",
+   "de": "Ein Soldat befiehlt: Mitkommen! Archimedes will erst seinen Beweis beenden.",
+   "en": "A soldier orders: Come with me! Archimedes wants to finish his proof first."
+  },
+  {
+   "id": "sage",
+   "de": "Der Sage nach ruft er: Störe meine Kreise nicht!",
+   "en": "Legend says he cried: Do not disturb my circles!"
+  },
+  {
+   "id": "tod",
+   "de": "Der Soldat kennt ihn nicht – und tötet ihn. Marcellus ist entsetzt.",
+   "en": "The soldier doesn't know who he is – and kills him. Marcellus is horrified."
+  },
+  {
+   "id": "legende",
+   "de": "Und der berühmte Satz? Die älteste Quelle sagt nur: Ich bitte dich, zerstör das nicht!",
+   "en": "And the famous line? The oldest source only says: I beg you, don't disturb this!"
+  },
+  {
+   "id": "funfact",
+   "de": "Übrigens: Über hundert Jahre später fand Cicero sein Grab – überwuchert von Dornen, mit Kugel und Zylinder.",
+   "en": "Fun fact: over a hundred years later, Cicero found his tomb – overgrown with thorns, topped by a sphere and a cylinder."
+  }
+ ],
+ "say": {
+  "de": {
+   "212": "zweihundertzwölf",
+   "Archimedes'": "Archimedes",
+   "Marcellus": "Marzellus",
+   "Cicero": "Zizero"
+  },
+  "en": {
+   "212 BC": "two hundred and twelve B C",
+   "Archimedes'": "Archimedes's",
+   "Cicero": "Sisseroh"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Störe meine Kreise nicht! Waren das die letzten Worte von Archimedes?",
+   "ort": "Syrakus, um 212 v. Chr.",
+   "roemer": "Die Römer",
+   "kralle": "Die Kralle des Archimedes",
+   "fall": "Syrakus fällt!",
+   "marcellus": "Marcellus",
+   "befehl": "„Verschont Archimedes!“",
+   "sand": "Kreise im Sand",
+   "mit": "„Mitkommen!“",
+   "beweis": "„Erst der Beweis …“",
+   "sage": "Der Sage nach …",
+   "latein": "„Noli turbare circulos meos!“",
+   "zitat": "„Störe meine Kreise nicht!“",
+   "wer": "Wer ist das?",
+   "legende": "Die älteste Quelle",
+   "vm": "Valerius Maximus, um 30 n. Chr.",
+   "latein2": "„Noli, obsecro, istum disturbare!“",
+   "zitat2": "„Ich bitte dich, zerstör das nicht!“",
+   "fun": "Übrigens",
+   "cicero": "Cicero, 75 v. Chr.",
+   "kugel": "Kugel",
+   "zylinder": "Zylinder",
+   "quelle": "Quellen: Plutarch, Marcellus 19 · Valerius Maximus 8,7 · Cicero, Tusc. 5",
+   "kw": {
+    "worte": "Worte",
+    "roemer": "Römer",
+    "packen": "packen",
+    "heben": "heben",
+    "faellt": "fällt",
+    "befiehlt": "befiehlt",
+    "kreise": "Kreise",
+    "mit": "Mitkommen",
+    "beweis": "Beweis",
+    "stoere": "Störe",
+    "kennt": "kennt",
+    "toetet": "tötet",
+    "marc": "Marcellus",
+    "quelle": "Quelle",
+    "bitte": "bitte",
+    "cicero": "Cicero",
+    "dornen": "Dornen",
+    "kugel": "Kugel"
+   }
+  },
+  "en": {
+   "hook": "Do not disturb my circles! Were those really Archimedes' last words?",
+   "ort": "Syracuse, c. 212 BC",
+   "roemer": "The Romans",
+   "kralle": "The Claw of Archimedes",
+   "fall": "Syracuse falls!",
+   "marcellus": "Marcellus",
+   "befehl": "“Spare Archimedes!”",
+   "sand": "Circles in the sand",
+   "mit": "“Come with me!”",
+   "beweis": "“Proof first …”",
+   "sage": "Legend says …",
+   "latein": "“Noli turbare circulos meos!”",
+   "zitat": "“Do not disturb my circles!”",
+   "wer": "Who is he?",
+   "legende": "The oldest source",
+   "vm": "Valerius Maximus, c. AD 30",
+   "latein2": "“Noli, obsecro, istum disturbare!”",
+   "zitat2": "“I beg you, don’t disturb this!”",
+   "fun": "Fun fact",
+   "cicero": "Cicero, 75 BC",
+   "kugel": "sphere",
+   "zylinder": "cylinder",
+   "quelle": "Sources: Plutarch, Marcellus 19 · Valerius Maximus 8.7 · Cicero, Tusc. 5",
+   "kw": {
+    "worte": "last words",
+    "roemer": "Romans",
+    "packen": "grab",
+    "heben": "lift",
+    "faellt": "falls",
+    "befiehlt": "orders",
+    "kreise": "circles",
+    "mit": "Come",
+    "beweis": "proof",
+    "stoere": "disturb",
+    "kennt": "know",
+    "toetet": "kills",
+    "marc": "Marcellus",
+    "quelle": "source",
+    "bitte": "beg",
+    "cicero": "Cicero",
+    "dornen": "thorns",
+    "kugel": "sphere"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "„Störe meine Kreise nicht!“ – Archimedes’ letzte Worte?",
+   "description": "Um 212 v. Chr. erobern die Römer Syrakus – und Archimedes zeichnet seelenruhig Kreise in den Sand. Was sagte er wirklich zum Soldaten? Die berühmten letzten Worte sind wohl eine Legende, doch die älteste Quelle kommt ihnen nahe.",
+   "tags": [
+    "Archimedes",
+    "Syrakus",
+    "Marcellus",
+    "Antike",
+    "Legende",
+    "Mathematik",
+    "Geschichte der Mathematik",
+    "Cicero"
+   ]
+  },
+  "en": {
+   "title": "“Do not disturb my circles!” – Archimedes’ last words?",
+   "description": "Around 212 BC, the Romans take Syracuse – while Archimedes calmly draws circles in the sand. What did he really say to the soldier? The famous last words are probably a legend, but the oldest source comes close.",
+   "tags": [
+    "Archimedes",
+    "Syracuse",
+    "Marcellus",
+    "ancient Greece",
+    "legend",
+    "math history",
+    "history of math",
+    "Cicero"
+   ]
+  }
+ },
+ "quellen": [
+  "Plutarch, Marcellus 14–19",
+  "Valerius Maximus, Facta et dicta memorabilia VIII 7, ext. 7",
+  "Cicero, Tusculanae disputationes V 64–66",
+  "Chris Rorres, Archimedes – Death / Tomb (NYU Courant)"
+ ]
+}
