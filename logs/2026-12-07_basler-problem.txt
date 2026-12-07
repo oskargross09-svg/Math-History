@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-07_basler-problem.json
+run: 20261207T005302
+Fertig: https://youtu.be/Zter9eLvp0c
+Status: private
+VIDEO_ID=Zter9eLvp0c
+Veröffentlichung geplant: 2026-12-07T21:00:00Z
+rc=0
