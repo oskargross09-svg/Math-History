@@ -1,0 +1,244 @@
+{
+ "slug": "basler-problem",
+ "date": "2026-12-07",
+ "thema": "Das Basler Problem: Euler und die Bernoullis",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Was ergibt eins plus ein Viertel plus ein Neuntel – und so weiter, für immer?",
+   "en": "What's one plus a quarter plus a ninth – and so on, forever?"
+  },
+  {
+   "id": "mengoli",
+   "de": "Um 1650 stellt Pietro Mengoli aus Bologna diese Frage. Niemand weiss die Antwort.",
+   "en": "Around 1650, Pietro Mengoli of Bologna asks this. Nobody knows."
+  },
+  {
+   "id": "bernoulli",
+   "de": "In Basel scheitert sogar Jakob Bernoulli. 1689 bittet er öffentlich um Hilfe.",
+   "en": "In Basel, even Jacob Bernoulli is stumped. In 1689, he publicly asks for help."
+  },
+  {
+   "id": "langsam",
+   "de": "Die Summe wächst quälend langsam: Nach tausend Brüchen steht sie erst bei 1,64.",
+   "en": "The sum grows painfully slowly: a thousand fractions in, it's only at one point six four."
+  },
+  {
+   "id": "euler",
+   "de": "Dann kommt ein junger Basler, Schüler von Jakobs Bruder Johann: Leonhard Euler.",
+   "en": "Enter a young man from Basel, taught by Jacob's brother Johann: Leonhard Euler."
+  },
+  {
+   "id": "stellen",
+   "de": "Mit einem Trick rechnet er die Summe auf sechs Stellen aus: 1,644934.",
+   "en": "With a clever trick, he computes it to six decimal places."
+  },
+  {
+   "id": "pi",
+   "de": "Dann der Knaller: Das ist genau Pi im Quadrat durch sechs! Die Kreiszahl – ohne Kreis.",
+   "en": "Then the bombshell: it's exactly pi squared over six! The circle number – with no circle."
+  },
+  {
+   "id": "ruhm",
+   "de": "Am fünften Dezember 1735 verkündet er es in Sankt Petersburg. Mit achtundzwanzig ist Euler berühmt.",
+   "en": "On December 5, 1735, he announces it in Saint Petersburg. At twenty-eight, Euler is famous."
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Johann schrieb, nun sei der brennende Wunsch seines toten Bruders erfüllt.",
+   "en": "Fun fact: Johann wrote that his late brother's burning wish was finally fulfilled."
+  }
+ ],
+ "say": {
+  "de": {
+   "1650": "sechzehnhundertfünfzig",
+   "1689": "sechzehnhundertneunundachtzig",
+   "1,644934": "eins Komma sechs vier vier neun drei vier",
+   "1,64": "eins Komma sechs vier",
+   "Pietro Mengoli": "Pjetro Mengoli",
+   "Bologna": "Bolonja",
+   "Bernoulli": "Bernulli",
+   "Euler": "Oiler",
+   "weiss": "weiß",
+   "1735": "siebzehnhundertfünfunddreißig"
+  },
+  "en": {
+   "1650": "sixteen fifty",
+   "1689": "sixteen eighty-nine",
+   "December 5, 1735": "December fifth, seventeen thirty-five",
+   "Mengoli": "Men-go-lee",
+   "Bologna": "Bo-lone-ya",
+   "Bernoulli": "Ber-noo-lee",
+   "Euler": "Oiler",
+   "Johann": "Yo-hahn"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Was ergibt eins plus ein Viertel plus ein Neuntel – und so weiter, für immer?",
+   "reihe": "1 + 1/4 + 1/9 + 1/16 + …",
+   "mengoli": "Bologna, um 1650",
+   "name_m": "Pietro Mengoli",
+   "keiner": "Niemand weiss es.",
+   "basel": "Basel, 1689",
+   "name_j": "Jakob Bernoulli",
+   "hilfe": "Bitte um Hilfe!",
+   "langsam": "Quälend langsam",
+   "brueche": "Brüche",
+   "summe": "Summe",
+   "sep": ",",
+   "euler_t": "Ein junger Basler",
+   "name_jo": "Johann Bernoulli",
+   "lehrer": "Lehrer",
+   "name_e": "Leonhard Euler",
+   "stellen": "Sechs Stellen",
+   "wert": "1,644934",
+   "knaller": "Der Knaller",
+   "ohne": "ohne Kreis!",
+   "datum": "5. Dezember 1735",
+   "ort": "Sankt Petersburg",
+   "alter": "28 Jahre",
+   "beruehmt": "berühmt!",
+   "fun": "Übrigens",
+   "brief": "Der Wunsch meines Bruders ist erfüllt!",
+   "quelle": "Quellen: Szpiro, Secret Life of Numbers · Euler, E41 · Plus Magazine",
+   "kw": {
+    "eins": "eins",
+    "viertel": "Viertel",
+    "neuntel": "Neuntel",
+    "immer": "für immer",
+    "jahr": "1650",
+    "name": "Pietro Mengoli",
+    "frage": "Frage",
+    "keiner": "Niemand",
+    "basel": "Basel",
+    "scheitert": "scheitert",
+    "jahr2": "1689",
+    "hilfe": "Hilfe",
+    "langsam": "langsam",
+    "tausend": "tausend",
+    "wert": "1,64",
+    "basler": "Basler",
+    "johann": "Johann",
+    "euler": "Leonhard Euler",
+    "trick": "Trick",
+    "sechs": "sechs Stellen",
+    "zahl": "1,644934",
+    "knaller": "Knaller",
+    "pi": "Pi",
+    "quadrat": "Quadrat",
+    "durch": "durch sechs",
+    "kreis": "ohne Kreis",
+    "datum": "Dezember",
+    "ort": "Sankt Petersburg",
+    "alter": "achtundzwanzig",
+    "beruehmt": "berühmt",
+    "johann2": "Johann",
+    "wunsch": "brennende Wunsch",
+    "bruder": "toten Bruders",
+    "erfuellt": "erfüllt"
+   }
+  },
+  "en": {
+   "hook": "What's one plus a quarter plus a ninth – and so on, forever?",
+   "reihe": "1 + 1/4 + 1/9 + 1/16 + …",
+   "mengoli": "Bologna, c. 1650",
+   "name_m": "Pietro Mengoli",
+   "keiner": "Nobody knows.",
+   "basel": "Basel, 1689",
+   "name_j": "Jacob Bernoulli",
+   "hilfe": "Help wanted!",
+   "langsam": "Painfully slow",
+   "brueche": "Fractions",
+   "summe": "Sum",
+   "sep": ".",
+   "euler_t": "A young man from Basel",
+   "name_jo": "Johann Bernoulli",
+   "lehrer": "teacher",
+   "name_e": "Leonhard Euler",
+   "stellen": "Six decimal places",
+   "wert": "1.644934",
+   "knaller": "The bombshell",
+   "ohne": "no circle!",
+   "datum": "December 5, 1735",
+   "ort": "St. Petersburg",
+   "alter": "age 28",
+   "beruehmt": "famous!",
+   "fun": "Fun fact",
+   "brief": "My brother's wish is fulfilled!",
+   "quelle": "Sources: Szpiro, Secret Life of Numbers · Euler, E41 · Plus Magazine",
+   "kw": {
+    "eins": "one",
+    "viertel": "quarter",
+    "neuntel": "ninth",
+    "immer": "forever",
+    "jahr": "1650",
+    "name": "Pietro Mengoli",
+    "frage": "asks",
+    "keiner": "Nobody",
+    "basel": "Basel",
+    "scheitert": "stumped",
+    "jahr2": "1689",
+    "hilfe": "help",
+    "langsam": "slowly",
+    "tausend": "thousand",
+    "wert": "one point six four",
+    "basler": "Basel",
+    "johann": "Johann",
+    "euler": "Leonhard Euler",
+    "trick": "trick",
+    "sechs": "six decimal",
+    "zahl": "places",
+    "knaller": "bombshell",
+    "pi": "pi",
+    "quadrat": "squared",
+    "durch": "over six",
+    "kreis": "no circle",
+    "datum": "December",
+    "ort": "Saint Petersburg",
+    "alter": "twenty-eight",
+    "beruehmt": "famous",
+    "johann2": "Johann",
+    "wunsch": "burning wish",
+    "bruder": "late brother",
+    "erfuellt": "fulfilled"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "1 + 1/4 + 1/9 + … = ? Das Rätsel, an dem Basel verzweifelte",
+   "description": "Um 1650 fragte Pietro Mengoli, was die Summe aller Kehrwerte der Quadratzahlen ergibt – selbst Jakob Bernoulli in Basel fand keine Antwort. Am 5. Dezember 1735 verkündete der 28-jährige Leonhard Euler in Sankt Petersburg die Lösung: genau π²/6.",
+   "tags": [
+    "Basler Problem",
+    "Leonhard Euler",
+    "Jakob Bernoulli",
+    "Johann Bernoulli",
+    "Pi",
+    "unendliche Reihe",
+    "Basel",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "1 + 1/4 + 1/9 + … = ? The puzzle that stumped Basel",
+   "description": "Around 1650, Pietro Mengoli asked what the sum of the reciprocals of the square numbers is – even Jacob Bernoulli in Basel couldn't crack it. On December 5, 1735, 28-year-old Leonhard Euler announced the answer in St. Petersburg: exactly π²/6.",
+   "tags": [
+    "Basel problem",
+    "Leonhard Euler",
+    "Jacob Bernoulli",
+    "Johann Bernoulli",
+    "pi",
+    "infinite series",
+    "Basel",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "George G. Szpiro, The Secret Life of Numbers (Joseph Henry Press / National Academies, 2006), Kap. „The Basel Problem“",
+  "Leonhard Euler, De summis serierum reciprocarum (E41), vorgetragen 5. Dezember 1735 in St. Petersburg",
+  "Jakob Bernoulli, Tractatus de seriebus infinitis (1689)",
+  "Plus Magazine (University of Cambridge), The Basel problem"
+ ]
+}
