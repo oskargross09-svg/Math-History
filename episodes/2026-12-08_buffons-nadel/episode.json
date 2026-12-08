@@ -1,0 +1,227 @@
+{
+ "slug": "buffons-nadel",
+ "date": "2026-12-08",
+ "thema": "Buffons Nadel: Pi mit Stöckchen auf dem Boden",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Kann man Pi ausrechnen, indem man Stöckchen auf den Boden wirft?",
+   "en": "Can you calculate pi by tossing sticks on the floor?"
+  },
+  {
+   "id": "buffon",
+   "de": "Paris, 1733: Der junge Georges-Louis Leclerc de Buffon stellt der Akademie ein Glücksspiel vor.",
+   "en": "Paris, 1733: young Georges-Louis Leclerc de Buffon shows the Academy a game of chance."
+  },
+  {
+   "id": "muenze",
+   "de": "Eine Münze fällt auf einen Fliesenboden. Trifft sie eine Fuge oder nicht?",
+   "en": "A coin falls on a tiled floor. Bet: will it touch a line or not?"
+  },
+  {
+   "id": "nadel",
+   "de": "Dann nimmt er eine Nadel und einen Boden mit Linien. Wie oft kreuzt sie eine Linie?",
+   "en": "Then he takes a needle and a floor ruled with lines. How often does it cross one?"
+  },
+  {
+   "id": "antwort",
+   "de": "Ist die Nadel so lang wie der Abstand, lautet die Antwort: zwei durch Pi. Also etwa vierundsechzig von hundert Würfen.",
+   "en": "If the needle matches the gap, the answer is two over pi: about sixty-four throws in a hundred."
+  },
+  {
+   "id": "laplace",
+   "de": "1812 schlägt Laplace vor: Wirf ganz oft, zähle die Treffer – und du bekommst Pi. Aus purem Zufall!",
+   "en": "In 1812, Laplace suggests: throw many times, count the hits – out comes pi. From pure chance!"
+  },
+  {
+   "id": "lazzarini",
+   "de": "1901 wirft der Italiener Mario Lazzarini 3408 Mal. Ergebnis: Pi auf sechs Stellen genau!",
+   "en": "In 1901, Italian Mario Lazzarini throws 3,408 times. Result: pi to six decimal places!"
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Viel zu genau! Ein Treffer mehr, und das Ergebnis wäre deutlich schlechter. Vermutlich hat er geschummelt.",
+   "en": "Fun fact: way too good! One more hit, and the result gets much worse. He probably cheated."
+  }
+ ],
+ "say": {
+  "de": {
+   "1733": "siebzehnhundertdreiunddreißig",
+   "1812": "achtzehnhundertzwölf",
+   "1901": "neunzehnhunderteins",
+   "3408": "dreitausendvierhundertacht",
+   "Georges-Louis Leclerc de Buffon": "Schorsch Lui Löklär dö Büfong",
+   "Laplace": "Laplass",
+   "Lazzarini": "Lazzarini"
+  },
+  "en": {
+   "1733": "seventeen thirty-three",
+   "1812": "eighteen twelve",
+   "1901": "nineteen oh one",
+   "3,408": "three thousand four hundred and eight",
+   "Georges-Louis Leclerc de Buffon": "Zhorzh Loo-ee Luh-clair duh Boo-fon",
+   "Laplace": "La-plahss",
+   "Lazzarini": "Lat-sa-ree-nee"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Kann man Pi ausrechnen, indem man Stöckchen auf den Boden wirft?",
+   "ort1": "Paris, 1733",
+   "name_b": "Georges-Louis Leclerc de Buffon",
+   "akad": "Akademie",
+   "spiel": "Glücksspiel!",
+   "muenze_t": "Das Fliesenspiel",
+   "fuge_t": "Fuge?",
+   "nadel_t": "Die Nadel",
+   "wuerfe_l": "Würfe",
+   "treffer_l": "Treffer",
+   "antwort_t": "Die Antwort",
+   "bed": "Nadel = Abstand",
+   "anteil": "≈ 64 von 100",
+   "ort2": "Paris, 1812",
+   "name_l": "Pierre-Simon Laplace",
+   "zufall": "Zufall!",
+   "sep": ",",
+   "ort3": "Italien, 1901",
+   "name_z": "Mario Lazzarini",
+   "wert": "3,1415929",
+   "echt": "= 3,1415926…",
+   "fun": "Übrigens",
+   "row1": "1808 Treffer:",
+   "row2": "1809 Treffer:",
+   "wert2": "3,1399",
+   "schummel": "Geschummelt?",
+   "quelle": "Quellen: Buffon, Essai d'arithmétique morale · Encycl. of Math. · Badger",
+   "kw": {
+    "pi": "Pi",
+    "stoeck": "Stöckchen",
+    "boden": "Boden",
+    "jahr": "1733",
+    "name": "Georges-Louis",
+    "akad": "Akademie",
+    "spiel": "Glücksspiel",
+    "muenze": "Münze",
+    "fuge": "Fuge",
+    "frage": "oder nicht",
+    "nadel": "Nadel",
+    "linien": "Linien",
+    "kreuzt": "kreuzt",
+    "lang": "so lang",
+    "abstand": "Abstand",
+    "zwei": "zwei durch Pi",
+    "anteil": "vierundsechzig",
+    "lname": "Laplace",
+    "oft": "ganz oft",
+    "treffer": "Treffer",
+    "pi2": "bekommst Pi",
+    "zufall": "Zufall",
+    "jahr3": "1901",
+    "lname2": "Mario Lazzarini",
+    "wuerfe": "3408",
+    "genau": "sechs Stellen",
+    "zugenau": "zu genau",
+    "mehr": "Ein Treffer mehr",
+    "schlechter": "schlechter",
+    "schummel": "geschummelt"
+   }
+  },
+  "en": {
+   "hook": "Can you calculate pi by tossing sticks on the floor?",
+   "ort1": "Paris, 1733",
+   "name_b": "Georges-Louis Leclerc de Buffon",
+   "akad": "Academy",
+   "spiel": "A game of chance!",
+   "muenze_t": "The tile game",
+   "fuge_t": "On a line?",
+   "nadel_t": "The needle",
+   "wuerfe_l": "Throws",
+   "treffer_l": "Hits",
+   "antwort_t": "The answer",
+   "bed": "needle = gap",
+   "anteil": "≈ 64 in 100",
+   "ort2": "Paris, 1812",
+   "name_l": "Pierre-Simon Laplace",
+   "zufall": "Pure chance!",
+   "sep": ".",
+   "ort3": "Italy, 1901",
+   "name_z": "Mario Lazzarini",
+   "wert": "3.1415929",
+   "echt": "= 3.1415926…",
+   "fun": "Fun fact",
+   "row1": "1808 hits:",
+   "row2": "1809 hits:",
+   "wert2": "3.1399",
+   "schummel": "Cheated?",
+   "quelle": "Sources: Buffon, Essai d'arithmétique morale · Encycl. of Math. · Badger",
+   "kw": {
+    "pi": "pi",
+    "stoeck": "sticks",
+    "boden": "floor",
+    "jahr": "1733",
+    "name": "Georges-Louis",
+    "akad": "Academy",
+    "spiel": "game of chance",
+    "muenze": "coin",
+    "fuge": "a line",
+    "frage": "touch",
+    "nadel": "needle",
+    "linien": "lines",
+    "kreuzt": "cross",
+    "lang": "matches",
+    "abstand": "gap",
+    "zwei": "two over pi",
+    "anteil": "sixty-four",
+    "lname": "Laplace",
+    "oft": "many times",
+    "treffer": "hits",
+    "pi2": "out comes pi",
+    "zufall": "chance",
+    "jahr3": "1901",
+    "lname2": "Mario Lazzarini",
+    "wuerfe": "3,408",
+    "genau": "six decimal",
+    "zugenau": "too good",
+    "mehr": "One more hit",
+    "schlechter": "worse",
+    "schummel": "cheated"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Pi mit Stöckchen ausrechnen? Buffons Nadel",
+   "description": "1733 stellte Buffon der Pariser Akademie ein Glücksspiel vor – daraus wurde das berühmte Nadelproblem: Eine Nadel, so lang wie der Linienabstand, kreuzt mit Wahrscheinlichkeit 2/π eine Linie. 1901 wollte Mario Lazzarini so π auf sechs Stellen genau getroffen haben – verdächtig genau.",
+   "tags": [
+    "Buffons Nadel",
+    "Buffon",
+    "Pi",
+    "Wahrscheinlichkeit",
+    "Laplace",
+    "Lazzarini",
+    "Monte-Carlo",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "Calculating pi by tossing sticks? Buffon's needle",
+   "description": "In 1733, Buffon presented a game of chance to the Paris Academy – it became the famous needle problem: a needle as long as the gap between lines crosses one with probability 2/π. In 1901, Mario Lazzarini claimed to hit π to six decimal places this way – suspiciously precise.",
+   "tags": [
+    "Buffon's needle",
+    "Buffon",
+    "pi",
+    "probability",
+    "Laplace",
+    "Lazzarini",
+    "Monte Carlo",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "Georges-Louis Leclerc de Buffon, Essai d'arithmétique morale, Histoire naturelle, Supplément IV (1777)",
+  "Encyclopedia of Mathematics (Springer/EMS), „Buffon, Georges-Louis Leclerc“ und „Buffon problem“",
+  "Pierre-Simon Laplace, Théorie analytique des probabilités (1812)",
+  "Lee Badger, „Lazzarini's Lucky Approximation of π“, Mathematics Magazine 67 (1994)"
+ ]
+}
