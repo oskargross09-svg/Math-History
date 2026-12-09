@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-09_tartaglia-cardano.json
+run: 20261209T005317
+Fertig: https://youtu.be/qSOAE8kNFSo
+Status: private
+VIDEO_ID=qSOAE8kNFSo
+Veröffentlichung geplant: 2026-12-09T21:00:00Z
+rc=0
