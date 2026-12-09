@@ -1,0 +1,249 @@
+{
+ "slug": "tartaglia-cardano",
+ "date": "2026-12-09",
+ "thema": "Tartaglia gegen Cardano: der Streit um die kubische Gleichung",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Ein Schwur, ein Geheimnis, ein Duell – wem gehört diese Formel?",
+   "en": "An oath, a secret, a duel – whose formula is this?"
+  },
+  {
+   "id": "tartaglia",
+   "de": "Brescia, 1512: Ein Säbel verletzt den jungen Niccolò am Kiefer. Seitdem heisst er Tartaglia: Stotterer.",
+   "en": "1512: a saber cuts young Niccolò's jaw. Ever after, he's Tartaglia: the stammerer."
+  },
+  {
+   "id": "duell",
+   "de": "1535 fordert ihn Fior zum Duell – mit einer Geheimformel für x hoch drei.",
+   "en": "In 1535, Fior challenges him to a duel – with a secret formula for x cubed."
+  },
+  {
+   "id": "nacht",
+   "de": "Doch Tartaglia knackt sie in einer Nacht – und löst dreissig Aufgaben in unter zwei Stunden!",
+   "en": "But Tartaglia cracks it in one night – and solves all thirty in under two hours!"
+  },
+  {
+   "id": "cardano",
+   "de": "1539 schwört Cardano, die Formel nie zu verraten. Tartaglia verrät sie ihm – als Gedicht.",
+   "en": "1539: Cardano swears never to tell. Tartaglia gives him the formula – as a poem."
+  },
+  {
+   "id": "bologna",
+   "de": "Später sieht Cardano ein Heft von Fiors Lehrer del Ferro. Die Formel steht schon drin!",
+   "en": "Later, Cardano sees del Ferro's old notebook. The formula is already in it!"
+  },
+  {
+   "id": "buch",
+   "de": "1545 druckt er sie in der Ars Magna, mit beiden Namen. Tartaglia tobt!",
+   "en": "In 1545, he prints it in Ars Magna, naming both. Tartaglia is furious!"
+  },
+  {
+   "id": "ferrari",
+   "de": "1548: Duell gegen Cardanos Schüler Ferrari. Tartaglia reist noch in der Nacht ab.",
+   "en": "1548: a duel with Cardano's student Ferrari. Tartaglia leaves that same night."
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Heute heisst sie Cardanische Formel. Pech, Tartaglia!",
+   "en": "Fun fact: it's now called Cardano's formula. Tough luck, Tartaglia!"
+  }
+ ],
+ "say": {
+  "de": {
+   "1512": "fünfzehnhundertzwölf",
+   "1535": "fünfzehnhundertfünfunddreißig",
+   "1539": "fünfzehnhundertneununddreißig",
+   "1545": "fünfzehnhundertfünfundvierzig",
+   "1548": "fünfzehnhundertachtundvierzig",
+   "dreissig": "dreißig",
+   "heisst": "heißt",
+   "Brescia": "Breschia",
+   "Niccolò": "Nikkolo",
+   "Tartaglia": "Tartalja",
+   "Cardanische": "Kardanische",
+   "Cardano": "Kardano",
+   "Ars Magna": "Arz Magna"
+  },
+  "en": {
+   "1512": "fifteen twelve",
+   "1535": "fifteen thirty-five",
+   "1539": "fifteen thirty-nine",
+   "1545": "fifteen forty-five",
+   "1548": "fifteen forty-eight",
+   "Brescia": "Bresha",
+   "Niccolò": "Nicolo",
+   "Tartaglia": "Tar-tah-lya",
+   "Cardano": "Car-dah-no",
+   "del Ferro": "del Fairo"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Ein Schwur, ein Geheimnis, ein Duell – wem gehört diese Formel?",
+   "formel": "x³ + px = q",
+   "ort1": "Brescia, 1512",
+   "name_n": "Niccolò Fontana",
+   "tname": "Tartaglia",
+   "stotter": "= „Stotterer“",
+   "duell_t": "Das Duell, 1535",
+   "name_f": "Antonio Maria Fior",
+   "geheim": "geheim!",
+   "ort_n": "13. Februar 1535",
+   "aufg": "30 Aufgaben",
+   "zeit": "< 2 Stunden",
+   "ort2": "Mailand, 1539",
+   "name_c": "Girolamo Cardano",
+   "schwur": "„Ich schwöre!“",
+   "vers": "„Quando chel cubo …“",
+   "ort3": "Bologna, 1543",
+   "name_d": "Scipione del Ferro",
+   "ferro_note": "Fiors Lehrer · Formel um 1515",
+   "ort4": "1545",
+   "ars": "ARS MAGNA",
+   "credit1": "del Ferro",
+   "credit2": "Tartaglia",
+   "ort5": "Mailand, 1548",
+   "name_fe": "Lodovico Ferrari",
+   "fun": "Übrigens",
+   "cform": "Cardanische Formel",
+   "quelle": "Quellen: MacTutor (St Andrews) · Britannica · Dict. of Sci. Biography",
+   "kw": {
+    "schwur": "Schwur",
+    "geheim": "Geheimnis",
+    "duell": "Duell",
+    "formel": "Formel",
+    "saebel": "Säbel",
+    "kiefer": "Kiefer",
+    "tname": "Tartaglia",
+    "stotter": "Stotterer",
+    "fior": "Fior",
+    "duell2": "Duell",
+    "geheim2": "Geheimformel",
+    "x3": "x hoch drei",
+    "nacht": "Nacht",
+    "selbst": "knackt",
+    "dreissig": "dreissig",
+    "stunden": "zwei Stunden",
+    "cname": "Cardano",
+    "schwoert": "schwört",
+    "verraet": "verrät",
+    "gedicht": "Gedicht",
+    "heft": "Heft",
+    "ferro": "del Ferro",
+    "drin": "schon drin",
+    "druckt": "druckt",
+    "ars": "Ars Magna",
+    "beide": "beiden Namen",
+    "tobt": "tobt",
+    "fduell": "Duell",
+    "fname": "Ferrari",
+    "nacht2": "Nacht",
+    "reist": "reist",
+    "cform": "Cardanische Formel",
+    "pech": "Pech"
+   }
+  },
+  "en": {
+   "hook": "An oath, a secret, a duel – whose formula is this?",
+   "formel": "x³ + px = q",
+   "ort1": "Brescia, 1512",
+   "name_n": "Niccolò Fontana",
+   "tname": "Tartaglia",
+   "stotter": "= “the stammerer”",
+   "duell_t": "The duel, 1535",
+   "name_f": "Antonio Maria Fior",
+   "geheim": "secret!",
+   "ort_n": "February 13, 1535",
+   "aufg": "30 problems",
+   "zeit": "< 2 hours",
+   "ort2": "Milan, 1539",
+   "name_c": "Girolamo Cardano",
+   "schwur": "“I swear!”",
+   "vers": "“Quando chel cubo …”",
+   "ort3": "Bologna, 1543",
+   "name_d": "Scipione del Ferro",
+   "ferro_note": "Fior's teacher · formula c. 1515",
+   "ort4": "1545",
+   "ars": "ARS MAGNA",
+   "credit1": "del Ferro",
+   "credit2": "Tartaglia",
+   "ort5": "Milan, 1548",
+   "name_fe": "Lodovico Ferrari",
+   "fun": "Fun fact",
+   "cform": "Cardano's formula",
+   "quelle": "Sources: MacTutor (St Andrews) · Britannica · Dict. of Sci. Biography",
+   "kw": {
+    "schwur": "oath",
+    "geheim": "secret",
+    "duell": "duel",
+    "formel": "formula",
+    "saebel": "saber",
+    "kiefer": "jaw",
+    "tname": "Tartaglia",
+    "stotter": "stammerer",
+    "fior": "Fior",
+    "duell2": "duel",
+    "geheim2": "secret formula",
+    "x3": "x cubed",
+    "nacht": "night",
+    "selbst": "cracks it",
+    "dreissig": "thirty",
+    "stunden": "two hours",
+    "cname": "Cardano",
+    "schwoert": "swears",
+    "verraet": "gives him",
+    "gedicht": "poem",
+    "heft": "notebook",
+    "ferro": "del Ferro",
+    "drin": "already in it",
+    "druckt": "prints",
+    "ars": "Ars Magna",
+    "beide": "naming both",
+    "tobt": "furious",
+    "fduell": "duel",
+    "fname": "Ferrari",
+    "nacht2": "night",
+    "reist": "leaves",
+    "cform": "Cardano's formula",
+    "pech": "Tough luck"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Tartaglia gegen Cardano: Wem gehört die Formel für x³?",
+   "description": "1535 knackte Niccolò Tartaglia die kubische Gleichung und gewann ein Mathe-Duell. 1539 verriet er seine Formel als Gedicht an Girolamo Cardano – gegen einen Schwur. Cardano druckte sie 1545 in der Ars Magna, nachdem er del Ferros ältere Lösung gesehen hatte; heute heisst sie Cardanische Formel.",
+   "tags": [
+    "Tartaglia",
+    "Cardano",
+    "Cardanische Formel",
+    "kubische Gleichung",
+    "Ars Magna",
+    "del Ferro",
+    "Renaissance",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "Tartaglia vs. Cardano: who owns the formula for x³?",
+   "description": "In 1535, Niccolò Tartaglia cracked the cubic equation and won a math duel. In 1539 he revealed his method to Girolamo Cardano as a poem – after Cardano swore an oath. Cardano published it in Ars Magna in 1545, after seeing del Ferro's older solution; today it's called Cardano's formula.",
+   "tags": [
+    "Tartaglia",
+    "Cardano",
+    "Cardano's formula",
+    "cubic equation",
+    "Ars Magna",
+    "del Ferro",
+    "Renaissance",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "J. J. O'Connor, E. F. Robertson: „Niccolò Fontana Tartaglia“, MacTutor History of Mathematics (University of St Andrews)",
+  "J. J. O'Connor, E. F. Robertson: „Scipione del Ferro“, MacTutor History of Mathematics (University of St Andrews)",
+  "Encyclopaedia Britannica: „Niccolò Fontana Tartaglia“",
+  "Dictionary of Scientific Biography: „Tartaglia (Fontana), Niccolò“"
+ ]
+}
