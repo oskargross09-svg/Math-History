@@ -1,0 +1,250 @@
+{
+ "slug": "newton-leibniz",
+ "date": "2026-12-10",
+ "thema": "Newton gegen Leibniz: Wer erfand die Infinitesimalrechnung?",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Newton oder Leibniz: Wer hat die Infinitesimalrechnung erfunden?",
+   "en": "Newton or Leibniz: who invented calculus?"
+  },
+  {
+   "id": "newton",
+   "de": "1665 schliesst die Pest die Uni Cambridge. Zuhause erfindet der junge Newton seine Fluxionen – veröffentlicht aber nichts.",
+   "en": "1665: the plague shuts Cambridge. At home, young Newton invents his fluxions – but publishes nothing."
+  },
+  {
+   "id": "leibniz",
+   "de": "Zehn Jahre später, in Paris: Leibniz findet dieselbe Rechnung. Mit d x und dem langen S.",
+   "en": "Ten years later, in Paris, Leibniz finds the same method. With d x and a long S."
+  },
+  {
+   "id": "brief",
+   "de": "1676 schreibt Newton einen Brief für Leibniz. Sein Geheimnis versteckt er als Buchstabensalat.",
+   "en": "In 1676, Newton writes a letter to Leibniz. He hides his secret as a jumble of letters."
+  },
+  {
+   "id": "druck",
+   "de": "1684 veröffentlicht Leibniz seine Methode – als Erster.",
+   "en": "In 1684, Leibniz publishes his method – first."
+  },
+  {
+   "id": "vorwurf",
+   "de": "In England heisst es: Leibniz hat abgeschrieben! Er beschwert sich bei der Royal Society.",
+   "en": "Later, England cries: Leibniz copied! He complains to the Royal Society."
+  },
+  {
+   "id": "praesident",
+   "de": "Deren Präsident? Isaac Newton. Ein Ausschuss prüft – den Bericht schreibt Newton selbst!",
+   "en": "Its president? Isaac Newton. A committee investigates – and Newton writes the report himself!"
+  },
+  {
+   "id": "urteil",
+   "de": "Urteil 1712: Newton war zuerst. Leibniz wird nicht einmal befragt.",
+   "en": "The 1712 verdict: Newton came first. Leibniz isn't even asked."
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Heute gelten beide als Erfinder. Und du rechnest mit Leibniz' Zeichen!",
+   "en": "Fun fact: today both count as inventors. And you still use Leibniz's symbols!"
+  }
+ ],
+ "say": {
+  "de": {
+   "1665": "sechzehnhundertfünfundsechzig",
+   "1676": "sechzehnhundertsechsundsiebzig",
+   "1684": "sechzehnhundertvierundachtzig",
+   "1712": "siebzehnhundertzwölf",
+   "schliesst": "schließt",
+   "heisst": "heißt",
+   "Leibniz'": "Leibniz",
+   "Isaac Newton": "Eisek Njuten",
+   "Newton": "Njuten",
+   "Cambridge": "Kehmbritsch",
+   "Royal Society": "Reujel Ssossaieti",
+   "Paris": "Pariss",
+   "d x": "de iks",
+   "langen S": "langen Ess"
+  },
+  "en": {
+   "1665": "sixteen sixty-five",
+   "1676": "sixteen seventy-six",
+   "1684": "sixteen eighty-four",
+   "1712": "seventeen twelve",
+   "Leibniz's": "Lybe-nitses",
+   "Leibniz": "Lybe-nits",
+   "d x": "dee ex",
+   "long S": "long ess"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Newton oder Leibniz: Wer hat die Infinitesimalrechnung erfunden?",
+   "ort1": "England, 1665",
+   "name_n": "Isaac Newton, 22",
+   "pest": "Pest!",
+   "uni": "Uni Cambridge",
+   "flux": "Fluxionen",
+   "nichts": "veröffentlicht: nichts",
+   "ort2": "Paris, 1675",
+   "name_l": "Gottfried Wilhelm Leibniz",
+   "dx": "dx",
+   "snote": "langes S = Summe",
+   "ort3": "1676",
+   "brief_n": "Brief an Leibniz (über London)",
+   "anagramm": "6accdæ13eff7i3l9n4o4qrr4s8t12ux",
+   "ana_note": "= Newtons Methode, als Buchstaben-Rätsel",
+   "ort4": "Leipzig, 1684",
+   "acta": "Acta Eruditorum",
+   "nova": "„Nova Methodus“",
+   "erster": "1.",
+   "ort5": "Der Vorwurf",
+   "abgeschr": "„Abgeschrieben!“",
+   "rs": "Royal Society, London",
+   "ort6": "Royal Society",
+   "praes": "Präsident",
+   "ausschuss": "Ausschuss",
+   "bericht": "Bericht",
+   "ort7": "1712",
+   "urteil": "Newton = Erster!",
+   "gefragt": "befragt?",
+   "fun": "Übrigens",
+   "beide": "beide unabhängig",
+   "quelle": "Quellen: MacTutor (St Andrews) · Newton Project (Oxford) · Britannica",
+   "kw": {
+    "newton": "Newton",
+    "leibniz": "Leibniz",
+    "erfunden": "erfunden",
+    "pest": "Pest",
+    "uni": "Cambridge",
+    "zuhause": "Zuhause",
+    "flux": "Fluxionen",
+    "nichts": "nichts",
+    "paris": "Paris",
+    "dieselbe": "dieselbe",
+    "dx": "d x",
+    "langS": "langen S",
+    "brief": "Brief",
+    "geheim": "Geheimnis",
+    "salat": "Buchstabensalat",
+    "veroeff": "veröffentlicht",
+    "erster": "Erster",
+    "england": "England",
+    "abgeschr": "abgeschrieben",
+    "beschwert": "beschwert",
+    "rs": "Royal Society",
+    "praes": "Präsident",
+    "isaac": "Isaac Newton",
+    "ausschuss": "Ausschuss",
+    "bericht": "Bericht",
+    "selbst": "selbst",
+    "zuerst": "zuerst",
+    "befragt": "befragt",
+    "beide": "beide",
+    "zeichen2": "Zeichen"
+   }
+  },
+  "en": {
+   "hook": "Newton or Leibniz: who invented calculus?",
+   "ort1": "England, 1665",
+   "name_n": "Isaac Newton, 22",
+   "pest": "Plague!",
+   "uni": "Cambridge University",
+   "flux": "fluxions",
+   "nichts": "published: nothing",
+   "ort2": "Paris, 1675",
+   "name_l": "Gottfried Wilhelm Leibniz",
+   "dx": "dx",
+   "snote": "long S = sum",
+   "ort3": "1676",
+   "brief_n": "Letter to Leibniz (via London)",
+   "anagramm": "6accdæ13eff7i3l9n4o4qrr4s8t12ux",
+   "ana_note": "= Newton's method, as a letter puzzle",
+   "ort4": "Leipzig, 1684",
+   "acta": "Acta Eruditorum",
+   "nova": "“Nova Methodus”",
+   "erster": "1st",
+   "ort5": "The accusation",
+   "abgeschr": "“He copied!”",
+   "rs": "Royal Society, London",
+   "ort6": "Royal Society",
+   "praes": "President",
+   "ausschuss": "Committee",
+   "bericht": "Report",
+   "ort7": "1712",
+   "urteil": "Newton = first!",
+   "gefragt": "asked?",
+   "fun": "Fun fact",
+   "beide": "both, independently",
+   "quelle": "Sources: MacTutor (St Andrews) · Newton Project (Oxford) · Britannica",
+   "kw": {
+    "newton": "Newton",
+    "leibniz": "Leibniz",
+    "erfunden": "invented",
+    "pest": "plague",
+    "uni": "Cambridge",
+    "zuhause": "At home",
+    "flux": "fluxions",
+    "nichts": "nothing",
+    "paris": "Paris",
+    "dieselbe": "same",
+    "dx": "d x",
+    "langS": "long S",
+    "brief": "letter",
+    "geheim": "secret",
+    "salat": "jumble",
+    "veroeff": "publishes",
+    "erster": "first",
+    "england": "England",
+    "abgeschr": "copied",
+    "beschwert": "complains",
+    "rs": "Royal Society",
+    "praes": "president",
+    "isaac": "Isaac Newton",
+    "ausschuss": "committee",
+    "bericht": "report",
+    "selbst": "himself",
+    "zuerst": "first",
+    "befragt": "asked",
+    "beide": "both",
+    "zeichen2": "symbols"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Newton gegen Leibniz: Wer erfand die Infinitesimalrechnung?",
+   "description": "Newton entwickelte seine Fluxionen ab 1665, veröffentlichte aber nichts – Leibniz fand die Rechnung um 1675 unabhängig und publizierte sie 1684. Im Prioritätsstreit urteilte 1712 ein Ausschuss der Royal Society für Newton; den Bericht hatte Newton, Präsident der Gesellschaft, selbst geschrieben. Heute gelten beide als Erfinder – und wir rechnen mit Leibniz' Zeichen dx und ∫.",
+   "tags": [
+    "Newton",
+    "Leibniz",
+    "Infinitesimalrechnung",
+    "Integral",
+    "Ableitung",
+    "Royal Society",
+    "Prioritätsstreit",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "Newton vs. Leibniz: who really invented calculus?",
+   "description": "Newton worked out his fluxions from 1665 but published nothing – Leibniz found calculus independently around 1675 and published it in 1684. In 1712 a Royal Society committee ruled for Newton; the report was written by Newton himself, the Society's president. Today both count as inventors – and we use Leibniz's symbols dx and ∫.",
+   "tags": [
+    "Newton",
+    "Leibniz",
+    "calculus",
+    "integral",
+    "derivative",
+    "Royal Society",
+    "priority dispute",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "J. J. O'Connor, E. F. Robertson: „Gottfried Wilhelm von Leibniz“, MacTutor History of Mathematics (University of St Andrews)",
+  "Charles Bossut on Leibniz and Newton, MacTutor History of Mathematics (University of St Andrews)",
+  "The Newton Project (University of Oxford): „Newton's Life and Work at a Glance“",
+  "Encyclopaedia Britannica: „Mathematics – Newton and Leibniz“"
+ ]
+}
