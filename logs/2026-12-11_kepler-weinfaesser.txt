@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-11_kepler-weinfaesser.json
+run: 20261211T005155
+Fertig: https://youtu.be/ZtHz-wpKgSI
+Status: private
+VIDEO_ID=ZtHz-wpKgSI
+Veröffentlichung geplant: 2026-12-11T21:00:00Z
+rc=0
