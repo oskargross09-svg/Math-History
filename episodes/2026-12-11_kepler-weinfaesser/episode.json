@@ -1,0 +1,212 @@
+{
+ "slug": "kepler-weinfaesser",
+ "date": "2026-12-11",
+ "thema": "Kepler und die Weinfässer (Nova Stereometria, 1615)",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Warum schrieb Johannes Kepler ein Buch über Weinfässer?",
+   "en": "Why did Johannes Kepler write a book about wine barrels?"
+  },
+  {
+   "id": "hochzeit",
+   "de": "Oktober 1613: Kepler heiratet. Für das Fest kauft er Wein – gleich fassweise.",
+   "en": "October 1613: Kepler gets married. For the party, he buys wine – by the barrel."
+  },
+  {
+   "id": "rute",
+   "de": "Der Händler misst mit einem Stab: schräg durchs Spundloch bis in die Ecke gegenüber. Diese Länge bestimmt den Preis.",
+   "en": "The merchant measures with a rod: diagonally through the bung hole to the far corner. That length sets the price."
+  },
+  {
+   "id": "zweifel",
+   "de": "Kepler stutzt: Ein dickes und ein schlankes Fass – gleicher Stab, aber ganz verschieden viel Wein!",
+   "en": "Kepler frowns: a fat barrel and a slim one – same rod, but very different amounts of wine!"
+  },
+  {
+   "id": "scheiben",
+   "de": "Also rechnet er nach. Er zerlegt das Fass in Gedanken in hauchdünne Scheiben und zählt sie zusammen.",
+   "en": "So he does the math. He imagines the barrel cut into paper-thin slices and adds them all up."
+  },
+  {
+   "id": "buch",
+   "de": "1615 erscheint sein Buch: Neue Stereometrie der Weinfässer. Das erste Buch, das je in Linz gedruckt wurde.",
+   "en": "In 1615 his book comes out: New Stereometry of Wine Barrels. The first book ever printed in Linz."
+  },
+  {
+   "id": "ergebnis",
+   "de": "Das Ergebnis? Österreichs Fässer hatten genau eine Form, bei der die Stab-Methode ziemlich gut passt.",
+   "en": "The result? Austrian barrels happened to have just the shape where the rod method works pretty well."
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Seine Keplersche Fassregel steht bis heute in Schulbüchern. Prost!",
+   "en": "Fun fact: German schools still teach Kepler's barrel rule today. Cheers!"
+  }
+ ],
+ "say": {
+  "de": {
+   "1613": "sechzehnhundertdreizehn",
+   "1615": "sechzehnhundertfünfzehn",
+   "Stab-Methode": "Stabmethode"
+  },
+  "en": {
+   "1613": "sixteen thirteen",
+   "1615": "sixteen fifteen"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Warum schrieb Johannes Kepler ein Buch über Weinfässer?",
+   "ort2": "Eferding bei Linz, 1613",
+   "paar": "Johannes Kepler & Susanna Reuttinger",
+   "ort3": "Der Messstab",
+   "laenge": "Länge",
+   "preis": "Länge = Preis",
+   "ort4": "Gleicher Stab?",
+   "dick": "dick",
+   "schlank": "schlank",
+   "gleich": "Stab gleich lang",
+   "ort5": "Keplers Trick",
+   "summe": "Volumen = alle Scheiben",
+   "ort6": "Linz, 1615",
+   "titel1": "Nova Stereometria",
+   "titel2": "Doliorum Vinariorum",
+   "ueber": "„Neue Stereometrie der Weinfässer“",
+   "erstes": "erstes in Linz gedrucktes Buch",
+   "ort7": "Das Ergebnis",
+   "achseF": "Fass-Form",
+   "achseW": "Wein",
+   "passt": "passt gut!",
+   "fun": "Übrigens",
+   "formel": "h/6 · (G + 4M + D)",
+   "regel": "Keplersche Fassregel",
+   "prost": "Prost!",
+   "quelle": "Quellen: MAA Convergence · MacTutor (St Andrews) · Museum Uni Tübingen",
+   "kw": {
+    "kepler": "Kepler",
+    "buch": "Buch",
+    "faesser": "Weinfässer",
+    "heiratet": "heiratet",
+    "wein": "Wein",
+    "fass": "fassweise",
+    "stab": "Stab",
+    "schraeg": "schräg",
+    "ecke": "Ecke",
+    "laenge": "Länge",
+    "preis": "Preis",
+    "dick": "dickes",
+    "schlank": "schlankes",
+    "gleich": "gleicher Stab",
+    "versch": "verschieden",
+    "rechnet": "rechnet",
+    "scheiben": "Scheiben",
+    "zaehlt": "zählt",
+    "zusammen": "zusammen",
+    "erscheint": "erscheint",
+    "titel": "Stereometrie",
+    "linz": "Linz",
+    "ergebnis": "Ergebnis",
+    "form": "Form",
+    "passt": "passt",
+    "regel": "Fassregel",
+    "schule": "Schulbüchern",
+    "prost": "Prost"
+   }
+  },
+  "en": {
+   "hook": "Why did Johannes Kepler write a book about wine barrels?",
+   "ort2": "Eferding near Linz, 1613",
+   "paar": "Johannes Kepler & Susanna Reuttinger",
+   "ort3": "The gauging rod",
+   "laenge": "length",
+   "preis": "length = price",
+   "ort4": "Same rod?",
+   "dick": "fat",
+   "schlank": "slim",
+   "gleich": "same rod length",
+   "ort5": "Kepler's trick",
+   "summe": "volume = all the slices",
+   "ort6": "Linz, 1615",
+   "titel1": "Nova Stereometria",
+   "titel2": "Doliorum Vinariorum",
+   "ueber": "“New Stereometry of Wine Barrels”",
+   "erstes": "first book printed in Linz",
+   "ort7": "The result",
+   "achseF": "barrel shape",
+   "achseW": "wine",
+   "passt": "works well!",
+   "fun": "Fun fact",
+   "formel": "h/6 · (B + 4M + T)",
+   "regel": "Kepler's barrel rule",
+   "prost": "Cheers!",
+   "quelle": "Sources: MAA Convergence · MacTutor (St Andrews) · Univ. Tübingen Museum",
+   "kw": {
+    "kepler": "Kepler",
+    "buch": "book",
+    "faesser": "wine barrels",
+    "heiratet": "married",
+    "wein": "wine",
+    "fass": "barrel",
+    "stab": "rod",
+    "schraeg": "diagonally",
+    "ecke": "corner",
+    "laenge": "length",
+    "preis": "price",
+    "dick": "fat",
+    "schlank": "slim",
+    "gleich": "same rod",
+    "versch": "different",
+    "rechnet": "math",
+    "scheiben": "slices",
+    "zaehlt": "adds",
+    "zusammen": "all up",
+    "erscheint": "comes out",
+    "titel": "Stereometry",
+    "linz": "Linz",
+    "ergebnis": "result",
+    "form": "shape",
+    "passt": "works",
+    "regel": "barrel rule",
+    "schule": "schools",
+    "prost": "Cheers"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Warum schrieb Kepler ein ganzes Buch über Weinfässer?",
+   "description": "Für seine Hochzeit 1613 kaufte Johannes Kepler Wein – und wunderte sich, wie der Händler das Fass mit einem einzigen schrägen Stab ausmass. Er rechnete selbst nach, zerlegte das Fass in hauchdünne Scheiben und schrieb 1615 die „Nova Stereometria doliorum vinariorum“, das erste in Linz gedruckte Buch. Daraus stammt die Keplersche Fassregel.",
+   "tags": [
+    "Kepler",
+    "Johannes Kepler",
+    "Keplersche Fassregel",
+    "Weinfass",
+    "Volumen",
+    "Nova Stereometria",
+    "Linz",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "Why did Kepler write a book about wine barrels?",
+   "description": "Buying wine for his wedding in 1613, Johannes Kepler wondered how the merchant could measure a barrel with a single diagonal rod. He did the math himself, slicing the barrel into paper-thin discs, and in 1615 published 'Nova Stereometria doliorum vinariorum', the first book printed in Linz. It gave us Kepler's barrel rule.",
+   "tags": [
+    "Kepler",
+    "Johannes Kepler",
+    "Kepler's barrel rule",
+    "wine barrel",
+    "volume",
+    "Nova Stereometria",
+    "Simpson's rule",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "MAA Convergence: „Kepler: The Volume of a Wine Barrel“ (Mathematical Association of America)",
+  "J. J. O'Connor, E. F. Robertson / D. Strick: „Johannes Kepler“, MacTutor History of Mathematics (University of St Andrews)",
+  "Museum der Universität Tübingen (MUT): „Das Fass und seine Formel“ (2019)",
+  "Wikipedia: „Johannes Kepler“ (Hochzeit 30. Oktober 1613; Nova stereometria 1615, erstes in Linz gedrucktes Buch)"
+ ]
+}
