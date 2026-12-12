@@ -1,0 +1,229 @@
+{
+ "slug": "descartes-fliege",
+ "date": "2026-12-12",
+ "thema": "Descartes und die Fliege an der Decke (Legende) – wie die Koordinaten entstanden",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Kann eine Fliege an der Decke die Mathematik verändern?",
+   "en": "Can a fly on the ceiling change mathematics?"
+  },
+  {
+   "id": "schule",
+   "de": "Der Schüler René Descartes ist oft krank. Darum darf er morgens im Bett bleiben – bis elf Uhr!",
+   "en": "Young René Descartes is often sick. So he's allowed to stay in bed in the morning – until eleven!"
+  },
+  {
+   "id": "fliege",
+   "de": "Der Sage nach liegt er eines Morgens wach und beobachtet eine Fliege an der Decke.",
+   "en": "Legend says one morning he lies awake, watching a fly on the ceiling."
+  },
+  {
+   "id": "frage",
+   "de": "Er grübelt: Wie sage ich genau, wo sie sitzt?",
+   "en": "He wonders: how could I say exactly where it is?"
+  },
+  {
+   "id": "idee",
+   "de": "Seine Idee: Miss den Abstand zu zwei Wänden! Zwei Zahlen – und jeder Punkt hat eine Adresse.",
+   "en": "His idea: measure its distance from two walls! Two numbers – and every point gets an address."
+  },
+  {
+   "id": "koord",
+   "de": "Drei nach rechts, zwei nach oben: Das sind Koordinaten!",
+   "en": "Three across, two up: those are coordinates!"
+  },
+  {
+   "id": "buch",
+   "de": "1637 erscheint sein Werk La Géométrie. Darin werden Kurven zu Gleichungen.",
+   "en": "In 1637 he publishes La Géométrie. In it, curves turn into equations."
+  },
+  {
+   "id": "name",
+   "de": "Darum heissen sie heute kartesische Koordinaten – nach Cartesius, seinem lateinischen Namen.",
+   "en": "That's why they're called Cartesian coordinates – from Cartesius, his Latin name."
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: 1649 lädt ihn Königin Christina nach Stockholm ein. Unterricht um fünf Uhr früh – ausgerechnet für den Langschläfer!",
+   "en": "Fun fact: in 1649 Queen Christina invites him to Stockholm. Lessons at five in the morning – for a man who loved to sleep in!"
+  }
+ ],
+ "say": {
+  "de": {
+   "René Descartes": "Renee Dekart",
+   "1637": "sechzehnhundertsiebenunddreißig",
+   "1649": "sechzehnhundertneunundvierzig",
+   "La Géométrie": "La Scheometrie",
+   "heissen": "heißen",
+   "Cartesius": "Kartesius",
+   "Christina": "Kristina"
+  },
+  "en": {
+   "René Descartes": "Ruh-nay Day-cart",
+   "1637": "sixteen thirty-seven",
+   "1649": "sixteen forty-nine",
+   "La Géométrie": "Lah Zhay-oh-may-tree",
+   "Cartesius": "Car-tee-zee-us"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Kann eine Fliege an der Decke die Mathematik verändern?",
+   "ort2": "La Flèche, Frankreich, um 1610",
+   "wer": "René Descartes (1596–1650)",
+   "elf": "11 Uhr",
+   "sage": "Der Sage nach …",
+   "decke": "Decke",
+   "ort4": "Wo sitzt die Fliege?",
+   "ort5": "Die Idee",
+   "wand": "Wand",
+   "wand2": "Wand",
+   "adresse": "Adresse: (3 | 2)",
+   "ort6": "Koordinaten",
+   "rechts": "3 nach rechts",
+   "oben": "2 nach oben",
+   "punkt": "(3 | 2)",
+   "ort7": "Leiden, 1637",
+   "titel1": "La Géométrie",
+   "kurve": "Kurve",
+   "gleichung": "y = x²",
+   "ort8": "Der Name",
+   "n1": "Descartes",
+   "n2": "Cartesius",
+   "n3": "kartesische Koordinaten",
+   "latein": "Latein",
+   "fun": "Übrigens",
+   "ort9": "Stockholm, 1649",
+   "uhr5": "5 Uhr früh!",
+   "quelle": "Quellen: MacTutor (St Andrews) · Plus Magazine · Linda Hall Library",
+   "kw": {
+    "fliege": "Fliege",
+    "decke": "Decke",
+    "mathe": "Mathematik",
+    "krank": "krank",
+    "bett": "Bett",
+    "elf": "elf Uhr",
+    "sage": "Sage",
+    "wach": "wach",
+    "beobachtet": "beobachtet",
+    "genau": "genau",
+    "sitzt": "sitzt",
+    "idee": "Idee",
+    "abstand": "Abstand",
+    "waende": "Wänden",
+    "zahlen": "Zwei Zahlen",
+    "adresse": "Adresse",
+    "rechts": "rechts",
+    "oben": "oben",
+    "koord": "Koordinaten",
+    "werk": "Werk",
+    "kurven": "Kurven",
+    "gleich": "Gleichungen",
+    "kartesisch": "kartesische",
+    "cartesius": "Cartesius",
+    "latein": "lateinischen",
+    "christina": "Christina",
+    "stockholm": "Stockholm",
+    "fuenf": "fünf Uhr",
+    "lang": "Langschläfer"
+   }
+  },
+  "en": {
+   "hook": "Can a fly on the ceiling change mathematics?",
+   "ort2": "La Flèche, France, c. 1610",
+   "wer": "René Descartes (1596–1650)",
+   "elf": "11 a.m.",
+   "sage": "Legend says …",
+   "decke": "ceiling",
+   "ort4": "Where is the fly?",
+   "ort5": "The idea",
+   "wand": "wall",
+   "wand2": "wall",
+   "adresse": "address: (3, 2)",
+   "ort6": "Coordinates",
+   "rechts": "3 across",
+   "oben": "2 up",
+   "punkt": "(3, 2)",
+   "ort7": "Leiden, 1637",
+   "titel1": "La Géométrie",
+   "kurve": "curve",
+   "gleichung": "y = x²",
+   "ort8": "The name",
+   "n1": "Descartes",
+   "n2": "Cartesius",
+   "n3": "Cartesian coordinates",
+   "latein": "Latin",
+   "fun": "Fun fact",
+   "ort9": "Stockholm, 1649",
+   "uhr5": "5 a.m.!",
+   "quelle": "Sources: MacTutor (St Andrews) · Plus Magazine · Linda Hall Library",
+   "kw": {
+    "fliege": "fly",
+    "decke": "ceiling",
+    "mathe": "mathematics",
+    "krank": "sick",
+    "bett": "bed",
+    "elf": "eleven",
+    "sage": "Legend",
+    "wach": "awake",
+    "beobachtet": "watching",
+    "genau": "exactly",
+    "sitzt": "where",
+    "idee": "idea",
+    "abstand": "distance",
+    "waende": "walls",
+    "zahlen": "Two numbers",
+    "adresse": "address",
+    "rechts": "across",
+    "oben": "up",
+    "koord": "coordinates",
+    "werk": "publishes",
+    "kurven": "curves",
+    "gleich": "equations",
+    "kartesisch": "Cartesian",
+    "cartesius": "Cartesius",
+    "latein": "Latin",
+    "christina": "Christina",
+    "stockholm": "Stockholm",
+    "fuenf": "five",
+    "lang": "sleep in"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Descartes und die Fliege an der Decke: So entstanden Koordinaten",
+   "description": "René Descartes durfte schon als Schüler morgens im Bett bleiben. Der Sage nach brachte ihn dort eine Fliege an der Decke auf die Idee, jeden Punkt mit zwei Zahlen zu beschreiben – die kartesischen Koordinaten. Sicher ist: 1637 machte seine „La Géométrie“ aus Kurven Gleichungen.",
+   "tags": [
+    "Descartes",
+    "René Descartes",
+    "Koordinatensystem",
+    "kartesische Koordinaten",
+    "La Géométrie",
+    "analytische Geometrie",
+    "Königin Christina",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "Descartes and the fly on the ceiling: where coordinates come from",
+   "description": "As a sickly schoolboy, René Descartes was allowed to stay in bed until late morning. Legend says a fly on the ceiling gave him the idea of describing every point with two numbers – Cartesian coordinates. What we know for sure: in 1637 his La Géométrie turned curves into equations.",
+   "tags": [
+    "Descartes",
+    "René Descartes",
+    "coordinate system",
+    "Cartesian coordinates",
+    "La Géométrie",
+    "analytic geometry",
+    "Queen Christina",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "J. J. O'Connor, E. F. Robertson: „René Descartes“, MacTutor History of Mathematics (University of St Andrews) – La Flèche ab 1607, darf wegen schwacher Gesundheit bis 11 Uhr im Bett bleiben; La Géométrie als Anhang des Discours, Leiden 1637; Stockholm 1649, Tod 11. Februar 1650",
+  "Plus Magazine (University of Cambridge): „Maths in a minute: Cartesian coordinates“ – „Legend has it that Descartes … was watching a fly on the ceiling“",
+  "Linda Hall Library, Scientist of the Day: „René Descartes“ – Unterricht für Königin Christina um 5 Uhr früh"
+ ]
+}
