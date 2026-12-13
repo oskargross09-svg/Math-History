@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-13_napier-logarithmen.json
+run: 20261213T005307
+Fertig: https://youtu.be/11Xblh17fsM
+Status: private
+VIDEO_ID=11Xblh17fsM
+Veröffentlichung geplant: 2026-12-13T21:00:00Z
+rc=0
