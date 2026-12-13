@@ -1,0 +1,245 @@
+{
+ "slug": "napier-logarithmen",
+ "date": "2026-12-13",
+ "thema": "John Napier erfindet die Logarithmen (1614) – aus Malrechnen wird Plusrechnen",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Wie verwandelt man Malrechnen in Plusrechnen?",
+   "en": "How do you turn multiplying into adding?"
+  },
+  {
+   "id": "astro",
+   "de": "Um 1600 multiplizieren Astronomen ständig riesige Zahlen. Das dauert ewig – und Fehler passieren leicht.",
+   "en": "Around 1600, astronomers multiply huge numbers all day long. It takes forever – and mistakes creep in."
+  },
+  {
+   "id": "napier",
+   "de": "Der schottische Gutsherr John Napier tüftelt über zwanzig Jahre an einem Trick.",
+   "en": "Scottish landowner John Napier spends over twenty years on a trick."
+  },
+  {
+   "id": "idee",
+   "de": "Die Idee: Jede Zahl bekommt eine Partnerzahl – ihren Logarithmus.",
+   "en": "The idea: every number gets a partner number – its logarithm."
+  },
+  {
+   "id": "rechnung",
+   "de": "Statt vier mal zweiunddreissig rechnest du zwei plus fünf gleich sieben. Und bei sieben steht: hundertachtundzwanzig!",
+   "en": "Instead of four times thirty-two, add two plus five: seven. And seven's partner is one hundred twenty-eight!"
+  },
+  {
+   "id": "buch",
+   "de": "1614 erscheint sein Buch voller Tabellen. Aus Malrechnen wird Plusrechnen!",
+   "en": "In 1614 he publishes his book, full of tables. Multiplying becomes adding!"
+  },
+  {
+   "id": "briggs",
+   "de": "Der Londoner Professor Henry Briggs ist begeistert und reist 1615 extra nach Edinburgh.",
+   "en": "Thrilled, London professor Henry Briggs travels to Edinburgh in 1615."
+  },
+  {
+   "id": "stille",
+   "de": "Es heisst, die beiden starrten sich fast eine Viertelstunde stumm an – vor lauter Bewunderung.",
+   "en": "It's said the two stared at each other silently for almost fifteen minutes – in pure admiration."
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Viele hielten Napier für einen Zauberer. Der Sage nach entlarvte er einen Dieb mit einem russgeschwärzten Hahn!",
+   "en": "Fun fact: many thought Napier was a wizard. Legend says he caught a thief with a soot-covered rooster!"
+  }
+ ],
+ "say": {
+  "de": {
+   "John Napier": "Dschon Nehpier",
+   "Napier": "Nehpier",
+   "Henry Briggs": "Henri Briggs",
+   "Edinburgh": "Edinbörra",
+   "1600": "sechzehnhundert",
+   "1614": "sechzehnhundertvierzehn",
+   "1615": "sechzehnhundertfünfzehn",
+   "zweiunddreissig": "zweiunddreißig",
+   "heisst": "heißt",
+   "russgeschwärzten": "rußgeschwärzten"
+  },
+  "en": {
+   "1600": "sixteen hundred",
+   "1614": "sixteen fourteen",
+   "1615": "sixteen fifteen"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Wie verwandelt man Malrechnen in Plusrechnen?",
+   "ort2": "Um 1600",
+   "zahl1": "7 384 921",
+   "zahl2": "× 5 016 377",
+   "ewig": "dauert ewig …",
+   "fehler": "Fehler!",
+   "ort3": "Schottland",
+   "wer": "John Napier (1550–1617)",
+   "jahre": "Jahre",
+   "trick": "Trick?",
+   "ort4": "Das Prinzip",
+   "zahl": "Zahl",
+   "partner": "Partner",
+   "log": "Logarithmus",
+   "ort5": "Plus statt mal",
+   "summe": "2 + 5 = 7",
+   "ergebnis": "4 × 32 = 128",
+   "ort6": "Edinburgh, 1614",
+   "tafeln": "Logarithmen-Tafeln",
+   "ort7": "Henry Briggs",
+   "prof": "Professor in London",
+   "london": "London",
+   "edin": "Edinburgh",
+   "jahr": "1615",
+   "ort8": "Edinburgh, 1615",
+   "minuten": "fast 15 Minuten Stille",
+   "fun": "Übrigens",
+   "zauberer": "Zauberer?",
+   "sage": "Der Sage nach …",
+   "quelle": "Quellen: MacTutor (St Andrews) · National Museums Scotland",
+   "kw": {
+    "mal": "Malrechnen",
+    "plus": "Plusrechnen",
+    "astro": "Astronomen",
+    "riesig": "riesige Zahlen",
+    "ewig": "ewig",
+    "fehler": "Fehler",
+    "schott": "schottische",
+    "napier": "John Napier",
+    "zwanzig": "zwanzig Jahre",
+    "trick": "Trick",
+    "zahl": "Jede Zahl",
+    "partner": "Partnerzahl",
+    "log": "Logarithmus",
+    "vier": "vier mal",
+    "zz": "zweiunddreissig",
+    "zweiplus": "zwei plus",
+    "sieben": "sieben",
+    "hundert": "hundertachtundzwanzig",
+    "buch": "Buch",
+    "tabellen": "Tabellen",
+    "bmal": "Malrechnen",
+    "bplus": "Plusrechnen",
+    "prof": "Professor",
+    "begeistert": "begeistert",
+    "reist": "reist",
+    "edin": "Edinburgh",
+    "starrten": "starrten",
+    "viertel": "Viertelstunde",
+    "stumm": "stumm",
+    "bewunderung": "Bewunderung",
+    "zauberer": "Zauberer",
+    "sage": "Sage",
+    "dieb": "Dieb",
+    "hahn": "Hahn"
+   }
+  },
+  "en": {
+   "hook": "How do you turn multiplying into adding?",
+   "ort2": "Around 1600",
+   "zahl1": "7,384,921",
+   "zahl2": "× 5,016,377",
+   "ewig": "takes forever …",
+   "fehler": "Oops!",
+   "ort3": "Scotland",
+   "wer": "John Napier (1550–1617)",
+   "jahre": "years",
+   "trick": "A trick?",
+   "ort4": "The principle",
+   "zahl": "number",
+   "partner": "partner",
+   "log": "logarithm",
+   "ort5": "Add, don't multiply",
+   "summe": "2 + 5 = 7",
+   "ergebnis": "4 × 32 = 128",
+   "ort6": "Edinburgh, 1614",
+   "tafeln": "Tables of logarithms",
+   "ort7": "Henry Briggs",
+   "prof": "Professor in London",
+   "london": "London",
+   "edin": "Edinburgh",
+   "jahr": "1615",
+   "ort8": "Edinburgh, 1615",
+   "minuten": "almost 15 minutes of silence",
+   "fun": "Fun fact",
+   "zauberer": "Wizard?",
+   "sage": "Legend says …",
+   "quelle": "Sources: MacTutor (St Andrews) · National Museums Scotland",
+   "kw": {
+    "mal": "multiplying",
+    "plus": "adding",
+    "astro": "astronomers",
+    "riesig": "huge numbers",
+    "ewig": "forever",
+    "fehler": "mistakes",
+    "schott": "Scottish",
+    "napier": "John Napier",
+    "zwanzig": "twenty years",
+    "trick": "trick",
+    "zahl": "every number",
+    "partner": "partner number",
+    "log": "logarithm",
+    "vier": "four times",
+    "zz": "thirty-two",
+    "zweiplus": "two plus",
+    "sieben": "seven",
+    "hundert": "hundred",
+    "buch": "book",
+    "tabellen": "tables",
+    "bmal": "Multiplying",
+    "bplus": "adding",
+    "prof": "professor",
+    "begeistert": "Thrilled",
+    "reist": "travels",
+    "edin": "Edinburgh",
+    "starrten": "stared",
+    "viertel": "fifteen minutes",
+    "stumm": "silently",
+    "bewunderung": "admiration",
+    "zauberer": "wizard",
+    "sage": "Legend",
+    "dieb": "thief",
+    "hahn": "rooster"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Napier und die Logarithmen: Wie Malrechnen zu Plusrechnen wurde",
+   "description": "Um 1600 verzweifelten Astronomen an riesigen Multiplikationen. Der Schotte John Napier tüftelte über 20 Jahre an einem Trick und veröffentlichte 1614 die ersten Logarithmentafeln. Henry Briggs reiste deswegen 1615 von London nach Edinburgh – und brachte der Überlieferung nach erst einmal kein Wort heraus.",
+   "tags": [
+    "John Napier",
+    "Logarithmus",
+    "Logarithmen",
+    "Henry Briggs",
+    "1614",
+    "Mirifici Logarithmorum Canonis Descriptio",
+    "Rechnen",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "Napier's logarithms: how multiplying turned into adding",
+   "description": "Around 1600, astronomers were drowning in huge multiplications. Scotsman John Napier spent over 20 years on a trick and published the first tables of logarithms in 1614. Henry Briggs travelled from London to Edinburgh to meet him in 1615 – and, the story goes, was speechless at first.",
+   "tags": [
+    "John Napier",
+    "logarithms",
+    "logarithm",
+    "Henry Briggs",
+    "1614",
+    "Mirifici Logarithmorum Canonis Descriptio",
+    "calculation",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "J. J. O'Connor, E. F. Robertson: „John Napier“, MacTutor History of Mathematics (University of St Andrews) – geboren 1550 in Merchiston, gestorben 4. April 1617; Mirifici logarithmorum canonis descriptio 1614; Multiplikationen „molest and hinder calculators“, Logarithmen ersetzen sie durch Addition und Subtraktion; Briggs’ Besuch 1615: „almost one quarter of an hour was spent, each beholding other with admiration, before one word was spoken“ (nach William Lilly); Ruf als Hexer, rußiger Hahn",
+  "J. J. O'Connor, E. F. Robertson: „Henry Briggs“, MacTutor History of Mathematics (University of St Andrews) – Professor für Geometrie am Gresham College London seit 1596; Reise nach Edinburgh im Sommer 1615",
+  "National Museums Scotland: „Napier's bones: the logarithmic genius who revolutionised calculations“ – über 20 Jahre Arbeit an Rechenvereinfachungen, 1614 veröffentlicht; Ruf als Zauberer, schwarzer Hahn",
+  "Live Breathe Scotland: „John Napier“ – Legende vom russgeschwärzten Hahn, mit dem Napier einen diebischen Diener entlarvt haben soll"
+ ]
+}
