@@ -1,0 +1,233 @@
+{
+ "slug": "zenon-achilles",
+ "date": "2026-12-14",
+ "thema": "Zenons Paradox: Achilles und die Schildkröte – warum unendlich viele Schritte trotzdem ans Ziel führen",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Kann der schnellste Läufer eine Schildkröte nie einholen?",
+   "en": "Can the fastest runner never catch a tortoise?"
+  },
+  {
+   "id": "zenon",
+   "de": "Genau das behauptet im fünften Jahrhundert vor Christus der Grieche Zenon von Elea.",
+   "en": "Greek thinker Zeno of Elea claimed exactly that, in the fifth century BC."
+  },
+  {
+   "id": "rennen",
+   "de": "Achilles, der schnellste Held, rennt gegen eine Schildkröte mit Vorsprung.",
+   "en": "Achilles, the swiftest hero, races a tortoise with a head start."
+  },
+  {
+   "id": "schritt",
+   "de": "Bis Achilles ihren Startpunkt erreicht, ist sie schon ein Stück weiter.",
+   "en": "When Achilles reaches her starting point, she's already a bit further on."
+  },
+  {
+   "id": "immer",
+   "de": "Bis er dort ist, wieder ein Stückchen. Und so weiter, unendlich oft!",
+   "en": "By the time he gets there, a little further again. And so on, forever!"
+  },
+  {
+   "id": "nie",
+   "de": "Also holt er sie nie ein, sagt Zenon. Dabei überholt er sie doch!",
+   "en": "So he never catches her, says Zeno. Yet he clearly overtakes her!"
+  },
+  {
+   "id": "loesung",
+   "de": "Die Mathematik sagt heute: Unendlich viele Teilstrecken können zusammen endlich lang sein.",
+   "en": "Today, math says: infinitely many pieces can add up to a finite distance."
+  },
+  {
+   "id": "rechnung",
+   "de": "Beispiel: hundert Meter Vorsprung, Achilles zehnmal so schnell. Hundert plus zehn plus eins plus … macht gut hundertelf Meter. Da hat er sie!",
+   "en": "Example: a hundred-meter head start, Achilles ten times as fast. A hundred plus ten plus one plus … is just over a hundred and eleven meters. Got her!"
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Bei Aristoteles, unserer Quelle, fehlt die Schildkröte noch. Sie kam erst rund tausend Jahre nach Zenon dazu!",
+   "en": "Fun fact: in Aristotle, our source, there's no tortoise yet. It was added about a thousand years after Zeno!"
+  }
+ ],
+ "say": {
+  "de": {
+   "plus …": "plus und so weiter"
+  },
+  "en": {
+   "BC": "B.C.",
+   "plus …": "plus, and so on,"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Kann der schnellste Läufer eine Schildkröte nie einholen?",
+   "ort2": "Elea, 5. Jh. v. Chr.",
+   "wer": "Zenon von Elea, geboren um 490 v. Chr.",
+   "nie": "Nie!",
+   "ort3": "Das Wettrennen",
+   "achilles": "Achilles",
+   "schildkroete": "Schildkröte",
+   "vorsprung": "Vorsprung",
+   "ort4": "Schritt für Schritt",
+   "start": "Start",
+   "ort5": "Und so weiter …",
+   "oft": "unendlich oft",
+   "ort6": "Zenons Schluss",
+   "nie2": "Er holt sie nie ein!",
+   "ort7": "Die Lösung",
+   "teile": "unendlich viele Teile …",
+   "reihe": "1/2 + 1/4 + 1/8 + … = 1",
+   "endlich": "… zusammen endlich lang",
+   "ort8": "Beispiel",
+   "v": "Vorsprung: 100 m",
+   "f": "Achilles: 10-mal so schnell",
+   "summe": "100 + 10 + 1 + 0,1 + …",
+   "erg": "= 111,1… m",
+   "fun": "Übrigens",
+   "z": "Zenon",
+   "zj": "5. Jh. v. Chr.",
+   "a": "Aristoteles",
+   "aj": "4. Jh. v. Chr.",
+   "s": "Simplicius",
+   "sj": "6. Jh. n. Chr.",
+   "tausend": "rund 1000 Jahre",
+   "quelle": "Quellen: Aristoteles, Physik VI 9 · Stanford Encyclopedia · MacTutor",
+   "kw": {
+    "schnell": "schnellste Läufer",
+    "schild": "Schildkröte",
+    "nie": "nie einholen",
+    "genau": "Genau das",
+    "jh": "fünften Jahrhundert",
+    "zenon": "Zenon von Elea",
+    "achilles": "Achilles",
+    "held": "Held",
+    "rschild": "Schildkröte",
+    "vorsprung": "Vorsprung",
+    "start": "Startpunkt",
+    "weiter": "Stück weiter",
+    "dort": "dort ist",
+    "stueck": "Stückchen",
+    "sowei": "so weiter",
+    "unendlich": "unendlich oft",
+    "nnie": "nie ein",
+    "sagt": "sagt Zenon",
+    "ueber": "überholt",
+    "unend": "Unendlich viele",
+    "teil": "Teilstrecken",
+    "endlich": "endlich lang",
+    "hundert": "hundert Meter",
+    "zehn": "zehnmal",
+    "summe": "Hundert plus",
+    "gut": "hundertelf",
+    "hat": "Da hat er sie",
+    "aristo": "Aristoteles",
+    "fehlt": "fehlt",
+    "tausend": "tausend Jahre",
+    "dazu": "dazu"
+   }
+  },
+  "en": {
+   "hook": "Can the fastest runner never catch a tortoise?",
+   "ort2": "Elea, 5th century BC",
+   "wer": "Zeno of Elea, born c. 490 BC",
+   "nie": "Never!",
+   "ort3": "The race",
+   "achilles": "Achilles",
+   "schildkroete": "Tortoise",
+   "vorsprung": "Head start",
+   "ort4": "Step by step",
+   "start": "Start",
+   "ort5": "And so on …",
+   "oft": "forever",
+   "ort6": "Zeno's conclusion",
+   "nie2": "He never catches her!",
+   "ort7": "The solution",
+   "teile": "infinitely many pieces …",
+   "reihe": "1/2 + 1/4 + 1/8 + … = 1",
+   "endlich": "… add up to a finite length",
+   "ort8": "Example",
+   "v": "Head start: 100 m",
+   "f": "Achilles: 10 times as fast",
+   "summe": "100 + 10 + 1 + 0.1 + …",
+   "erg": "= 111.1… m",
+   "fun": "Fun fact",
+   "z": "Zeno",
+   "zj": "5th c. BC",
+   "a": "Aristotle",
+   "aj": "4th c. BC",
+   "s": "Simplicius",
+   "sj": "6th c. AD",
+   "tausend": "about 1000 years",
+   "quelle": "Sources: Aristotle, Physics VI.9 · Stanford Encyclopedia · MacTutor",
+   "kw": {
+    "schnell": "fastest runner",
+    "schild": "tortoise",
+    "nie": "never catch",
+    "genau": "exactly",
+    "jh": "fifth century",
+    "zenon": "Zeno of Elea",
+    "achilles": "Achilles",
+    "held": "hero",
+    "rschild": "tortoise",
+    "vorsprung": "head start",
+    "start": "starting point",
+    "weiter": "further on",
+    "dort": "gets there",
+    "stueck": "little further",
+    "sowei": "so on",
+    "unendlich": "forever",
+    "nnie": "never catches",
+    "sagt": "says Zeno",
+    "ueber": "overtakes",
+    "unend": "infinitely many",
+    "teil": "pieces",
+    "endlich": "finite distance",
+    "hundert": "hundred-meter",
+    "zehn": "ten times",
+    "summe": "A hundred plus",
+    "gut": "hundred and eleven",
+    "hat": "Got her",
+    "aristo": "Aristotle",
+    "fehlt": "no tortoise",
+    "tausend": "thousand years",
+    "dazu": "after Zeno"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Achilles gegen die Schildkröte: Zenons verrücktes Paradox",
+   "description": "Im 5. Jahrhundert v. Chr. behauptete Zenon von Elea: Der schnelle Achilles holt eine Schildkröte mit Vorsprung niemals ein – denn sie ist immer schon ein Stück weiter. Die Auflösung: Unendlich viele Teilstrecken können zusammen eine endliche Länge haben. Und die Schildkröte selbst kam erst viel später in die Geschichte.",
+   "tags": [
+    "Zenon von Elea",
+    "Zenons Paradoxon",
+    "Achilles und die Schildkröte",
+    "Paradox",
+    "Unendlichkeit",
+    "unendliche Reihe",
+    "Aristoteles",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "Achilles vs. the tortoise: Zeno's crazy paradox",
+   "description": "In the 5th century BC, Zeno of Elea argued that swift Achilles can never catch a tortoise with a head start – she's always a little further on. The way out: infinitely many pieces can add up to a finite distance. And the tortoise itself only joined the story much later.",
+   "tags": [
+    "Zeno of Elea",
+    "Zeno's paradox",
+    "Achilles and the tortoise",
+    "paradox",
+    "infinity",
+    "infinite series",
+    "Aristotle",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "Aristoteles, Physik VI 9 (239b14–18): „das Langsamste wird im Lauf niemals vom Schnellsten eingeholt werden“ – der Verfolger muss erst dorthin kommen, wo der Fliehende losgelaufen ist; bei Aristoteles ist von einer Schildkröte keine Rede",
+  "„Zeno of Elea“, Stanford Encyclopedia of Philosophy – geboren um 490 v. Chr. (nach Platons Parmenides), jüngerer Gefährte des Parmenides; die Schildkröte stammt aus dem Physik-Kommentar des Simplicius (in Ph. 1014,5), Simplicius lebte ca. 480–560 n. Chr. (SEP „Simplicius“)",
+  "J. J. O'Connor, E. F. Robertson: „Zeno of Elea“, MacTutor History of Mathematics (University of St Andrews) – geboren um 490 v. Chr. in Elea (Lukanien, Süditalien), Schüler des Parmenides; Reihe 1/2 + 1/4 + … = 1 als (Teil-)Antwort",
+  "„Zeno's Paradoxes“, Internet Encyclopedia of Philosophy – um 490 bis um 430 v. Chr.; Standardlösung über konvergente geometrische Reihen und den Grenzwertbegriff (Cauchy, Weierstrass)"
+ ]
+}
