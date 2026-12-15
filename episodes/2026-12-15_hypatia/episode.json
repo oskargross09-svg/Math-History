@@ -1,0 +1,221 @@
+{
+ "slug": "hypatia",
+ "date": "2026-12-15",
+ "thema": "Hypatia von Alexandria – Mathematikerin, Astronomin und Philosophin um 400 n. Chr.",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Wer war die erste Mathematikerin, deren Leben wir wirklich kennen?",
+   "en": "Who was the first woman mathematician whose life we actually know?"
+  },
+  {
+   "id": "ort",
+   "de": "Hypatia aus Alexandria in Ägypten, um 400 nach Christus.",
+   "en": "Hypatia of Alexandria, in Egypt, around 400 AD."
+  },
+  {
+   "id": "vater",
+   "de": "Ihr Vater Theon bringt ihr Mathe und Sternkunde bei. Bald leitet sie selbst eine Philosophenschule.",
+   "en": "Her father Theon teaches her math and astronomy. Soon she runs her own school of philosophy."
+  },
+  {
+   "id": "mantel",
+   "de": "Im Philosophenmantel zieht sie durch die Stadt und erklärt jedem Platon und Aristoteles.",
+   "en": "In a philosopher's cloak, she walks through town, explaining Plato and Aristotle to anyone."
+  },
+  {
+   "id": "werke",
+   "de": "Sie schreibt Kommentare zu kniffligen Werken: zu Diophants Zahlenrätseln und zu den Kegelschnitten des Apollonios.",
+   "en": "She writes commentaries on tough books: Diophantus's number puzzles and Apollonius's conic sections."
+  },
+  {
+   "id": "brief",
+   "de": "Ihr Schüler Synesios schreibt ihr: Mir geht es so schlecht, ich brauche ein Hydroskop! Ein Röhrchen, das misst, wie schwer Wasser ist.",
+   "en": "Her student Synesius writes: I'm in such bad shape, I need a hydroscope! A tube that measures how heavy water is."
+  },
+  {
+   "id": "tod",
+   "de": "Im Jahr 415 gerät sie in einen Machtkampf. Ein wütender Mob tötet sie.",
+   "en": "In 415, she gets caught up in a power struggle. An angry mob kills her."
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Dass sie mit der Bibliothek von Alexandria verbrannte, ist ein Mythos. Aber heute trägt ein Mondkrater ihren Namen!",
+   "en": "Fun fact: she did not burn with the Library of Alexandria. That's a myth! But today, a crater on the Moon bears her name!"
+  }
+ ],
+ "say": {
+  "de": {
+   "415": "vierhundertfünfzehn",
+   "400": "vierhundert"
+  },
+  "en": {
+   "AD": "A.D.",
+   "415": "four fifteen"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Wer war die erste Mathematikerin, deren Leben wir wirklich kennen?",
+   "ort": "Alexandria, um 400 n. Chr.",
+   "wer": "Hypatia, geboren um 350–370",
+   "name": "Hypatia",
+   "t3": "Vater und Tochter",
+   "theon": "Theon",
+   "mathe": "Mathe",
+   "sterne": "Sternkunde",
+   "schule": "Philosophenschule",
+   "t4": "Unterwegs in der Stadt",
+   "platon": "Platon",
+   "aristo": "Aristoteles",
+   "t5": "Knifflige Bücher",
+   "dio": "Diophant: Zahlenrätsel",
+   "formel": "x² + y² = 16",
+   "apo": "Apollonios: Kegelschnitte",
+   "t6": "Ein Brief, um 402",
+   "zitat": "„Ich brauche ein Hydroskop!“",
+   "syn": "Synesios",
+   "schwer": "Wie schwer ist Wasser?",
+   "t7": "Alexandria, März 415",
+   "macht": "Machtkampf in der Stadt",
+   "fun": "Übrigens",
+   "bib": "Mit der Bibliothek verbrannt?",
+   "mythos": "Mythos!",
+   "krater": "Mondkrater Hypatia",
+   "quelle": "Quellen: MacTutor · Synesios, Brief 15 · Sokrates Scholastikos",
+   "kw": {
+    "erste": "erste Mathematikerin",
+    "leben": "Leben",
+    "kennen": "wirklich kennen",
+    "hypatia": "Hypatia",
+    "agypten": "Ägypten",
+    "jahr": "um 400",
+    "theon": "Vater Theon",
+    "mathe": "Mathe",
+    "sterne": "Sternkunde",
+    "bald": "Bald",
+    "schule": "Philosophenschule",
+    "mantel": "Philosophenmantel",
+    "stadt": "durch die Stadt",
+    "jedem": "jedem",
+    "platon": "Platon",
+    "aristo": "Aristoteles",
+    "komm": "Kommentare",
+    "dio": "Diophants",
+    "kegel": "Kegelschnitten",
+    "syn": "Synesios",
+    "schlecht": "so schlecht",
+    "hydro": "Hydroskop",
+    "roehr": "Röhrchen",
+    "schwer": "wie schwer",
+    "jahr415": "Im Jahr",
+    "macht": "Machtkampf",
+    "mob": "Mob",
+    "bib": "Bibliothek",
+    "mythos": "Mythos",
+    "aber": "Aber heute",
+    "mond": "Mondkrater"
+   },
+   "mantelw": "Philosophenmantel"
+  },
+  "en": {
+   "hook": "Who was the first woman mathematician whose life we actually know?",
+   "ort": "Alexandria, c. 400 AD",
+   "wer": "Hypatia, born c. 350–370",
+   "name": "Hypatia",
+   "t3": "Father and daughter",
+   "theon": "Theon",
+   "mathe": "Math",
+   "sterne": "Astronomy",
+   "schule": "School of philosophy",
+   "t4": "Out in the city",
+   "platon": "Plato",
+   "aristo": "Aristotle",
+   "t5": "Tough books",
+   "dio": "Diophantus: number puzzles",
+   "formel": "x² + y² = 16",
+   "apo": "Apollonius: conic sections",
+   "t6": "A letter, c. 402",
+   "zitat": "“I need a hydroscope!”",
+   "syn": "Synesius",
+   "schwer": "How heavy is water?",
+   "t7": "Alexandria, March 415",
+   "macht": "A power struggle in the city",
+   "fun": "Fun fact",
+   "bib": "Burned with the Library?",
+   "mythos": "Myth!",
+   "krater": "Hypatia crater",
+   "quelle": "Sources: MacTutor · Synesius, Letter 15 · Socrates Scholasticus",
+   "kw": {
+    "erste": "first woman",
+    "leben": "life",
+    "kennen": "actually know",
+    "hypatia": "Hypatia",
+    "agypten": "Egypt",
+    "jahr": "around 400",
+    "theon": "father Theon",
+    "mathe": "math",
+    "sterne": "astronomy",
+    "bald": "Soon",
+    "schule": "school of philosophy",
+    "mantel": "cloak",
+    "stadt": "through town",
+    "jedem": "anyone",
+    "platon": "Plato",
+    "aristo": "Aristotle",
+    "komm": "commentaries",
+    "dio": "Diophantus",
+    "kegel": "conic sections",
+    "syn": "Synesius",
+    "schlecht": "bad shape",
+    "hydro": "hydroscope",
+    "roehr": "A tube",
+    "schwer": "how heavy",
+    "jahr415": "In 415",
+    "macht": "power struggle",
+    "mob": "mob",
+    "bib": "Library",
+    "mythos": "myth",
+    "aber": "But today",
+    "mond": "Moon"
+   },
+   "mantelw": "philosopher's cloak"
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Hypatia: Die erste Mathematikerin, deren Leben wir kennen",
+   "description": "Um 400 n. Chr. lehrte Hypatia in Alexandria Mathematik, Astronomie und Philosophie – sogar mitten auf der Strasse. Sie kommentierte Diophant und Apollonios und half ihrem Schüler Synesios mit wissenschaftlichen Instrumenten. 415 wurde sie in einem politischen Machtkampf von einem Mob ermordet; heute trägt ein Mondkrater ihren Namen.",
+   "tags": [
+    "Hypatia",
+    "Hypatia von Alexandria",
+    "Alexandria",
+    "Mathematikerin",
+    "Frauen in der Mathematik",
+    "Antike",
+    "Astronomie",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "Hypatia: the first woman mathematician whose life we know",
+   "description": "Around 400 AD, Hypatia taught mathematics, astronomy and philosophy in Alexandria – even out on the street. She wrote commentaries on Diophantus and Apollonius and helped her student Synesius with scientific instruments. In 415 she was killed by a mob amid a political power struggle; today a crater on the Moon bears her name.",
+   "tags": [
+    "Hypatia",
+    "Hypatia of Alexandria",
+    "Alexandria",
+    "women in math",
+    "female mathematician",
+    "ancient history",
+    "astronomy",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "J. J. O'Connor, E. F. Robertson: „Hypatia of Alexandria“, MacTutor History of Mathematics (University of St Andrews) – geboren um 370, Tochter des Theon; um 400 Leiterin der platonischen Schule; Kommentare zu Diophants Arithmetica und Apollonios' Kegelschnitten (nach der Suda); Synesios fragte sie um Rat zu Astrolabium und „Hydroskop“; gestorben im März 415",
+  "Synesios von Kyrene, Brief 15 an „die Philosophin“ (Hypatia), um 402 (livius.org): „Ich bin so übel dran, dass ich ein Hydroskop brauche“ – flötenförmiges Rohr mit Kerben, das das Gewicht (die Dichte) von Wasser misst",
+  "Sokrates Scholastikos, Kirchengeschichte VII 15: übertraf alle Philosophen ihrer Zeit; im März 415 (Fastenzeit) von einer Menge unter dem Lektor Petrus getötet, vor dem Hintergrund des Streits zwischen Statthalter Orestes und Bischof Kyrill; Damaskios (Leben des Isidor): lehrte im Philosophenmantel (tribon) öffentlich in der Stadt über Platon und Aristoteles",
+  "Wikipedia, „Hypatia“ (gestützt u. a. auf E. J. Watts 2017 und M. Dzielska 1995): Geburt zwischen ca. 350 und 370; keine Verbindung zur Bibliothek von Alexandria, die längst nicht mehr existierte (Mythos u. a. durch Sagans „Cosmos“); Mondkrater Hypatia, Asteroid (238) Hypatia"
+ ]
+}
