@@ -1,0 +1,239 @@
+{
+ "slug": "emmy-noether",
+ "date": "2026-12-16",
+ "thema": "Emmy Noether: lehrt in Göttingen unter Hilberts Namen und findet 1918 ihren Satz über Symmetrien und Erhaltungsgrössen",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Warum hielt Emmy Noether ihre Vorlesungen unter fremdem Namen?",
+   "en": "Why did Emmy Noether teach under someone else's name?"
+  },
+  {
+   "id": "ort",
+   "de": "Erlangen, um 1900: Unter fast tausend Studenten sind nur zwei Frauen. Emmy ist eine davon.",
+   "en": "Erlangen, around 1900: nearly a thousand students, and just two women. Emmy is one of them."
+  },
+  {
+   "id": "ruf",
+   "de": "1915 holt Hilbert sie nach Göttingen – für ein Energie-Rätsel in Einsteins Relativitätstheorie.",
+   "en": "In 1915, Hilbert brings her to Göttingen, to crack an energy puzzle in Einstein's relativity."
+  },
+  {
+   "id": "nein",
+   "de": "Doch die Professoren wollen keine Frau als Dozentin. Hilbert soll gesagt haben: Wir sind doch keine Badeanstalt!",
+   "en": "But the professors want no woman lecturer. Hilbert supposedly snapped: We're a university, not a bathhouse!"
+  },
+  {
+   "id": "name",
+   "de": "Also laufen ihre Vorlesungen unter Hilberts Namen, mit Unterstützung von Fräulein Noether.",
+   "en": "So her classes are listed under Hilbert's name, with assistance from Miss Noether."
+  },
+  {
+   "id": "satz",
+   "de": "1918 beweist sie: Hinter jeder Symmetrie steckt etwas, das erhalten bleibt.",
+   "en": "In 1918, she proves: behind every symmetry hides something that's conserved."
+  },
+  {
+   "id": "energie",
+   "de": "Gelten die Naturgesetze heute wie morgen, geht keine Energie verloren.",
+   "en": "If nature's laws are the same today and tomorrow, no energy gets lost."
+  },
+  {
+   "id": "einstein",
+   "de": "Einstein schreibt an Hilbert: Die alte Garde in Göttingen könnte bei ihr noch was lernen!",
+   "en": "Einstein writes to Hilbert: the old guard in Göttingen could take lessons from her!"
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Ab 1919 darf sie unter eigenem Namen lehren. Ein Gehalt gibt es aber erst 1923.",
+   "en": "Fun fact: from 1919, she's allowed to teach under her own name. But no salary until 1923."
+  }
+ ],
+ "say": {
+  "de": {
+   "1900": "neunzehnhundert",
+   "1915": "neunzehnhundertfünfzehn",
+   "1918": "neunzehnhundertachtzehn",
+   "1919": "neunzehnhundertneunzehn",
+   "1923": "neunzehnhundertdreiundzwanzig",
+   "Noether": "Nöter"
+  },
+  "en": {
+   "1900": "nineteen hundred",
+   "1915": "nineteen fifteen",
+   "1918": "nineteen eighteen",
+   "1919": "nineteen nineteen",
+   "1923": "nineteen twenty-three",
+   "Noether": "Nerter",
+   "Göttingen": "Gerttingen"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Warum hielt Emmy Noether ihre Vorlesungen unter fremdem Namen?",
+   "schild": "E. Noether",
+   "ort": "Erlangen, um 1900",
+   "zahl": "986 Studenten",
+   "frauen": "2 Frauen",
+   "emmy": "Emmy",
+   "t3": "Göttingen, 1915",
+   "einl": "eingeladen von Hilbert und Klein",
+   "hilbert": "Hilbert",
+   "energie": "Energie?",
+   "rel": "Relativitätstheorie",
+   "t4": "Eine Frau als Dozentin?",
+   "prof": "Professoren",
+   "zitat": "„Wir sind doch keine Badeanstalt!“",
+   "sage": "so überliefert – genauer Wortlaut unbekannt",
+   "t5": "Vorlesungsverzeichnis",
+   "sem": "Mathematisch-physikalisches Seminar",
+   "prof2": "Prof. Hilbert",
+   "mit": "mit Unterstützung von Frl. Dr. E. Noether",
+   "t6": "1918: Noethers Satz",
+   "sym": "Symmetrie",
+   "erh": "Erhaltung",
+   "t7": "Beispiel: die Zeit",
+   "heute": "heute",
+   "morgen": "morgen",
+   "gesetz": "F = m·a",
+   "ebleibt": "Energie bleibt erhalten",
+   "t8": "Einstein an Hilbert, 1918",
+   "zitat2": "„Die alte Garde in Göttingen könnte bei ihr noch was lernen!“",
+   "sinn": "(sinngemäss)",
+   "fun": "Übrigens",
+   "j1919": "1919: unter eigenem Namen",
+   "gehalt": "Gehalt? Erst 1923!",
+   "quelle": "Quellen: MacTutor · Uni Göttingen · E. Noether 1918",
+   "kw": {
+    "vorl": "Vorlesungen",
+    "fremd": "fremdem Namen",
+    "tausend": "fast tausend",
+    "frauen": "zwei Frauen",
+    "emmy": "Emmy ist",
+    "hilbert": "Hilbert",
+    "goett": "Göttingen",
+    "energie": "Energie-Rätsel",
+    "einstein": "Einsteins",
+    "prof": "Professoren",
+    "dozentin": "Dozentin",
+    "hilbert4": "Hilbert soll",
+    "bad": "Badeanstalt",
+    "hilberts": "Hilberts Namen",
+    "unter": "Unterstützung",
+    "beweist": "beweist",
+    "sym": "Symmetrie",
+    "erh": "erhalten",
+    "heute": "heute",
+    "morgen": "morgen",
+    "energie7": "Energie",
+    "schreibt": "schreibt",
+    "garde": "alte Garde",
+    "lernen": "lernen",
+    "j1919": "Ab 1919",
+    "eigen": "eigenem Namen",
+    "gehalt": "Gehalt"
+   }
+  },
+  "en": {
+   "hook": "Why did Emmy Noether teach under someone else's name?",
+   "schild": "E. Noether",
+   "ort": "Erlangen, c. 1900",
+   "zahl": "986 students",
+   "frauen": "2 women",
+   "emmy": "Emmy",
+   "t3": "Göttingen, 1915",
+   "einl": "invited by Hilbert and Klein",
+   "hilbert": "Hilbert",
+   "energie": "Energy?",
+   "rel": "Relativity",
+   "t4": "A woman lecturer?",
+   "prof": "Professors",
+   "zitat": "“We're a university, not a bathhouse!”",
+   "sage": "as the story goes – exact words unknown",
+   "t5": "Course catalogue",
+   "sem": "Mathematical Physics Seminar",
+   "prof2": "Prof. Hilbert",
+   "mit": "with the assistance of Dr. E. Noether",
+   "t6": "1918: Noether's theorem",
+   "sym": "Symmetry",
+   "erh": "Conservation",
+   "t7": "Example: time",
+   "heute": "today",
+   "morgen": "tomorrow",
+   "gesetz": "F = m·a",
+   "ebleibt": "Energy is conserved",
+   "t8": "Einstein to Hilbert, 1918",
+   "zitat2": "“The old guard at Göttingen could take lessons from her!”",
+   "sinn": "(paraphrased)",
+   "fun": "Fun fact",
+   "j1919": "1919: under her own name",
+   "gehalt": "A salary? Not until 1923!",
+   "quelle": "Sources: MacTutor · Univ. of Göttingen · E. Noether 1918",
+   "kw": {
+    "vorl": "teach",
+    "fremd": "someone else's",
+    "tausend": "nearly a thousand",
+    "frauen": "two women",
+    "emmy": "Emmy is",
+    "hilbert": "Hilbert",
+    "goett": "Göttingen",
+    "energie": "energy puzzle",
+    "einstein": "Einstein's",
+    "prof": "professors",
+    "dozentin": "woman lecturer",
+    "hilbert4": "Hilbert supposedly",
+    "bad": "bathhouse",
+    "hilberts": "Hilbert's name",
+    "unter": "assistance",
+    "beweist": "proves",
+    "sym": "symmetry",
+    "erh": "conserved",
+    "heute": "today",
+    "morgen": "tomorrow",
+    "energie7": "energy",
+    "schreibt": "writes",
+    "garde": "old guard",
+    "lernen": "lessons",
+    "j1919": "from 1919",
+    "eigen": "own name",
+    "gehalt": "salary"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Emmy Noether: Vorlesungen unter Hilberts Namen",
+   "description": "Ab 1915 lehrte Emmy Noether in Göttingen – doch weil Frauen nicht Dozentin werden durften, standen ihre Kurse unter David Hilberts Namen. 1918 bewies sie den Noether-Satz: Zu jeder Symmetrie gehört eine Erhaltungsgrösse, etwa die Energie. Erst 1919 durfte sie unter eigenem Namen lehren.",
+   "tags": [
+    "Emmy Noether",
+    "Noether-Theorem",
+    "David Hilbert",
+    "Einstein",
+    "Symmetrie",
+    "Energieerhaltung",
+    "Frauen in der Mathematik",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "Emmy Noether taught under Hilbert's name",
+   "description": "From 1915 Emmy Noether taught at Göttingen – but since women could not become lecturers, her courses were listed under David Hilbert's name. In 1918 she proved Noether's theorem: every symmetry comes with a conserved quantity, such as energy. Only in 1919 was she allowed to teach under her own name.",
+   "tags": [
+    "Emmy Noether",
+    "Noether's theorem",
+    "David Hilbert",
+    "Einstein",
+    "symmetry",
+    "conservation of energy",
+    "women in math",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "J. J. O'Connor, E. F. Robertson: „Emmy Amalie Noether“, MacTutor History of Mathematics (University of St Andrews) – geboren 1882 in Erlangen; 1900–1902 Gasthörerin, 1904 immatrikuliert, Promotion 1907 bei Gordan; 1915 von Hilbert und Klein nach Göttingen geholt; Ankündigung WS 1916/17: „Mathematisch-physikalisches Seminar: Prof. Hilbert, unter Mitwirkung von Frl. Dr. E. Noether“; Habilitation 1919; 1933 entlassen, Bryn Mawr, gestorben 1935",
+  "Universität Göttingen, „Emmy Noether (1882 to 1935)“ – 1915 auf Bitte von Klein und Hilbert nach Göttingen (Relativitätstheorie); 1919 Habilitation; 1923 erster Lehrauftrag mit kleinem festem Gehalt",
+  "E. Noether: „Invariante Variationsprobleme“, Nachrichten der Gesellschaft der Wissenschaften zu Göttingen 1918 (vorgelegt von F. Klein am 26. Juli 1918); vgl. N. Byers, „The Life and Times of Emmy Noether“ (arXiv hep-th/9411110): Brief Einsteins an Hilbert, Frühjahr 1918; Hilberts „keine Badeanstalt“ (Wortlaut nicht überliefert, vgl. Wikipedia „Emmy Noether“ mit Weyl 1935)",
+  "Wikipedia, „Emmy Noether“ – in Erlangen eine von zwei Frauen unter 986 Studenten; Vorlesungen unter Hilberts Namen mit Noethers „Unterstützung“; Einstein: „The old guard at Göttingen should take some lessons from Miss Noether!“"
+ ]
+}
