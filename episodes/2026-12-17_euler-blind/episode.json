@@ -1,0 +1,238 @@
+{
+ "slug": "euler-blind",
+ "date": "2026-12-17",
+ "thema": "Leonhard Euler verliert ab 1738 sein Augenlicht, wird um 1771 fast völlig blind – und schreibt danach fast die Hälfte seines Lebenswerks",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Wie schreibt ein fast Blinder Hunderte Mathe-Arbeiten?",
+   "en": "How does a nearly blind man write hundreds of math papers?"
+  },
+  {
+   "id": "auge",
+   "de": "Sankt Petersburg, 1738: Leonhard Euler verliert die Sicht auf dem rechten Auge.",
+   "en": "St. Petersburg, 1738: Leonhard Euler loses the sight in his right eye."
+  },
+  {
+   "id": "karten",
+   "de": "Schuld sei das viele Kartenzeichnen, meint er selbst.",
+   "en": "He blames all the map-making."
+  },
+  {
+   "id": "zyklop",
+   "de": "Später in Berlin nennt ihn König Friedrich der Grosse: Zyklop!",
+   "en": "Later, in Berlin, King Frederick the Great calls him: Cyclops!"
+  },
+  {
+   "id": "links",
+   "de": "Ab 1766 lässt auch das linke Auge nach. Eine Operation 1771 hilft nur ein paar Tage.",
+   "en": "From 1766, his left eye fails too. Surgery in 1771 helps for just a few days."
+  },
+  {
+   "id": "kreide",
+   "de": "Bald erkennt er nur noch riesige Kreidebuchstaben. Wie diese hier.",
+   "en": "Soon he sees only giant chalk letters. Like these."
+  },
+  {
+   "id": "diktat",
+   "de": "Also rechnet er im Kopf und diktiert: Söhnen, Schülern – sein Algebra-Buch sogar einem Diener, einem Schneider.",
+   "en": "So he calculates in his head and dictates: to sons, students, even his algebra book to a servant, a tailor."
+  },
+  {
+   "id": "menge",
+   "de": "Fast die Hälfte seiner Werke entsteht nach 1765. Allein 1776 sind es 56 Arbeiten.",
+   "en": "Almost half his works come after 1765. In 1776 alone: fifty-six papers."
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Am Todestag rechnet er noch an Heissluftballons. Dann, schrieb Condorcet, hörte er auf zu rechnen und zu leben.",
+   "en": "Fun fact: on his last day, he was still calculating balloon flights. Then, wrote Condorcet, he ceased to calculate and to live."
+  }
+ ],
+ "say": {
+  "de": {
+   "1738": "siebzehnhundertachtunddreißig",
+   "1766": "siebzehnhundertsechsundsechzig",
+   "1771": "siebzehnhunderteinundsiebzig",
+   "1765": "siebzehnhundertfünfundsechzig",
+   "1776": "siebzehnhundertsechsundsiebzig",
+   "56": "sechsundfünfzig",
+   "Grosse": "Große",
+   "Heissluftballons": "Heißluftballons",
+   "Euler": "Oiler",
+   "Condorcet": "Kondorsee",
+   "Zyklop": "Zücklop"
+  },
+  "en": {
+   "1738": "seventeen thirty-eight",
+   "1766": "seventeen sixty-six",
+   "1771": "seventeen seventy-one",
+   "1765": "seventeen sixty-five",
+   "1776": "seventeen seventy-six",
+   "St. Petersburg": "Saint Petersburg",
+   "Euler": "Oiler",
+   "Condorcet": "Kon-dor-say",
+   "Basel": "Bah-zel"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Wie schreibt ein fast Blinder Hunderte Mathe-Arbeiten?",
+   "t2": "St. Petersburg, 1738",
+   "euler": "Leonhard Euler",
+   "basel": "aus Basel",
+   "rechts": "rechtes Auge",
+   "t3": "Schuld: die Landkarten?",
+   "karte": "Karte",
+   "selbst": "– sagt Euler selbst",
+   "t4": "Berlin, ab 1741",
+   "fritz": "Friedrich der Grosse",
+   "zyklop": "„Zyklop!“",
+   "t5": "Das linke Auge",
+   "j1766": "ab 1766",
+   "op": "1771: Operation",
+   "tage": "hilft nur ein paar Tage",
+   "t6": "Fast blind",
+   "riesig": "e = 2,718…",
+   "notiz": "nur noch riesige Kreidebuchstaben",
+   "t7": "Euler diktiert",
+   "soehne": "Söhne · Schüler",
+   "algebra": "Algebra",
+   "diener": "Diener",
+   "schneider": "gelernter Schneider",
+   "t8": "Blind – und produktiv",
+   "vor": "bis 1765",
+   "nach": "ab 1765",
+   "haelfte": "fast die Hälfte",
+   "j1776": "1776: 56 Arbeiten",
+   "fun": "Übrigens",
+   "datum": "18. September 1783",
+   "zitat": "„Er hörte auf zu rechnen und zu leben.“",
+   "cond": "– Condorcet, Nachruf 1783",
+   "quelle": "Quellen: MacTutor · DSB (Juschkewitsch) · Condorcet 1783",
+   "kw": {
+    "blind": "fast Blinder",
+    "hunderte": "Hunderte",
+    "euler": "Leonhard Euler",
+    "basel": "verliert",
+    "rechts": "rechten Auge",
+    "karten": "Kartenzeichnen",
+    "selbst": "meint er selbst",
+    "berlin": "Berlin",
+    "fritz": "Friedrich",
+    "zyklop": "Zyklop",
+    "links": "linke Auge",
+    "op": "Operation",
+    "tage": "paar Tage",
+    "riesig": "riesige",
+    "hier": "Wie diese",
+    "kopf": "im Kopf",
+    "soehne": "Söhnen",
+    "algebra": "Algebra-Buch",
+    "schneider": "Schneider",
+    "haelfte": "Hälfte",
+    "j1776": "1776",
+    "ballon": "Heissluftballons",
+    "cond": "Condorcet",
+    "rechnen": "auf zu rechnen"
+   }
+  },
+  "en": {
+   "hook": "How does a nearly blind man write hundreds of math papers?",
+   "t2": "St. Petersburg, 1738",
+   "euler": "Leonhard Euler",
+   "basel": "from Basel",
+   "rechts": "right eye",
+   "t3": "Blame the maps?",
+   "karte": "Map",
+   "selbst": "– says Euler himself",
+   "t4": "Berlin, from 1741",
+   "fritz": "Frederick the Great",
+   "zyklop": "“Cyclops!”",
+   "t5": "The left eye",
+   "j1766": "from 1766",
+   "op": "1771: surgery",
+   "tage": "helps for just a few days",
+   "t6": "Nearly blind",
+   "riesig": "e = 2.718…",
+   "notiz": "only giant chalk letters",
+   "t7": "Euler dictates",
+   "soehne": "sons · students",
+   "algebra": "Algebra",
+   "diener": "Servant",
+   "schneider": "a tailor by trade",
+   "t8": "Blind – and busy",
+   "vor": "until 1765",
+   "nach": "after 1765",
+   "haelfte": "almost half",
+   "j1776": "1776: 56 papers",
+   "fun": "Fun fact",
+   "datum": "September 18, 1783",
+   "zitat": "“He ceased to calculate and to live.”",
+   "cond": "– Condorcet, eulogy, 1783",
+   "quelle": "Sources: MacTutor · DSB (Youschkevitch) · Condorcet 1783",
+   "kw": {
+    "blind": "nearly blind",
+    "hunderte": "hundreds",
+    "euler": "Leonhard Euler",
+    "basel": "loses",
+    "rechts": "right eye",
+    "karten": "map-making",
+    "selbst": "He blames",
+    "berlin": "Berlin",
+    "fritz": "Frederick",
+    "zyklop": "Cyclops",
+    "links": "left eye",
+    "op": "Surgery",
+    "tage": "few days",
+    "riesig": "giant",
+    "hier": "Like these",
+    "kopf": "in his head",
+    "soehne": "sons",
+    "algebra": "algebra book",
+    "schneider": "tailor",
+    "haelfte": "half",
+    "j1776": "1776",
+    "ballon": "balloon",
+    "cond": "Condorcet",
+    "rechnen": "ceased"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Euler wird blind – und rechnet einfach weiter",
+   "description": "1738 verlor Leonhard Euler die Sicht auf dem rechten Auge, nach 1766 liess auch das linke nach – ab 1771 war er fast völlig blind. Trotzdem entstand fast die Hälfte seiner Werke nach 1765: Er rechnete im Kopf und diktierte seinen Söhnen, Schülern und sogar einem Diener.",
+   "tags": [
+    "Leonhard Euler",
+    "Euler",
+    "Blindheit",
+    "Friedrich der Grosse",
+    "Sankt Petersburg",
+    "Algebra",
+    "Basel",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "Euler went blind – and just kept calculating",
+   "description": "In 1738 Leonhard Euler lost the sight in his right eye; after 1766 his left eye failed too, and from 1771 he was almost totally blind. Yet nearly half of his works date from after 1765: he calculated in his head and dictated to his sons, students and even a servant.",
+   "tags": [
+    "Leonhard Euler",
+    "Euler",
+    "blindness",
+    "Frederick the Great",
+    "St. Petersburg",
+    "algebra",
+    "mental math",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "J. J. O'Connor, E. F. Robertson: „Leonhard Euler“, MacTutor History of Mathematics (University of St Andrews) – Augenprobleme ab 1738 durch Überanstrengung bei der Kartografie (eigene Angabe), 1740 ein Auge verloren; nach Rückkehr 1766 fast blind; Brand 1771; Star-Operation 1771 hilft wenige Tage; Helfer: Söhne, Krafft, Lexell, Fuss; Tod 18. September 1783",
+  "A. P. Youschkevitch: „Euler, Leonhard“, Dictionary of Scientific Biography (via MacTutor) – Verlust des rechten Auges 1738; Operation 1771; „almost half of his works were produced after 1765“; 56 Arbeiten 1776; Algebra (1770) diktiert „to a young valet, a tailor by profession“; Ballonflug-Rechnung am Todestag",
+  "M. J. A. N. de Condorcet: „Éloge de M. Euler“ (1783), engl. Übersetzung bei MacTutor – erkennt nur noch grosse Kreidebuchstaben auf der Tafel; Söhne und Schüler schreiben nach Diktat; am Todestag Rechnungen zu Luftballons; „il cessa de calculer et de vivre“",
+  "History Hit / Irish Times (B. Lynch, 2017): Friedrich der Grosse nannte Euler seinen „Zyklopen“"
+ ]
+}
