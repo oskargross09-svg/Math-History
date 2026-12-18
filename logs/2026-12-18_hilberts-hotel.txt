@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-18_hilberts-hotel.json
+run: 20261218T005207
+Fertig: https://youtu.be/cXVFXWVwd0c
+Status: private
+VIDEO_ID=cXVFXWVwd0c
+Veröffentlichung geplant: 2026-12-18T21:00:00Z
+rc=0
