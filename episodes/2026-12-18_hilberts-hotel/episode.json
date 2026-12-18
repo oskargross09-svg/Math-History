@@ -1,0 +1,225 @@
+{
+ "slug": "hilberts-hotel",
+ "date": "2026-12-18",
+ "thema": "Hilberts Hotel: In seiner Göttinger Vorlesung im Winter 1924/25 erfindet David Hilbert ein volles Hotel mit unendlich vielen Zimmern, das trotzdem neue Gäste aufnimmt (n → n+1, n → 2n). Bekannt wurde es erst 1947 durch George Gamow, Hilberts Vorlesungsnotizen erschienen 2013.",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Ein Hotel ist voll – und hat trotzdem Platz für unendlich viele neue Gäste?",
+   "en": "A hotel is full – and still has room for infinitely many new guests?"
+  },
+  {
+   "id": "ort",
+   "de": "Göttingen, Winter 1924/25. David Hilbert erzählt seinen Studenten von einem Hotel mit unendlich vielen Zimmern.",
+   "en": "Göttingen, winter 1924/25. David Hilbert tells his students about a hotel with infinitely many rooms."
+  },
+  {
+   "id": "voll",
+   "de": "Jedes Zimmer ist besetzt. Da kommt ein neuer Gast.",
+   "en": "Every room is taken. Then a new guest arrives."
+  },
+  {
+   "id": "weiter",
+   "de": "Kein Problem: Jeder zieht ein Zimmer weiter. Aus Zimmer n wird n plus eins. Zimmer eins ist frei!",
+   "en": "No problem: everyone moves one room up. Room n becomes n plus one. Room one is free!"
+  },
+  {
+   "id": "bus",
+   "de": "Dann kommen unendlich viele neue Gäste.",
+   "en": "Then infinitely many new guests arrive."
+  },
+  {
+   "id": "doppelt",
+   "de": "Jetzt zieht jeder ins Zimmer mit der doppelten Nummer: eins nach zwei, zwei nach vier. Alle ungeraden Zimmer werden frei!",
+   "en": "Now everyone moves to double their room number: one to two, two to four. All the odd rooms are free!"
+  },
+  {
+   "id": "trick",
+   "de": "Der Trick: Unendlich plus eins bleibt unendlich. Sogar unendlich plus unendlich! Dahinter steckt Georg Cantors Mengenlehre.",
+   "en": "The trick: infinity plus one is still infinity. Even infinity plus infinity! Behind it is Georg Cantor's set theory."
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Hilbert hat sein Hotel nie veröffentlicht. Bekannt machte es George Gamow, 1947 in einem Buch. Hilberts Notizen erschienen erst 2013.",
+   "en": "Fun fact: Hilbert never published his hotel. George Gamow made it famous in a 1947 book. Hilbert's notes only appeared in 2013."
+  }
+ ],
+ "say": {
+  "de": {
+   "1924/25": "neunzehnhundertvierundzwanzig auf fünfundzwanzig",
+   "1947": "neunzehnhundertsiebenundvierzig",
+   "2013": "zweitausenddreizehn",
+   "Zimmer n wird n plus": "Zimmer enn wird enn plus",
+   "Gamow": "Gamoff",
+   "Cantors": "Kantors"
+  },
+  "en": {
+   "1924/25": "nineteen twenty-four to twenty-five",
+   "1947": "nineteen forty-seven",
+   "2013": "twenty thirteen",
+   "Room n becomes n plus": "Room en becomes en plus",
+   "Göttingen": "Gerttingen",
+   "Gamow": "Gam-off"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Ein Hotel ist voll – und hat trotzdem Platz für unendlich viele neue Gäste?",
+   "schild": "HOTEL",
+   "besetzt": "voll",
+   "t2": "Göttingen, Winter 1924/25",
+   "hilbert": "David Hilbert",
+   "vorlesung": "Vorlesung für Studenten",
+   "zimmer": "Zimmer",
+   "t3": "Alle Zimmer besetzt",
+   "neu": "neuer Gast",
+   "t4": "Jeder rückt eins weiter",
+   "n": "n",
+   "n1": "n + 1",
+   "frei": "frei!",
+   "t5": "Unendlich viele neue Gäste",
+   "t6": "Jeder verdoppelt",
+   "n2": "2n",
+   "ungerade": "1, 3, 5, 7 … frei!",
+   "t7": "Der Trick",
+   "plus1": "+ 1 =",
+   "plus": "+",
+   "gleich": "=",
+   "cantor": "Georg Cantor",
+   "menge": "Mengenlehre",
+   "fun": "Übrigens",
+   "j1": "1924/25",
+   "l1": "Vorlesung – nie gedruckt",
+   "j2": "1947",
+   "l2": "Gamow: „One Two Three … Infinity“",
+   "j3": "2013",
+   "l3": "Hilberts Vorlesungsnotizen",
+   "quelle": "Quellen: H. Kragh 2014 · Ewald/Sieg 2013 · G. Gamow 1947",
+   "kw": {
+    "hotel": "Hotel",
+    "voll": "voll",
+    "platz": "Platz",
+    "gaeste": "unendlich viele",
+    "goe": "Göttingen",
+    "hilbert": "David Hilbert",
+    "studenten": "Studenten",
+    "hotel2": "Hotel mit",
+    "unendlich": "unendlich vielen Zimmern",
+    "besetzt": "besetzt",
+    "neu": "neuer Gast",
+    "problem": "Kein Problem",
+    "weiter": "weiter",
+    "formel": "Aus Zimmer",
+    "frei": "eins ist frei",
+    "viele": "unendlich viele",
+    "doppelt": "doppelten",
+    "eins": "eins nach zwei",
+    "zwei": "zwei nach vier",
+    "ungerade": "ungeraden",
+    "plus1": "plus eins",
+    "plusinf": "Sogar",
+    "cantor": "Mengenlehre",
+    "nie": "nie veröffentlicht",
+    "gamow": "Gamow",
+    "notiz": "Notizen"
+   }
+  },
+  "en": {
+   "hook": "A hotel is full – and still has room for infinitely many new guests?",
+   "schild": "HOTEL",
+   "besetzt": "full",
+   "t2": "Göttingen, winter 1924/25",
+   "hilbert": "David Hilbert",
+   "vorlesung": "a lecture for students",
+   "zimmer": "Room",
+   "t3": "Every room is taken",
+   "neu": "new guest",
+   "t4": "Everyone moves up one",
+   "n": "n",
+   "n1": "n + 1",
+   "frei": "free!",
+   "t5": "Infinitely many new guests",
+   "t6": "Everyone doubles",
+   "n2": "2n",
+   "ungerade": "1, 3, 5, 7 … free!",
+   "t7": "The trick",
+   "plus1": "+ 1 =",
+   "plus": "+",
+   "gleich": "=",
+   "cantor": "Georg Cantor",
+   "menge": "set theory",
+   "fun": "Fun fact",
+   "j1": "1924/25",
+   "l1": "lecture – never published",
+   "j2": "1947",
+   "l2": "Gamow: “One Two Three … Infinity”",
+   "j3": "2013",
+   "l3": "Hilbert's lecture notes",
+   "quelle": "Sources: H. Kragh 2014 · Ewald/Sieg 2013 · G. Gamow 1947",
+   "kw": {
+    "hotel": "hotel",
+    "voll": "full",
+    "platz": "room",
+    "gaeste": "infinitely many",
+    "goe": "Göttingen",
+    "hilbert": "David Hilbert",
+    "studenten": "students",
+    "hotel2": "hotel with",
+    "unendlich": "infinitely many rooms",
+    "besetzt": "taken",
+    "neu": "new guest",
+    "problem": "No problem",
+    "weiter": "one room up",
+    "formel": "Room n",
+    "frei": "one is free",
+    "viele": "infinitely many",
+    "doppelt": "double",
+    "eins": "one to two",
+    "zwei": "two to four",
+    "ungerade": "odd rooms",
+    "plus1": "plus one",
+    "plusinf": "Even",
+    "cantor": "set theory",
+    "nie": "never published",
+    "gamow": "Gamow",
+    "notiz": "notes"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Hilberts Hotel: voll – und trotzdem Platz für unendlich viele",
+   "description": "Im Winter 1924/25 erzählte David Hilbert in Göttingen von einem Hotel mit unendlich vielen Zimmern: Auch wenn alles besetzt ist, finden neue Gäste Platz – sogar unendlich viele. Veröffentlicht hat er es nie; bekannt wurde das Gedankenexperiment 1947 durch George Gamow.",
+   "tags": [
+    "Hilberts Hotel",
+    "David Hilbert",
+    "Unendlichkeit",
+    "Georg Cantor",
+    "Mengenlehre",
+    "Paradox",
+    "Göttingen",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "Hilbert's Hotel: full – yet room for infinitely many more",
+   "description": "In the winter of 1924/25, David Hilbert told his Göttingen students about a hotel with infinitely many rooms: even when every room is taken, new guests still fit – even infinitely many. He never published it; George Gamow made the thought experiment famous in 1947.",
+   "tags": [
+    "Hilbert's Hotel",
+    "David Hilbert",
+    "infinity",
+    "Georg Cantor",
+    "set theory",
+    "paradox",
+    "Göttingen",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "H. Kragh: „The True (?) Story of Hilbert's Infinite Hotel“, arXiv:1403.0059 (2014) – Hilbert stellt das Hotel in seiner halb-populären Göttinger Vorlesung im Wintersemester 1924/25 vor (Notizen von Lothar Nordheim); neuer Gast: jeder zieht ins Zimmer mit der um eins grösseren Nummer; unendlich viele neue Gäste: Zimmer n → 2n, ungerade Zimmer werden frei; Hilbert hat das Hotel nie veröffentlicht; Gamow 1947 als erste Veröffentlichung",
+  "W. Ewald, W. Sieg (Hg.): „David Hilbert's Lectures on the Foundations of Arithmetic and Logic 1917–1933“, Springer 2013, S. 730–731 – Erstveröffentlichung der Vorlesung „Über das Unendliche“ (1924/25)",
+  "G. Gamow: „One Two Three … Infinity“, Viking Press, New York 1947, S. 17 – erzählt das Hotel als Geschichte über Hilbert",
+  "J. D. Norton: „Paradoxes of Infinity“, HPS 0628, University of Pittsburgh – Hotel in Hilberts Göttinger Vorlesungen „On the Infinite“, zu Lebzeiten nicht veröffentlicht; bekannt durch Gamow 1947; Klärung durch die Veröffentlichung 2013"
+ ]
+}
