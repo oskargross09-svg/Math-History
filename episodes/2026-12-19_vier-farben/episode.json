@@ -1,0 +1,232 @@
+{
+ "slug": "vier-farben",
+ "date": "2026-12-19",
+ "thema": "Das Vier-Farben-Problem: 1852 vermutet Francis Guthrie beim Färben der englischen Grafschaften, dass vier Farben für jede Karte reichen. Kempes Beweis von 1879 widerlegt Heawood 1890; 1976 beweisen Kenneth Appel und Wolfgang Haken (Universität von Illinois) den Satz mit über tausend Stunden Computerrechnung – der erste Computerbeweis eines grossen Satzes.",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Wie viele Farben brauchst du, um jede Landkarte zu färben?",
+   "en": "How many colors do you need to color any map?"
+  },
+  {
+   "id": "ort",
+   "de": "England, 1852. Francis Guthrie malt eine Karte der englischen Grafschaften aus.",
+   "en": "England, 1852. Francis Guthrie is coloring a map of English counties."
+  },
+  {
+   "id": "regel",
+   "de": "Die Regel: Nachbarn dürfen nie dieselbe Farbe haben. Guthrie merkt: Vier Farben reichen. Vermutlich bei jeder Karte!",
+   "en": "The rule: neighbors never share a color. Guthrie notices: four colors are enough. Maybe for every map!"
+  },
+  {
+   "id": "kempe",
+   "de": "1879 veröffentlicht Alfred Kempe einen Beweis. Elf Jahre gilt er als richtig – bis Percy Heawood einen Fehler findet.",
+   "en": "In 1879, Alfred Kempe publishes a proof. Eleven years later, Percy Heawood finds a mistake."
+  },
+  {
+   "id": "offen",
+   "de": "Das Rätsel bleibt über hundert Jahre offen.",
+   "en": "The puzzle stays unsolved for over a century."
+  },
+  {
+   "id": "computer",
+   "de": "1976, Universität von Illinois. Kenneth Appel und Wolfgang Haken zerlegen das Problem in über tausend Spezialfälle.",
+   "en": "1976, University of Illinois. Kenneth Appel and Wolfgang Haken break the problem into over a thousand special cases."
+  },
+  {
+   "id": "rechnen",
+   "de": "Die prüft ein Computer – über tausend Stunden lang. Ergebnis: Vier Farben reichen immer!",
+   "en": "A computer checks them – for over a thousand hours. Result: four colors are always enough!"
+  },
+  {
+   "id": "streit",
+   "de": "Viele Mathematiker sind skeptisch: Ein Beweis, den kein Mensch von Hand prüfen kann?",
+   "en": "Many mathematicians are skeptical: a proof no human can check by hand?"
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Die Mathematiker in Illinois stempelten danach ihre Briefe mit: Vier Farben genügen!",
+   "en": "Fun fact: the Illinois mathematicians then stamped their mail with: Four colors suffice!"
+  }
+ ],
+ "say": {
+  "de": {
+   "1852": "achtzehnhundertzweiundfünfzig",
+   "1879": "achtzehnhundertneunundsiebzig",
+   "1976": "neunzehnhundertsechsundsiebzig",
+   "Guthrie": "Gassri",
+   "Kempe": "Kemp",
+   "Percy Heawood": "Pörssi Hiewud",
+   "Kenneth Appel": "Kennet Äppel",
+   "Illinois": "Illinoi",
+   "Spezialfälle": "Spezial-Fälle"
+  },
+  "en": {
+   "1852": "eighteen fifty-two",
+   "1879": "eighteen seventy-nine",
+   "1976": "nineteen seventy-six",
+   "Kempe": "Kemp",
+   "Heawood": "Hee-wood",
+   "Appel": "Apple",
+   "Haken": "Hah-ken"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Wie viele Farben brauchst du, um jede Landkarte zu färben?",
+   "t2": "England, 1852",
+   "guthrie": "Francis Guthrie",
+   "graf": "englische Grafschaften",
+   "t3": "Die Regel",
+   "nachbarn": "Nachbarn",
+   "vier": "= 4",
+   "jede": "… bei jeder Karte?",
+   "t4": "1879",
+   "kempe": "Alfred Kempe",
+   "beweis": "Beweis!",
+   "elf": "+ 11 Jahre",
+   "heawood": "Percy Heawood",
+   "fehler": "Fehler!",
+   "t5": "Über 100 Jahre offen",
+   "t6": "1976, Illinois",
+   "uni": "Universität von Illinois",
+   "appel": "Kenneth Appel",
+   "haken": "Wolfgang Haken",
+   "faelle": "über 1000 Spezialfälle",
+   "t7": "Der Computer rechnet",
+   "stunden": "Stunden",
+   "reichen": "4 Farben reichen!",
+   "t8": "Ist das ein Beweis?",
+   "hand": "von Hand prüfen?",
+   "fun": "Übrigens",
+   "stempel": "FOUR COLORS SUFFICE",
+   "ueber": "„Vier Farben genügen“",
+   "quelle": "Quellen: MacTutor St Andrews · Univ. of Illinois · Scientific American",
+   "kw": {
+    "farben": "Farben",
+    "karte": "jede Landkarte",
+    "faerben": "färben",
+    "guthrie": "Francis Guthrie",
+    "karte2": "Karte",
+    "graf": "Grafschaften",
+    "nachbarn": "Nachbarn",
+    "nie": "nie dieselbe",
+    "merkt": "Guthrie merkt",
+    "vier": "Vier Farben",
+    "jede": "jeder Karte",
+    "beweis": "Beweis",
+    "elf": "Elf Jahre",
+    "heawood": "Percy Heawood",
+    "fehler": "Fehler",
+    "hundert": "hundert Jahre",
+    "offen": "offen",
+    "appel": "Kenneth Appel",
+    "haken": "Wolfgang Haken",
+    "faelle": "tausend Spezialfälle",
+    "computer": "Computer",
+    "stunden": "tausend Stunden",
+    "ergebnis": "Ergebnis",
+    "skeptisch": "skeptisch",
+    "hand": "von Hand",
+    "stempel": "stempelten",
+    "genuegen": "Vier Farben genügen"
+   }
+  },
+  "en": {
+   "hook": "How many colors do you need to color any map?",
+   "t2": "England, 1852",
+   "guthrie": "Francis Guthrie",
+   "graf": "English counties",
+   "t3": "The rule",
+   "nachbarn": "neighbors",
+   "vier": "= 4",
+   "jede": "… for every map?",
+   "t4": "1879",
+   "kempe": "Alfred Kempe",
+   "beweis": "Proof!",
+   "elf": "+ 11 years",
+   "heawood": "Percy Heawood",
+   "fehler": "Mistake!",
+   "t5": "Unsolved for 100+ years",
+   "t6": "1976, Illinois",
+   "uni": "University of Illinois",
+   "appel": "Kenneth Appel",
+   "haken": "Wolfgang Haken",
+   "faelle": "over 1000 special cases",
+   "t7": "The computer crunches",
+   "stunden": "hours",
+   "reichen": "4 colors are enough!",
+   "t8": "Is that a proof?",
+   "hand": "check by hand?",
+   "fun": "Fun fact",
+   "stempel": "FOUR COLORS SUFFICE",
+   "ueber": "postmark, Urbana, Illinois",
+   "quelle": "Sources: MacTutor St Andrews · Univ. of Illinois · Scientific American",
+   "kw": {
+    "farben": "colors",
+    "karte": "any map",
+    "faerben": "color any",
+    "guthrie": "Francis Guthrie",
+    "karte2": "map",
+    "graf": "counties",
+    "nachbarn": "neighbors",
+    "nie": "never share",
+    "merkt": "Guthrie notices",
+    "vier": "four colors",
+    "jede": "every map",
+    "beweis": "proof",
+    "elf": "Eleven years",
+    "heawood": "Percy Heawood",
+    "fehler": "mistake",
+    "hundert": "unsolved",
+    "offen": "century",
+    "appel": "Kenneth Appel",
+    "haken": "Wolfgang Haken",
+    "faelle": "thousand special cases",
+    "computer": "computer",
+    "stunden": "thousand hours",
+    "ergebnis": "Result",
+    "skeptisch": "skeptical",
+    "hand": "by hand",
+    "stempel": "stamped",
+    "genuegen": "Four colors suffice"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Vier Farben für jede Landkarte – bewiesen von einem Computer",
+   "description": "1852 vermutete Francis Guthrie beim Ausmalen einer Karte der englischen Grafschaften: Vier Farben reichen für jede Landkarte. Erst 1976 bewiesen Kenneth Appel und Wolfgang Haken den Vier-Farben-Satz – mit über tausend Stunden Computerrechnung. Es war der erste grosse Satz, der mit einem Computer bewiesen wurde.",
+   "tags": [
+    "Vier-Farben-Satz",
+    "Vier-Farben-Problem",
+    "Computerbeweis",
+    "Appel und Haken",
+    "Francis Guthrie",
+    "Graphentheorie",
+    "Landkarte",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "Four colors for any map – proven by a computer",
+   "description": "In 1852, Francis Guthrie noticed while coloring a map of the English counties that four colors seemed to be enough for any map. Only in 1976 did Kenneth Appel and Wolfgang Haken prove the four color theorem – with over a thousand hours of computer time. It was the first major theorem proven with a computer's help.",
+   "tags": [
+    "four color theorem",
+    "four color problem",
+    "computer proof",
+    "Appel and Haken",
+    "Francis Guthrie",
+    "graph theory",
+    "maps",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "MacTutor History of Mathematics (St Andrews): „The four colour theorem“ – Francis Guthrie, über seinen Bruder Frederick an De Morgan (Brief an Hamilton, 23. Oktober 1852); Kempes Beweis 1879; Heawood zeigt 1890 den Fehler; Appel und Haken 1976, etwa 1200 Stunden Rechenzeit",
+  "University of Illinois, Distributed Museum: „The Four Color Theorem“ – Appel und Haken (1974–1976), erster computergestützter Beweis eines grossen Satzes; Poststempel „Four Colors Suffice“, den das Mathematik-Institut jahrelang auf seine Post stempelte",
+  "Scientific American: „How a Doodler's Problem Sparked a Controversy in Math“ – Guthrie und die Grafschaften Englands (1852), Heawood, über 1000 Stunden Rechenzeit, Streit um den Computerbeweis",
+  "University of Illinois, College of LAS: „Color controversy“ (2009) – Appel und Haken, 1976, Kritik an der Beweisführung per Computer"
+ ]
+}
