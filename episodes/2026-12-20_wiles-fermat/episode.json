@@ -1,0 +1,222 @@
+{
+ "slug": "wiles-fermat",
+ "date": "2026-12-20",
+ "thema": "Andrew Wiles beweist Fermats letzten Satz (1994)",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Ein Zehnjähriger findet ein Rätsel – und löst es über dreissig Jahre später!",
+   "en": "A ten-year-old finds a puzzle – and solves it over thirty years later!"
+  },
+  {
+   "id": "bib",
+   "de": "Cambridge, um 1963. Der kleine Andrew Wiles entdeckt in der Bibliothek ein Buch.",
+   "en": "Cambridge, around 1963. Young Andrew Wiles discovers a book in the library."
+  },
+  {
+   "id": "satz",
+   "de": "Darin: Fermats letzter Satz, seit über dreihundert Jahren unbewiesen. Andrew weiss: Den lass ich nie los.",
+   "en": "Inside: Fermat's Last Theorem, unproven for over 300 years. Andrew knows: I'll never let this go."
+  },
+  {
+   "id": "geheim",
+   "de": "Ab 1986 tüftelt er als Professor sieben Jahre heimlich daran.",
+   "en": "From 1986, Professor Wiles works on it secretly for seven years."
+  },
+  {
+   "id": "vortrag",
+   "de": "Juni 1993, Cambridge. Wiles schreibt den Satz an die Tafel und sagt: Ich glaube, ich höre hier auf.",
+   "en": "June 1993, Cambridge. Wiles writes the theorem on the board. Then: I think I'll stop here."
+  },
+  {
+   "id": "fehler",
+   "de": "Jubel! Doch dann findet ein Gutachter eine Lücke im Beweis.",
+   "en": "Applause! But then a reviewer finds a gap in the proof."
+  },
+  {
+   "id": "taylor",
+   "de": "Fast ein Jahr sucht er eine Reparatur, bald mit Richard Taylor. Beinahe gibt er auf.",
+   "en": "For almost a year he hunts for a fix, soon with Richard Taylor. He nearly gives up."
+  },
+  {
+   "id": "idee",
+   "de": "Am neunzehnten September 1994 kommt die Idee. Wiles sagt: unbeschreiblich schön!",
+   "en": "On September nineteenth, 1994, the idea arrives. Wiles calls it indescribably beautiful!"
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Für die Fields-Medaille war er schon zu alt. Er bekam eine Silberplakette.",
+   "en": "Fun fact: he was too old for the Fields Medal, so he got a silver plaque."
+  }
+ ],
+ "say": {
+  "de": {
+   "1963": "neunzehnhundertdreiundsechzig",
+   "1986": "neunzehnhundertsechsundachtzig",
+   "1993": "neunzehnhundertdreiundneunzig",
+   "1994": "neunzehnhundertvierundneunzig",
+   "dreissig": "dreißig",
+   "weiss": "weiß",
+   "Andrew Wiles": "Ändru Weils",
+   "Andrew": "Ändru",
+   "Wiles": "Weils",
+   "Cambridge": "Käimbridsch",
+   "Fermats": "Fermahs",
+   "Richard Taylor": "Ritschard Täiler",
+   "Fields-Medaille": "Fiehlds-Medaille",
+   "Silberplakette": "Silber-Plakette"
+  },
+  "en": {
+   "1963": "nineteen sixty-three",
+   "1986": "nineteen eighty-six",
+   "1993": "nineteen ninety-three",
+   "1994": "nineteen ninety-four",
+   "Fermat": "Fair-mah",
+   "300": "three hundred"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Ein Zehnjähriger findet ein Rätsel – und löst es über dreissig Jahre später!",
+   "jahre30": "über 30 Jahre",
+   "ort": "Cambridge, um 1963",
+   "kind": "Andrew Wiles, 10 Jahre",
+   "bib": "Bibliothek",
+   "titel3": "Fermats letzter Satz",
+   "keine": "keine Lösung für n > 2",
+   "jahre": "seit über 300 Jahren unbewiesen",
+   "nie": "„Den lasse ich nie los!“",
+   "titel4": "Princeton, ab 1986",
+   "prof": "Professor Wiles",
+   "heimlich": "Psst … streng geheim!",
+   "titel5": "Cambridge, Juni 1993",
+   "auf": "„Ich glaube, ich höre hier auf.“",
+   "jubel": "Jubel!",
+   "gutachter": "ein Gutachter",
+   "luecke": "Lücke!",
+   "titel7": "Fast ein Jahr …",
+   "taylor": "Richard Taylor",
+   "aufgeben": "aufgeben?",
+   "titel8": "19. September 1994",
+   "schoen": "„unbeschreiblich schön!“",
+   "fun": "Übrigens",
+   "fields": "Fields-Medaille",
+   "alt": "nur unter 40",
+   "plakette": "Silberplakette (1998)",
+   "quelle": "Quellen: MacTutor (St Andrews) · PBS NOVA · Plus Magazine",
+   "kw": {
+    "raetsel": "Rätsel",
+    "dreissig": "dreissig",
+    "wiles": "Andrew",
+    "bib": "Bibliothek",
+    "buch": "Buch",
+    "satz": "Fermats",
+    "jahre": "dreihundert",
+    "nie": "nie los",
+    "prof": "Professor",
+    "sieben": "sieben",
+    "heimlich": "heimlich",
+    "tafel": "Tafel",
+    "auf": "höre hier",
+    "gutachter": "Gutachter",
+    "luecke": "Lücke",
+    "taylor": "Richard",
+    "auf2": "Beinahe",
+    "idee": "Idee",
+    "schoen": "unbeschreiblich",
+    "fields": "Fields",
+    "alt": "zu alt",
+    "plakette": "Silberplakette"
+   }
+  },
+  "en": {
+   "hook": "A ten-year-old finds a puzzle – and solves it over thirty years later!",
+   "jahre30": "30+ years",
+   "ort": "Cambridge, c. 1963",
+   "kind": "Andrew Wiles, age 10",
+   "bib": "Library",
+   "titel3": "Fermat's Last Theorem",
+   "keine": "no solutions for n > 2",
+   "jahre": "unproven for 300+ years",
+   "nie": "“I'll never let this go!”",
+   "titel4": "Princeton, from 1986",
+   "prof": "Professor Wiles",
+   "heimlich": "Shh … top secret!",
+   "titel5": "Cambridge, June 1993",
+   "auf": "“I think I'll stop here.”",
+   "jubel": "Applause!",
+   "gutachter": "a reviewer",
+   "luecke": "A gap!",
+   "titel7": "Almost a year …",
+   "taylor": "Richard Taylor",
+   "aufgeben": "give up?",
+   "titel8": "September 19, 1994",
+   "schoen": "“indescribably beautiful!”",
+   "fun": "Fun fact",
+   "fields": "Fields Medal",
+   "alt": "under 40 only",
+   "plakette": "silver plaque (1998)",
+   "quelle": "Sources: MacTutor (St Andrews) · PBS NOVA · Plus Magazine",
+   "kw": {
+    "raetsel": "puzzle",
+    "dreissig": "thirty",
+    "wiles": "Andrew",
+    "bib": "library",
+    "buch": "book",
+    "satz": "Fermat",
+    "jahre": "300",
+    "nie": "never let",
+    "prof": "Professor",
+    "sieben": "seven",
+    "heimlich": "secretly",
+    "tafel": "board",
+    "auf": "stop here",
+    "gutachter": "reviewer",
+    "luecke": "gap",
+    "taylor": "Richard",
+    "auf2": "nearly",
+    "idee": "idea",
+    "schoen": "indescribably",
+    "fields": "Fields",
+    "alt": "too old",
+    "plakette": "silver plaque"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Mit 10 entdeckt, mit 41 bewiesen: Andrew Wiles und Fermat",
+   "description": "Um 1963 findet der zehnjährige Andrew Wiles in einer Bibliothek in Cambridge ein Buch über Fermats letzten Satz – seit über 300 Jahren unbewiesen. Ab 1986 arbeitet er sieben Jahre lang heimlich daran, verkündet im Juni 1993 den Beweis, doch ein Gutachter findet eine Lücke. Am 19. September 1994 findet er (mit Hilfe von Richard Taylor) die Reparatur.",
+   "tags": [
+    "Andrew Wiles",
+    "Fermats letzter Satz",
+    "Fermat",
+    "Richard Taylor",
+    "Zahlentheorie",
+    "Beweis",
+    "Geschichte der Mathematik",
+    "Mathe"
+   ]
+  },
+  "en": {
+   "title": "Found it at 10, proved it at 41: Andrew Wiles and Fermat",
+   "description": "Around 1963, ten-year-old Andrew Wiles found a book about Fermat's Last Theorem in his local library in Cambridge – unproven for over 300 years. From 1986 he worked on it in secret for seven years and announced a proof in June 1993, but a reviewer found a gap. On 19 September 1994 he found the fix, with help from Richard Taylor.",
+   "tags": [
+    "Andrew Wiles",
+    "Fermat's Last Theorem",
+    "Fermat",
+    "Richard Taylor",
+    "number theory",
+    "proof",
+    "math history",
+    "history of math"
+   ]
+  }
+ },
+ "quellen": [
+  "J. J. O'Connor, E. F. Robertson, Andrew John Wiles (MacTutor History of Mathematics, St Andrews) – geb. 1953 in Cambridge; mit etwa zehn Jahren E. T. Bells Buch „The Last Problem“; sieben Jahre Arbeit; Vorträge am Isaac Newton Institute bis 23. Juni 1993; Durchbruch 19. September 1994; Silberplakette der IMU 1998 (über 40, daher keine Fields-Medaille)",
+  "PBS NOVA, „The Proof“ (1997), Transkript und Interview „Andrew Wiles on Solving Fermat“ – Buch in der öffentlichen Bibliothek mit zehn Jahren; „I think I'll stop there“; „It was so indescribably beautiful … I just stared in disbelief for twenty minutes“",
+  "Plus Magazine (University of Cambridge), „A very old problem turns 30“ (2023) – letzter von drei Vorträgen am 23. Juni 1993, „I think I'll stop here“; Lücke im Beweis, fast ein Jahr Reparatur mit Richard Taylor",
+  "A. Wiles, Modular elliptic curves and Fermat's Last Theorem; R. Taylor, A. Wiles, Ring-theoretic properties of certain Hecke algebras – Annals of Mathematics 141 (1995)"
+ ]
+}
