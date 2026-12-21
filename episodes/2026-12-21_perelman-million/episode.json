@@ -1,0 +1,247 @@
+{
+ "slug": "perelman-million",
+ "date": "2026-12-21",
+ "thema": "Grigori Perelman lehnt eine Million Dollar ab",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Warum sagt jemand Nein zu einer Million Dollar?",
+   "en": "Why would anyone say no to a million dollars?"
+  },
+  {
+   "id": "raetsel",
+   "de": "1904 stellt Henri Poincaré eine knifflige Frage über Formen.",
+   "en": "In 1904, Henri Poincaré asks a tricky question about shapes."
+  },
+  {
+   "id": "gummi",
+   "de": "Vereinfacht: Auf einer Kugel kannst du jedes Gummiband zu einem Punkt zusammenziehen. Auf einem Donut nicht.",
+   "en": "Simply put: on a ball, any rubber band can shrink to a point. On a donut, it can't."
+  },
+  {
+   "id": "frage",
+   "de": "Ist jeder Raum ohne Loch im Grunde eine Kugel? Fast hundert Jahre lang beweist es niemand.",
+   "en": "Is every space without a hole basically a sphere? For nearly a century, nobody can prove it."
+  },
+  {
+   "id": "million",
+   "de": "Im Jahr 2000 setzt das Clay-Institut eine Million Dollar darauf aus.",
+   "en": "In 2000, the Clay Institute offers a million dollars for a proof."
+  },
+  {
+   "id": "internet",
+   "de": "November 2002: Grigori Perelman aus Sankt Petersburg stellt seine Lösung einfach ins Internet.",
+   "en": "November 2002: Grigori Perelman of Saint Petersburg just posts his solution online."
+  },
+  {
+   "id": "pruefung",
+   "de": "Experten prüfen jahrelang. Ergebnis: Sie stimmt!",
+   "en": "Experts check it for years. Verdict: it holds!"
+  },
+  {
+   "id": "fields",
+   "de": "2006 soll er die Fields-Medaille bekommen. Er lehnt ab.",
+   "en": "In 2006, he's awarded the Fields Medal. He turns it down."
+  },
+  {
+   "id": "nein",
+   "de": "2010 dann die Million. Wieder Nein! Er findet die Entscheidung unfair: Richard Hamilton habe nicht weniger beigetragen als er.",
+   "en": "In 2010, the million. Again: no! He calls it unfair: Richard Hamilton contributed no less."
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Es war der allererste Millennium-Preis – und der Gewinner wollte ihn nicht.",
+   "en": "Fun fact: it was the very first Millennium Prize – and the winner didn't want it."
+  }
+ ],
+ "say": {
+  "de": {
+   "1904": "neunzehnhundertvier",
+   "2000": "zweitausend",
+   "2002": "zweitausendzwei",
+   "2006": "zweitausendsechs",
+   "2010": "zweitausendzehn",
+   "Henri Poincaré": "Ongri Puangkareh",
+   "Grigori": "Grigorij",
+   "Clay-Institut": "Kläi-Institut",
+   "Fields-Medaille": "Fiehlds-Medaille",
+   "Richard Hamilton": "Ritschard Hämilten",
+   "Donut": "Dounat",
+   "Millennium-Preis": "Milleniums-Preis"
+  },
+  "en": {
+   "1904": "nineteen-oh-four",
+   "2000": "two thousand",
+   "2002": "two thousand two",
+   "2006": "two thousand six",
+   "2010": "twenty ten",
+   "Henri Poincaré": "On-ree Pwan-ka-ray",
+   "Perelman": "Pair-el-man",
+   "Grigori": "Gree-gor-ee"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Warum sagt jemand Nein zu einer Million Dollar?",
+   "geld": "1 000 000 $",
+   "nein": "Nein!",
+   "titel2": "Paris, 1904",
+   "poincare": "Henri Poincaré",
+   "formen": "Formen?",
+   "titel3": "Vereinfacht:",
+   "kugel": "Kugel",
+   "donut": "Donut",
+   "punkt": "Punkt!",
+   "haengt": "bleibt hängen",
+   "titel4": "Die Poincaré-Vermutung",
+   "vermutung": "Raum ohne Loch = Kugel?",
+   "niemand": "kein Beweis",
+   "titel5": "Clay-Institut, 2000",
+   "sieben": "7 Millennium-Probleme",
+   "preis": "je 1 Million Dollar",
+   "titel6": "St. Petersburg, November 2002",
+   "perelman": "Grigori Perelman",
+   "online": "einfach online!",
+   "titel7": "Experten prüfen …",
+   "jahre": "2002 … 2006",
+   "stimmt": "Sie stimmt!",
+   "titel8": "2006",
+   "fields": "Fields-Medaille",
+   "ab": "Nein, danke!",
+   "titel9": "2010",
+   "unfair": "„unfair“",
+   "hamilton": "Richard Hamilton",
+   "beitrag": "nicht weniger als ich",
+   "fun": "Übrigens",
+   "erste": "der allererste Millennium-Preis",
+   "will": "Gewinner: kein Interesse!",
+   "quelle": "Quellen: Clay Mathematics Institute · MacTutor · Nature",
+   "kw": {
+    "nein": "Nein",
+    "million": "Million",
+    "poincare": "Poincaré",
+    "frage": "Frage",
+    "formen": "Formen",
+    "kugel": "Kugel",
+    "punkt": "Punkt",
+    "donut": "Donut",
+    "raum": "Raum ohne Loch",
+    "hundert": "hundert",
+    "niemand": "niemand",
+    "clay": "Clay",
+    "mio": "Million",
+    "perelman": "Grigori",
+    "internet": "Internet",
+    "experten": "Experten",
+    "stimmt": "stimmt",
+    "fields": "Fields",
+    "ab": "lehnt",
+    "mio2": "Million",
+    "nein2": "Wieder",
+    "unfair": "unfair",
+    "hamilton": "Richard",
+    "erste": "allererste",
+    "will": "wollte"
+   }
+  },
+  "en": {
+   "hook": "Why would anyone say no to a million dollars?",
+   "geld": "$1,000,000",
+   "nein": "No!",
+   "titel2": "Paris, 1904",
+   "poincare": "Henri Poincaré",
+   "formen": "Shapes?",
+   "titel3": "Simply put:",
+   "kugel": "ball",
+   "donut": "donut",
+   "punkt": "A point!",
+   "haengt": "gets stuck",
+   "titel4": "The Poincaré Conjecture",
+   "vermutung": "no hole = sphere?",
+   "niemand": "no proof",
+   "titel5": "Clay Institute, 2000",
+   "sieben": "7 Millennium Problems",
+   "preis": "$1 million each",
+   "titel6": "St Petersburg, Nov 2002",
+   "perelman": "Grigori Perelman",
+   "online": "just posted online!",
+   "titel7": "Experts check …",
+   "jahre": "2002 … 2006",
+   "stimmt": "It holds!",
+   "titel8": "2006",
+   "fields": "Fields Medal",
+   "ab": "No, thanks!",
+   "titel9": "2010",
+   "unfair": "“unfair”",
+   "hamilton": "Richard Hamilton",
+   "beitrag": "no less than mine",
+   "fun": "Fun fact",
+   "erste": "the very first Millennium Prize",
+   "will": "Winner: not interested!",
+   "quelle": "Sources: Clay Mathematics Institute · MacTutor · Nature",
+   "kw": {
+    "nein": "say no",
+    "million": "million",
+    "poincare": "Poincaré",
+    "frage": "question",
+    "formen": "shapes",
+    "kugel": "ball",
+    "punkt": "point",
+    "donut": "donut",
+    "raum": "without a hole",
+    "hundert": "century",
+    "niemand": "nobody",
+    "clay": "Clay",
+    "mio": "million",
+    "perelman": "Grigori",
+    "internet": "online",
+    "experten": "Experts",
+    "stimmt": "holds",
+    "fields": "Fields",
+    "ab": "turns it down",
+    "mio2": "million",
+    "nein2": "Again",
+    "unfair": "unfair",
+    "hamilton": "Richard",
+    "erste": "very first",
+    "will": "didn't want"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Er löste ein Jahrhundert-Rätsel – und lehnte 1 Million Dollar ab",
+   "description": "1904 stellte Henri Poincaré eine Frage über Formen, die fast hundert Jahre niemand beweisen konnte. 2002 und 2003 stellte Grigori Perelman seine Lösung einfach ins Internet. Die Fields-Medaille (2006) und den ersten Millennium-Preis des Clay-Instituts über eine Million Dollar (2010) lehnte er ab – Richard Hamiltons Beitrag sei nicht kleiner als seiner.",
+   "tags": [
+    "Grigori Perelman",
+    "Poincaré-Vermutung",
+    "Millennium-Probleme",
+    "Fields-Medaille",
+    "Henri Poincaré",
+    "Topologie",
+    "Geschichte der Mathematik",
+    "Mathe"
+   ]
+  },
+  "en": {
+   "title": "He solved a century-old puzzle – and said no to $1 million",
+   "description": "In 1904 Henri Poincaré asked a question about shapes that nobody could prove for almost a hundred years. In 2002 and 2003 Grigori Perelman simply posted his solution online. He declined the Fields Medal (2006) and the Clay Institute's first-ever Millennium Prize of one million dollars (2010), saying Richard Hamilton's contribution was no less than his own.",
+   "tags": [
+    "Grigori Perelman",
+    "Poincaré conjecture",
+    "Millennium Prize Problems",
+    "Fields Medal",
+    "Henri Poincaré",
+    "topology",
+    "math history",
+    "history of math"
+   ]
+  }
+ },
+ "quellen": [
+  "Clay Mathematics Institute, Pressemitteilung „Prize for Resolution of the Poincaré Conjecture Awarded to Dr. Grigoriy Perelman“ (18. März 2010) – Vermutung 1904 von Poincaré; sieben Millennium-Probleme seit 2000; Preprints auf arXiv am 11. November 2002, 10. März 2003, 17. Juli 2003; Richard Hamiltons Ricci-Fluss (1982)",
+  "J. J. O'Connor, E. F. Robertson, Grigori Yakovlevich Perelman (MacTutor History of Mathematics, St Andrews) – geb. 1966 in Leningrad; Fields-Medaille 2006 abgelehnt; Millennium-Preis im Juli 2010 abgelehnt: „I consider it unfair“, Hamiltons Beitrag „no less than mine“",
+  "Nature News, „Maths genius declines top prize“ (22. August 2006) – Fields-Medaille in Madrid, Perelman lehnt ab",
+  "Associated Press / Interfax via NBC News, „Russian mathematician rejects $1 million prize“ (1. Juli 2010) – „I consider them unjust“; Beitrag nicht grösser als der von Richard Hamilton"
+ ]
+}
