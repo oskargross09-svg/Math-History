@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-22_indiana-pi-gesetz.json
+run: 20261222T005221
+Fertig: https://youtu.be/-QSOOIEWNHs
+Status: private
+VIDEO_ID=-QSOOIEWNHs
+Veröffentlichung geplant: 2026-12-22T21:00:00Z
+rc=0
