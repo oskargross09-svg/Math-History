@@ -1,0 +1,217 @@
+{
+ "slug": "indiana-pi-gesetz",
+ "date": "2026-12-22",
+ "thema": "Die Indiana Pi Bill: Pi per Gesetz (1897)",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Kann man Pi per Gesetz ändern?",
+   "en": "Can you change pi by law?"
+  },
+  {
+   "id": "arzt",
+   "de": "Indiana, 1897. Der Arzt Edward Goodwin glaubt, er habe den Kreis quadriert.",
+   "en": "Indiana, 1897. Doctor Edward Goodwin believes he has squared the circle."
+  },
+  {
+   "id": "rechnung",
+   "de": "Aus seiner Rechnung folgt unter anderem: Pi ist 3,2. Richtig ist 3,14159 und so weiter.",
+   "en": "His math implies, among other things, that pi is three point two. Really, it's three point one four one five nine and so on."
+  },
+  {
+   "id": "geschenk",
+   "de": "Er schenkt Indiana seine Entdeckung: gratis – wenn sie zum Gesetz wird.",
+   "en": "He offers Indiana his discovery for free – if it becomes law."
+  },
+  {
+   "id": "ausschuss",
+   "de": "Das Gesetz geht erst an den Ausschuss für Kanäle. Dann an den Bildungsausschuss: annehmen!",
+   "en": "The bill first goes to the Committee on Canals. Then to Education: pass it!"
+  },
+  {
+   "id": "abstimmung",
+   "de": "Februar 1897: Das Abgeordnetenhaus stimmt ab. 67 zu 0!",
+   "en": "February 1897: the House votes. 67 to 0!"
+  },
+  {
+   "id": "waldo",
+   "de": "Zufällig ist Mathe-Professor Clarence Waldo da. Den Autor kennenlernen? Nein danke, er kenne schon genug Verrückte.",
+   "en": "By chance, math professor Clarence Waldo is there. Meet the author? No thanks – he knows enough crazy people."
+  },
+  {
+   "id": "senat",
+   "de": "Waldo erklärt Senatoren den Fehler. Im Senat wird gelacht und gewitzelt – dann wird das Gesetz auf unbestimmte Zeit verschoben.",
+   "en": "Waldo explains the error to the senators. The Senate jokes and laughs – then postpones the bill indefinitely."
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Im Senat prüfte es zuerst der Ausschuss gegen Alkohol. Urteil: annehmen!",
+   "en": "Fun fact: in the Senate, the anti-alcohol committee reviewed it first. Verdict: pass it!"
+  }
+ ],
+ "say": {
+  "de": {
+   "1897": "achtzehnhundertsiebenundneunzig",
+   "3,14159": "drei Komma eins vier eins fünf neun",
+   "3,2": "drei Komma zwei",
+   "67 zu 0": "siebenundsechzig zu null",
+   "Edward Goodwin": "Edwart Gudwinn",
+   "Clarence Waldo": "Klärenns Woldo",
+   "Waldo": "Woldo"
+  },
+  "en": {
+   "1897": "eighteen ninety-seven",
+   "67 to 0": "sixty-seven to zero"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Kann man Pi per Gesetz ändern?",
+   "titel2": "Indiana, USA, 1897",
+   "goodwin": "Dr. Edward J. Goodwin",
+   "kreis": "Kreis",
+   "quadrat": "Quadrat",
+   "titel3": "Seine Rechnung",
+   "falsch": "π = 3,2",
+   "richtig": "π = 3,14159…",
+   "titel4": "Ein „Geschenk“",
+   "bill": "House Bill 246",
+   "gratis": "gratis!",
+   "titel5": "Im Parlament",
+   "kanal": "Ausschuss für Kanäle",
+   "bildung": "Bildungsausschuss",
+   "annehmen": "annehmen!",
+   "titel6": "Februar 1897",
+   "haus": "Abgeordnetenhaus",
+   "ja": "Ja",
+   "nein": "Nein",
+   "titel7": "Clarence A. Waldo",
+   "prof": "Mathe-Professor, Purdue",
+   "kennen": "Den Autor kennenlernen?",
+   "danke": "Nein, danke!",
+   "titel8": "Senat, 12. Februar 1897",
+   "haha": "Ha ha ha!",
+   "vertagt": "VERSCHOBEN",
+   "fun": "Übrigens",
+   "alk": "Ausschuss gegen Alkohol",
+   "urteil": "Urteil: annehmen!",
+   "quelle": "Quellen: W. E. Edington · Indiana Archives · Purdue University",
+   "kw": {
+    "pi": "Pi",
+    "gesetz": "Gesetz",
+    "arzt": "Arzt",
+    "kreis": "Kreis",
+    "quad": "quadriert",
+    "falsch": "3,2",
+    "richtig": "Richtig",
+    "gratis": "gratis",
+    "gesetz2": "Gesetz",
+    "kanal": "Kanäle",
+    "bildung": "Bildungs",
+    "annehmen": "annehmen",
+    "stimmt": "stimmt",
+    "zahl": "67",
+    "waldo": "Clarence",
+    "kennen": "kennenlernen",
+    "danke": "Nein danke",
+    "fehler": "Fehler",
+    "lachen": "gelacht",
+    "verschoben": "unbestimmte",
+    "alk": "Alkohol",
+    "urteil": "Urteil"
+   }
+  },
+  "en": {
+   "hook": "Can you change pi by law?",
+   "titel2": "Indiana, USA, 1897",
+   "goodwin": "Dr. Edward J. Goodwin",
+   "kreis": "circle",
+   "quadrat": "square",
+   "titel3": "His math",
+   "falsch": "π = 3.2",
+   "richtig": "π = 3.14159…",
+   "titel4": "A “gift”",
+   "bill": "House Bill 246",
+   "gratis": "free!",
+   "titel5": "In the House",
+   "kanal": "Committee on Canals",
+   "bildung": "Committee on Education",
+   "annehmen": "pass it!",
+   "titel6": "February 1897",
+   "haus": "Indiana House",
+   "ja": "Yes",
+   "nein": "No",
+   "titel7": "Clarence A. Waldo",
+   "prof": "math professor, Purdue",
+   "kennen": "Meet the author?",
+   "danke": "No, thanks!",
+   "titel8": "Senate, February 12, 1897",
+   "haha": "Ha ha ha!",
+   "vertagt": "POSTPONED",
+   "fun": "Fun fact",
+   "alk": "Temperance Committee",
+   "urteil": "Verdict: pass it!",
+   "quelle": "Sources: W. E. Edington · Indiana Archives · Purdue University",
+   "kw": {
+    "pi": "pi",
+    "gesetz": "law",
+    "arzt": "Doctor",
+    "kreis": "circle",
+    "quad": "squared",
+    "falsch": "three point two",
+    "richtig": "Really",
+    "gratis": "free",
+    "gesetz2": "law",
+    "kanal": "Canals",
+    "bildung": "Education",
+    "annehmen": "pass it",
+    "stimmt": "votes",
+    "zahl": "67",
+    "waldo": "Clarence",
+    "kennen": "Meet",
+    "danke": "No thanks",
+    "fehler": "error",
+    "lachen": "laughs",
+    "verschoben": "postpones",
+    "alk": "anti-alcohol",
+    "urteil": "Verdict"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Als ein US-Parlament fast beschloss: Pi ist 3,2",
+   "description": "1897 sollte in Indiana ein Gesetz die „Quadratur des Kreises“ des Arztes Edward J. Goodwin anerkennen – daraus folgt unter anderem Pi = 3,2. Das Abgeordnetenhaus stimmte 67 zu 0 dafür. Erst im Senat wurde das Gesetz nach Gelächter auf unbestimmte Zeit verschoben; Mathe-Professor C. A. Waldo hatte Senatoren den Fehler erklärt.",
+   "tags": [
+    "Pi",
+    "Indiana Pi Bill",
+    "Quadratur des Kreises",
+    "Edward Goodwin",
+    "Clarence Waldo",
+    "Kurioses Gesetz",
+    "Geschichte der Mathematik",
+    "Mathe"
+   ]
+  },
+  "en": {
+   "title": "The day a US state almost made pi equal 3.2",
+   "description": "In 1897, an Indiana bill would have adopted doctor Edward J. Goodwin's 'squaring of the circle', which implies, among other things, that pi is 3.2. The House passed it 67 to 0. The Senate laughed it off and postponed it indefinitely, after Purdue professor C. A. Waldo had explained the error to senators.",
+   "tags": [
+    "pi",
+    "Indiana Pi Bill",
+    "squaring the circle",
+    "Edward Goodwin",
+    "Clarence Waldo",
+    "weird laws",
+    "math history",
+    "history of math"
+   ]
+  }
+ },
+ "quellen": [
+  "Will E. Edington, „House Bill No. 246, Indiana State Legislature, 1897“, Proceedings of the Indiana Academy of Science 45 (1935) – eingebracht am 18. Jan. 1897 von Taylor I. Record; Ausschuss für Kanäle, dann Bildungsausschuss; Haus: 67 zu 0 am 5. Feb. 1897; Senat: Temperance-Ausschuss empfiehlt Annahme, am 12. Feb. 1897 auf Antrag von Senator Hubbell auf unbestimmte Zeit verschoben; Waldos Ablehnung, den Autor kennenzulernen",
+  "Indiana Archives and Records Administration, „From the Vault: Pi Bill“ – Dr. Edward Johnston Goodwin, Pi = 3,2; C. A. Waldo erklärte Senatoren, warum das Gesetz nicht angenommen werden sollte",
+  "Purdue University News, „Purdue professor protected pi from half-baked bill in 1897“ (2014) – Clarence Abiathar Waldo, Pi = 3,2",
+  "E. W. Weisstein, „Indiana Pi Bill“ (Wolfram MathWorld) – aus dem Gesetzestext folgt u. a. Pi = 16/5 = 3,2"
+ ]
+}
