@@ -1,0 +1,245 @@
+{
+ "slug": "kepler-schneeflocke",
+ "date": "2026-12-24",
+ "thema": "Keplers Schneeflocke: ein Neujahrsgeschenk aus „Nichts“ (Strena seu de nive sexangula, 1611) und die Kepler-Vermutung",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Was schenkt ein Mathematiker, der kein Geld hat?",
+   "en": "What does a broke mathematician give as a gift?"
+  },
+  {
+   "id": "prag",
+   "de": "Prag, kurz vor Neujahr 1611. Kepler braucht ein Geschenk für seinen Gönner Wackher von Wackenfels.",
+   "en": "Prague, New Year 1611. Kepler needs a gift for his patron, Wackher von Wackenfels."
+  },
+  {
+   "id": "flocke",
+   "de": "Auf der Karlsbrücke fallen Schneeflocken auf seinen Mantel. Jede hat sechs Ecken.",
+   "en": "On the Charles Bridge, snowflakes land on his coat. Every one has six points."
+  },
+  {
+   "id": "nix",
+   "de": "Die Idee: Schnee heisst auf Latein „nix“. Und Nix heisst: nichts!",
+   "en": "The idea: snow in Latin is 'nix'. And in German, 'nix' means nothing!"
+  },
+  {
+   "id": "buch",
+   "de": "Also schenkt er Nix: ein Büchlein über die sechseckige Schneeflocke.",
+   "en": "So he gives him nothing: a little book on the six-cornered snowflake."
+  },
+  {
+   "id": "waben",
+   "de": "Warum immer sechs? Kepler denkt an Bienenwaben und an Granatapfelkerne, eng gepresst.",
+   "en": "Why always six? Kepler thinks of honeycombs, and pomegranate seeds packed tight."
+  },
+  {
+   "id": "kugeln",
+   "de": "Dann an Kanonenkugeln: Wie stapelt man Kugeln am dichtesten? Wie Orangen am Markt, vermutet er. Das füllt rund 74 Prozent.",
+   "en": "Then cannonballs: what's the tightest way to stack them? Like oranges at the market, he guessed – filling about 74 percent."
+  },
+  {
+   "id": "beweis",
+   "de": "Die Kepler-Vermutung bewies erst 1998 Thomas Hales – mit Computerhilfe.",
+   "en": "Thomas Hales finally proved this Kepler conjecture in 1998 – with computer help."
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Erst 2014 prüften Computer jeden Schritt. Ein Geschenk aus Nichts – ein Rätsel für fast 400 Jahre!",
+   "en": "Fun fact: in 2014, computers checked every step. A gift of nothing – a puzzle for almost 400 years!"
+  }
+ ],
+ "say": {
+  "de": {
+   "1611": "sechzehnhundertelf",
+   "1998": "neunzehnhundertachtundneunzig",
+   "2014": "zweitausendvierzehn",
+   "74": "vierundsiebzig",
+   "400": "vierhundert",
+   "heisst": "heißt",
+   "Wackher": "Wacker",
+   "Hales": "Hejls"
+  },
+  "en": {
+   "1611": "sixteen eleven",
+   "1998": "nineteen ninety-eight",
+   "2014": "twenty fourteen",
+   "74 percent": "seventy-four percent",
+   "400": "four hundred",
+   "Wackher von Wackenfels": "Vacker fon Vackenfels",
+   "'nix'": "'nicks'"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Was schenkt ein Mathematiker, der kein Geld hat?",
+   "ort": "Prag, Neujahr 1611",
+   "kepler": "Johannes Kepler, kaiserlicher Mathematiker",
+   "wack": "Wackher von Wackenfels",
+   "freund": "Freund und Gönner",
+   "titel3": "Auf der Karlsbrücke",
+   "ecken": "6 Ecken!",
+   "titel4": "Die Idee!",
+   "lat": "Latein:",
+   "lat2": "nix = Schnee",
+   "deu": "Deutsch:",
+   "deu2": "Nix = nichts",
+   "titel5": "Das Geschenk: Nix",
+   "buchtitel": "„Strena seu de nive sexangula“",
+   "buchsub": "Neujahrsgabe – über den sechseckigen Schnee",
+   "titel6": "Warum immer sechs?",
+   "wabe": "Bienenwaben",
+   "granat": "Granatapfelkerne",
+   "eng": "eng gepresst",
+   "titel7": "Kugeln stapeln",
+   "harriot": "die Frage kam von Thomas Harriot aus England",
+   "kanone": "Kanonenkugeln",
+   "orange": "Orangen am Markt",
+   "prozent": "≈ 74 %",
+   "raum": "des Raums gefüllt",
+   "titel8": "1998: bewiesen!",
+   "vermutung": "die Kepler-Vermutung",
+   "hales": "Thomas Hales",
+   "titel9": "Übrigens",
+   "pruef": "2014: Computer prüfen jeden Schritt",
+   "j1": "1611",
+   "j2": "2014",
+   "fast": "fast 400 Jahre!",
+   "quelle": "Quellen: MAA · Uni Regensburg · Oxford (St Edmund Hall)",
+   "kw": {
+    "geld": "kein Geld",
+    "schenkt": "schenkt",
+    "kepler": "Kepler",
+    "geschenk": "Geschenk",
+    "wack": "Wackher",
+    "bruecke": "Karlsbrücke",
+    "mantel": "Mantel",
+    "ecken": "sechs Ecken",
+    "idee": "Idee",
+    "latein": "Latein",
+    "nixd": "Und Nix",
+    "nichts": "nichts",
+    "schenkt2": "schenkt er",
+    "buechlein": "Büchlein",
+    "flocke": "Schneeflocke",
+    "sechs": "sechs",
+    "waben": "Bienenwaben",
+    "granat": "Granatapfelkerne",
+    "eng": "eng gepresst",
+    "kanone": "Kanonenkugeln",
+    "dicht": "dichtesten",
+    "orangen": "Orangen",
+    "prozent": "74 Prozent",
+    "vermutung": "Kepler-Vermutung",
+    "hales": "Thomas Hales",
+    "computer": "Computerhilfe",
+    "pruef": "prüften",
+    "nichts2": "Nichts",
+    "jahre": "fast 400 Jahre"
+   }
+  },
+  "en": {
+   "hook": "What does a broke mathematician give as a gift?",
+   "ort": "Prague, New Year 1611",
+   "kepler": "Johannes Kepler, Imperial Mathematician",
+   "wack": "Wackher von Wackenfels",
+   "freund": "friend and patron",
+   "titel3": "On the Charles Bridge",
+   "ecken": "6 points!",
+   "titel4": "The idea!",
+   "lat": "Latin:",
+   "lat2": "nix = snow",
+   "deu": "German:",
+   "deu2": "nix = nothing",
+   "titel5": "The gift: nothing",
+   "buchtitel": "“Strena seu de nive sexangula”",
+   "buchsub": "A New Year's gift – on the six-cornered snowflake",
+   "titel6": "Why always six?",
+   "wabe": "honeycombs",
+   "granat": "pomegranate seeds",
+   "eng": "squeezed tight",
+   "titel7": "Stacking spheres",
+   "harriot": "the question came from Thomas Harriot in England",
+   "kanone": "cannonballs",
+   "orange": "oranges at the market",
+   "prozent": "≈ 74 %",
+   "raum": "of space filled",
+   "titel8": "1998: proved!",
+   "vermutung": "the Kepler conjecture",
+   "hales": "Thomas Hales",
+   "titel9": "Fun fact",
+   "pruef": "2014: computers check every step",
+   "j1": "1611",
+   "j2": "2014",
+   "fast": "almost 400 years!",
+   "quelle": "Sources: MAA · Univ. of Regensburg · Oxford (St Edmund Hall)",
+   "kw": {
+    "geld": "broke",
+    "schenkt": "give",
+    "kepler": "Kepler",
+    "geschenk": "gift",
+    "wack": "Wackher",
+    "bruecke": "Charles Bridge",
+    "mantel": "coat",
+    "ecken": "six points",
+    "idee": "The idea",
+    "latein": "Latin",
+    "nixd": "in German",
+    "nichts": "nothing",
+    "schenkt2": "gives him",
+    "buechlein": "little book",
+    "flocke": "snowflake",
+    "sechs": "six",
+    "waben": "honeycombs",
+    "granat": "pomegranate",
+    "eng": "packed tight",
+    "kanone": "cannonballs",
+    "dicht": "tightest",
+    "orangen": "oranges",
+    "prozent": "74 percent",
+    "vermutung": "Kepler conjecture",
+    "hales": "Thomas Hales",
+    "computer": "computer help",
+    "pruef": "checked",
+    "nichts2": "nothing",
+    "jahre": "almost 400 years"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Keplers Geschenk aus Nichts: die sechseckige Schneeflocke",
+   "description": "Kurz vor Neujahr 1611 hatte Johannes Kepler kein Geld für ein Geschenk an seinen Gönner Wackher von Wackenfels. Also schenkte er „Nix“ – lateinisch für Schnee: ein Büchlein über die sechseckige Schneeflocke. Darin steht auch die Kepler-Vermutung über das dichteste Stapeln von Kugeln, die Thomas Hales erst 1998 bewies.",
+   "tags": [
+    "Johannes Kepler",
+    "Schneeflocke",
+    "Kepler-Vermutung",
+    "Kugelpackung",
+    "Prag",
+    "Weihnachten",
+    "Geschichte der Mathematik",
+    "Mathe"
+   ]
+  },
+  "en": {
+   "title": "Kepler's gift of nothing: the six-cornered snowflake",
+   "description": "Just before New Year 1611, Johannes Kepler had no money for a gift for his patron Wackher von Wackenfels. So he gave him 'nix' – Latin for snow, German slang for nothing: a little book about the six-cornered snowflake. It also contains the Kepler conjecture on stacking spheres, which Thomas Hales only proved in 1998.",
+   "tags": [
+    "Johannes Kepler",
+    "snowflake",
+    "Kepler conjecture",
+    "sphere packing",
+    "Prague",
+    "Christmas",
+    "math history",
+    "history of math"
+   ]
+  }
+ },
+ "quellen": [
+  "MAA Convergence, „Mathematical Treasure: Kepler's Strena Seu De Nive Sexangula“ – in Prag geschrieben, Frankfurt 1611; Spaziergang über die Karlsbrücke, Flocken auf dem Mantel „all six-cornered, with tufted radii“; Neujahrsgabe für Matthäus Wackher von Wackenfels (1550–1619), „lover of Nothing“; Waben, Erbsen, Granatäpfel, Kanonenkugeln, Kugelpackung",
+  "Universitätsbibliothek Regensburg, virtuelle Ausstellung „Schnee – Johannes Kepler“ – Wortspiel lat. nix (Schnee) / dt. Nix (nichts), „Mathematiker, der nichts hat und nichts bekommt“; Granatapfelkerne, Bienenwaben; dichteste Kugelpackung, je 12 Nachbarn, etwa 74,05 %; Frage von Thomas Harriot; Beweis Thomas Hales 1998",
+  "St Edmund Hall, University of Oxford, „Johannes Kepler on Snowflakes, or what to give someone who has everything“ – Kepler als kaiserlicher Mathematiker in Prag, 1611; Harriot und die Kanonenkugeln",
+  "Kepler conjecture (Übersicht, u. a. nach Hales, Annals of Mathematics 2005; Flyspeck 2014/2017) – Ankündigung des computergestützten Beweises im August 1998, formale Prüfung (Flyspeck) am 10. August 2014 abgeschlossen; Dichte ≈ 74,05 %"
+ ]
+}
