@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-25_fermat-weihnachtssatz.json
+run: 20261225T005101
+Fertig: https://youtu.be/Y7-gfhmVQPw
+Status: private
+VIDEO_ID=Y7-gfhmVQPw
+Veröffentlichung geplant: 2026-12-25T21:00:00Z
+rc=0
