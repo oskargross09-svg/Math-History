@@ -1,0 +1,239 @@
+{
+ "slug": "fermat-weihnachtssatz",
+ "date": "2026-12-25",
+ "thema": "Fermats Weihnachtssatz: Brief an Mersenne vom 25. Dezember 1640 – Primzahlen mit Rest 1 bei Teilung durch 4 sind Summen zweier Quadratzahlen; Beweis erst Euler 1749, Zagiers Ein-Satz-Beweis 1990",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Welches Weihnachtsgeschenk machte Fermat der Mathematik?",
+   "en": "What Christmas present did Fermat give to math?"
+  },
+  {
+   "id": "brief",
+   "de": "Weihnachten 1640. Pierre de Fermat schreibt einen Brief an Marin Mersenne in Paris.",
+   "en": "Christmas Day, 1640. Pierre de Fermat writes a letter to Marin Mersenne in Paris."
+  },
+  {
+   "id": "regel",
+   "de": "Darin steht eine Regel über Primzahlen: Lässt eine Primzahl geteilt durch vier den Rest eins, dann ist sie eine Summe von zwei Quadratzahlen.",
+   "en": "Inside is a rule about primes: if a prime leaves a remainder of one when divided by four, it's the sum of two squares."
+  },
+  {
+   "id": "beispiel",
+   "de": "Fünf ist eins plus vier. Dreizehn ist vier plus neun. Siebzehn ist eins plus sechzehn.",
+   "en": "Five is one plus four. Thirteen is four plus nine. Seventeen is one plus sixteen."
+  },
+  {
+   "id": "rest3",
+   "de": "Und bei Rest drei, wie bei sieben oder elf? Da klappt es nie!",
+   "en": "And primes with remainder three, like seven or eleven? That never works!"
+  },
+  {
+   "id": "beweis",
+   "de": "Und der Beweis? Den schickt Fermat nicht mit. Wie so oft.",
+   "en": "And the proof? Fermat doesn't send it. As usual."
+  },
+  {
+   "id": "euler",
+   "de": "Erst über hundert Jahre später schafft es Leonhard Euler. 1749 meldet er Christian Goldbach: bewiesen!",
+   "en": "Over a hundred years later, Leonhard Euler cracks it. In 1749 he tells Christian Goldbach: proved!"
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Heute heisst die Regel Fermats Weihnachtssatz. Und 1990 bewies Don Zagier sie in einem einzigen Satz!",
+   "en": "Fun fact: today it's called Fermat's Christmas theorem. And in 1990, Don Zagier proved it in a single sentence!"
+  }
+ ],
+ "say": {
+  "de": {
+   "1640": "sechzehnhundertvierzig",
+   "1749": "siebzehnhundertneunundvierzig",
+   "1990": "neunzehnhundertneunzig",
+   "Pierre de Fermat": "Pjär de Fermah",
+   "Fermats": "Fermahs",
+   "Fermat": "Fermah",
+   "Mersenne": "Märsenn",
+   "Euler": "Oiler",
+   "heisst": "heißt"
+  },
+  "en": {
+   "1640": "sixteen forty",
+   "1749": "seventeen forty-nine",
+   "1990": "nineteen ninety",
+   "Fermat's": "Fair-mah's",
+   "Fermat": "Fair-mah",
+   "Mersenne": "Mair-senn",
+   "Euler": "Oiler"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Welches Weihnachtsgeschenk machte Fermat der Mathematik?",
+   "ort": "Weihnachten 1640",
+   "fermat": "Pierre de Fermat",
+   "mersenne": "Marin Mersenne",
+   "paris": "Paris",
+   "datum": "25. Dezember 1640",
+   "titel3": "Die Regel",
+   "teil": "Primzahl : 4 = … Rest 1",
+   "formel": "p = a² + b²",
+   "quad": "Summe von zwei Quadratzahlen",
+   "titel4": "Probieren wir's!",
+   "z5": "5 = 1 + 4",
+   "z13": "13 = 4 + 9",
+   "z17": "17 = 1 + 16",
+   "titel5": "Und bei Rest 3?",
+   "z7": "7 = ? + ?",
+   "z11": "11 = ? + ?",
+   "nie": "Nie!",
+   "titel6": "Und der Beweis?",
+   "bew": "Beweis:",
+   "leer": "– fehlt –",
+   "titel7": "1749: bewiesen!",
+   "euler": "Leonhard Euler",
+   "goldbach": "Brief an Christian Goldbach",
+   "j1": "1640",
+   "j2": "1749",
+   "jahre": "109 Jahre",
+   "titel8": "Übrigens",
+   "satz": "Fermats Weihnachtssatz",
+   "zagier": "1990: Don Zagier",
+   "einsatz": "Beweis in einem einzigen Satz!",
+   "quelle": "Quellen: MacTutor St Andrews · Wikipedia · thatsmaths.com",
+   "kw": {
+    "geschenk": "Weihnachtsgeschenk",
+    "fermat": "Fermat",
+    "mathe": "Mathematik",
+    "weihn": "Weihnachten",
+    "fermat2": "Pierre de Fermat",
+    "brief": "Brief",
+    "mersenne": "Mersenne",
+    "paris": "Paris",
+    "regel": "Regel",
+    "vier": "durch vier",
+    "rest": "Rest eins",
+    "summe": "Summe",
+    "quad": "Quadratzahlen",
+    "f5": "Fünf",
+    "f13": "Dreizehn",
+    "f17": "Siebzehn",
+    "rest3": "Rest drei",
+    "sieben": "sieben",
+    "elf": "elf",
+    "nie": "nie",
+    "beweis": "Beweis",
+    "schickt": "nicht mit",
+    "oft": "Wie so oft",
+    "hundert": "hundert Jahre",
+    "euler": "Leonhard Euler",
+    "goldbach": "Goldbach",
+    "bewiesen": "bewiesen",
+    "satz": "Weihnachtssatz",
+    "zagier": "Don Zagier",
+    "einsatz": "einzigen Satz"
+   }
+  },
+  "en": {
+   "hook": "What Christmas present did Fermat give to math?",
+   "ort": "Christmas Day, 1640",
+   "fermat": "Pierre de Fermat",
+   "mersenne": "Marin Mersenne",
+   "paris": "Paris",
+   "datum": "December 25, 1640",
+   "titel3": "The rule",
+   "teil": "prime ÷ 4 = … remainder 1",
+   "formel": "p = a² + b²",
+   "quad": "sum of two square numbers",
+   "titel4": "Let's try it!",
+   "z5": "5 = 1 + 4",
+   "z13": "13 = 4 + 9",
+   "z17": "17 = 1 + 16",
+   "titel5": "And remainder 3?",
+   "z7": "7 = ? + ?",
+   "z11": "11 = ? + ?",
+   "nie": "Never!",
+   "titel6": "And the proof?",
+   "bew": "Proof:",
+   "leer": "– missing –",
+   "titel7": "1749: proved!",
+   "euler": "Leonhard Euler",
+   "goldbach": "letter to Christian Goldbach",
+   "j1": "1640",
+   "j2": "1749",
+   "jahre": "109 years",
+   "titel8": "Fun fact",
+   "satz": "Fermat's Christmas theorem",
+   "zagier": "1990: Don Zagier",
+   "einsatz": "a proof in one single sentence!",
+   "quelle": "Sources: MacTutor St Andrews · Wikipedia · thatsmaths.com",
+   "kw": {
+    "geschenk": "Christmas present",
+    "fermat": "Fermat",
+    "mathe": "math",
+    "weihn": "Christmas Day",
+    "fermat2": "Pierre de Fermat",
+    "brief": "letter",
+    "mersenne": "Mersenne",
+    "paris": "Paris",
+    "regel": "rule",
+    "vier": "by four",
+    "rest": "remainder of one",
+    "summe": "sum",
+    "quad": "two squares",
+    "f5": "Five",
+    "f13": "Thirteen",
+    "f17": "Seventeen",
+    "rest3": "remainder three",
+    "sieben": "seven",
+    "elf": "eleven",
+    "nie": "never",
+    "beweis": "proof",
+    "schickt": "doesn't send",
+    "oft": "As usual",
+    "hundert": "hundred years",
+    "euler": "Leonhard Euler",
+    "goldbach": "Goldbach",
+    "bewiesen": "proved",
+    "satz": "Christmas theorem",
+    "zagier": "Don Zagier",
+    "einsatz": "single sentence"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Fermats Weihnachtsgeschenk: eine Regel für Primzahlen",
+   "description": "Am 25. Dezember 1640 schrieb Pierre de Fermat an Marin Mersenne: Jede Primzahl, die bei Teilung durch 4 den Rest 1 lässt, ist eine Summe von zwei Quadratzahlen. Einen Beweis schickte er nicht mit – den fand erst Leonhard Euler 1749. Heute heisst die Regel „Fermats Weihnachtssatz“.",
+   "tags": [
+    "Pierre de Fermat",
+    "Weihnachtssatz",
+    "Primzahlen",
+    "Quadratzahlen",
+    "Leonhard Euler",
+    "Weihnachten",
+    "Zahlentheorie",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "Fermat's Christmas present: a rule for prime numbers",
+   "description": "On December 25, 1640, Pierre de Fermat wrote to Marin Mersenne: every prime that leaves a remainder of 1 when divided by 4 is a sum of two squares. He didn't include a proof – Leonhard Euler only found one in 1749. Today it's known as Fermat's Christmas theorem.",
+   "tags": [
+    "Pierre de Fermat",
+    "Christmas theorem",
+    "prime numbers",
+    "sum of two squares",
+    "Leonhard Euler",
+    "Christmas",
+    "number theory",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "MacTutor History of Mathematics (St Andrews), „12th April“ – am 12. April 1749 schrieb Euler an Goldbach, er habe Fermats Satz über Summen zweier Quadrate bewiesen; Fermat hatte ihn 1640 ohne Beweis formuliert",
+  "Wikipedia, „Fermat's theorem on sums of two squares“ – Brief Fermats an Marin Mersenne vom 25. Dezember 1640 („Fermat's Christmas theorem“), kein Beweis von Fermat; Euler: Briefe an Goldbach vom 6. Mai 1747 und 12. April 1749, Beweis durch unendlichen Abstieg; Beispiele 5, 13, 17, 29 bzw. 3, 7, 11; Zagiers Ein-Satz-Beweis 1990",
+  "Peter Lynch, thatsmaths.com, „Fermat's Christmas Theorem“ (25.12.2014) – Brief an Mersenne vom Weihnachtstag (25. Dez. 1640); ungerade Primzahl p ist Summe zweier Quadrate genau dann, wenn p ≡ 1 (mod 4)",
+  "D. Zagier, „A One-Sentence Proof That Every Prime p ≡ 1 (mod 4) Is a Sum of Two Squares“, American Mathematical Monthly 97 (1990), S. 144"
+ ]
+}

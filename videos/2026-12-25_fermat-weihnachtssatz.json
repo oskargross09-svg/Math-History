@@ -1,0 +1,23 @@
+{
+ "video": "videos/2026-12-25_fermat-weihnachtssatz.mp4",
+ "title": "Fermat's Christmas present: a rule for prime numbers",
+ "description": "On December 25, 1640, Pierre de Fermat wrote to Marin Mersenne: every prime that leaves a remainder of 1 when divided by 4 is a sum of two squares. He didn't include a proof – Leonhard Euler only found one in 1749. Today it's known as Fermat's Christmas theorem.\n\nOne true story from the history of math – every day.\nCreated with AI assistance (animation and voice); facts from the sources listed.\n\nSources:\n· MacTutor History of Mathematics (St Andrews), „12th April“ – am 12. April 1749 schrieb Euler an Goldbach, er habe Fermats Satz über Summen zweier Quadrate bewiesen; Fermat hatte ihn 1640 ohne Beweis formuliert\n· Wikipedia, „Fermat's theorem on sums of two squares“ – Brief Fermats an Marin Mersenne vom 25. Dezember 1640 („Fermat's Christmas theorem“), kein Beweis von Fermat; Euler: Briefe an Goldbach vom 6. Mai 1747 und 12. April 1749, Beweis durch unendlichen Abstieg; Beispiele 5, 13, 17, 29 bzw. 3, 7, 11; Zagiers Ein-Satz-Beweis 1990\n· Peter Lynch, thatsmaths.com, „Fermat's Christmas Theorem“ (25.12.2014) – Brief an Mersenne vom Weihnachtstag (25. Dez. 1640); ungerade Primzahl p ist Summe zweier Quadrate genau dann, wenn p ≡ 1 (mod 4)\n· D. Zagier, „A One-Sentence Proof That Every Prime p ≡ 1 (mod 4) Is a Sum of Two Squares“, American Mathematical Monthly 97 (1990), S. 144\n\n#math #history #shorts #PierredeFermat #Christmastheorem",
+ "tags": [
+  "Pierre de Fermat",
+  "Christmas theorem",
+  "prime numbers",
+  "sum of two squares",
+  "Leonhard Euler",
+  "Christmas",
+  "number theory",
+  "math history",
+  "math history",
+  "history of math",
+  "mathematics",
+  "math",
+  "science history"
+ ],
+ "privacy": "public",
+ "publishAt": "2026-12-25T21:00:00Z",
+ "run": "20261225T005101"
+}
