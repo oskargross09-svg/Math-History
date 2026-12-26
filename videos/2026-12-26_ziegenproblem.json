@@ -1,0 +1,23 @@
+{
+ "video": "videos/2026-12-26_ziegenproblem.mp4",
+ "title": "The Monty Hall problem: nearly 1,000 PhDs got it wrong",
+ "description": "Three doors, one car, two goats: in September 1990, Marilyn vos Savant told readers of her Parade magazine column to switch – and got about 10,000 letters, nearly 1,000 of them from PhDs, most saying she was wrong. She was right: switching wins 2 times out of 3. Even Paul Erdős only believed it after a computer simulation.\n\nOne true story from the history of math – every day.\nCreated with AI assistance (animation and voice); facts from the sources listed.\n\nSources:\n· Wikipedia, „Monty Hall problem“ – Steve Selvin stellte das Problem 1975 in Briefen an The American Statistician; Marilyn vos Savant, „Ask Marilyn“, Parade, 9. September 1990: Wechseln gewinnt mit 2/3; rund 10 000 Leserbriefe, fast 1000 von Promovierten, die meisten hielten sie für falsch; Erdős erst durch eine Computer-Simulation überzeugt (nach Vazsonyi 1999)\n· Andrew Vázsonyi, „Erdős, Cars and Goats, and Bayes' Theorem“ (EMIS, Erdős-Sammlung) – Erdős: „it should make no difference“; überzeugt erst durch Vázsonyis Monte-Carlo-Simulation in Excel\n· Science Friday, „When ‘Proof’ Isn't Enough“ – Tausende Briefe nach der Kolumne vom September 1990, viele auf Universitäts-Briefpapier; Erdős hielt das Wechseln zunächst für bedeutungslos\n· Utah State University, Statistics History, „Monty Hall“ – über 1000 Promovierte schrieben, ihre Lösung sei falsch; Erdős überzeugt erst durch eine Computer-Simulation\n\n#math #history #shorts #MontyHallproblem #MarilynvosSavant",
+ "tags": [
+  "Monty Hall problem",
+  "Marilyn vos Savant",
+  "Paul Erdős",
+  "probability",
+  "goats and cars",
+  "math puzzle",
+  "statistics",
+  "math history",
+  "math history",
+  "history of math",
+  "mathematics",
+  "math",
+  "science history"
+ ],
+ "privacy": "public",
+ "publishAt": "2026-12-26T21:00:00Z",
+ "run": "20261226T005233"
+}

@@ -1,0 +1,230 @@
+{
+ "slug": "ziegenproblem",
+ "date": "2026-12-26",
+ "thema": "Das Ziegenproblem (Monty-Hall-Problem): Marilyn vos Savant rät am 9. September 1990 in ihrer Kolumne „Ask Marilyn“ (Zeitschrift Parade) zum Wechseln – rund 10 000 Leserbriefe, fast 1000 von Leuten mit Doktortitel, die meisten halten sie für falsch; Paul Erdős glaubt es erst nach einer Computer-Simulation",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Welches Ziegen-Rätsel blamierte fast tausend Doktoren?",
+   "en": "Which goat puzzle fooled almost a thousand PhDs?"
+  },
+  {
+   "id": "spiel",
+   "de": "Eine Gameshow: drei Türen. Hinter einer steht ein Auto, hinter den anderen je eine Ziege.",
+   "en": "A game show: three doors. Behind one is a car, behind the other two, goats."
+  },
+  {
+   "id": "wahl",
+   "de": "Du wählst Tür eins. Der Moderator weiss, wo das Auto steht, und öffnet Tür drei: Ziege!",
+   "en": "You pick door one. The host knows where the car is, and opens door three: a goat!"
+  },
+  {
+   "id": "frage",
+   "de": "Willst du jetzt zu Tür zwei wechseln?",
+   "en": "Now, do you want to switch to door two?"
+  },
+  {
+   "id": "marilyn",
+   "de": "Im September 1990 rät Marilyn vos Savant in ihrer Zeitschriften-Kolumne: Wechseln! So gewinnst du in zwei von drei Fällen.",
+   "en": "In September 1990, Marilyn vos Savant answers in her magazine column: Switch! You'll win two times out of three."
+  },
+  {
+   "id": "briefe",
+   "de": "Rund zehntausend Briefe kommen an, fast tausend von Leuten mit Doktortitel. Die meisten schreiben: Falsch, das ist fünfzig zu fünfzig!",
+   "en": "About ten thousand letters pour in, nearly a thousand from people with PhDs. Most of them say: Wrong, it's fifty-fifty!"
+  },
+  {
+   "id": "warum",
+   "de": "Doch sie hat recht. Deine erste Wahl trifft das Auto nur in einem von drei Fällen. Sonst steht es hinter der anderen Tür.",
+   "en": "But she's right. Your first pick finds the car only one time in three. Every other time, it's behind the other door."
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Sogar der grosse Paul Erdős glaubte es erst nach einer Computer-Simulation!",
+   "en": "Fun fact: even the great Paul Erdős only believed it after a computer simulation!"
+  }
+ ],
+ "say": {
+  "de": {
+   "Gameshow": "Gehmschou",
+   "Marilyn vos Savant": "Märrilin Woss Sawant",
+   "Erdős": "Erdösch",
+   "1990": "neunzehnhundertneunzig",
+   "weiss": "weiß",
+   "grosse": "große"
+  },
+  "en": {
+   "1990": "nineteen ninety",
+   "vos Savant": "Voss Savahnt",
+   "Erdős": "Air-dish"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Welches Ziegen-Rätsel blamierte fast tausend Doktoren?",
+   "dr": "≈ 1000 × Dr.",
+   "titel2": "Die Gameshow",
+   "auto1": "1 × Auto",
+   "ziege2": "2 × Ziege",
+   "titel3": "Du wählst Tür 1",
+   "weiss": "weiss alles",
+   "titel4": "Bleiben oder wechseln?",
+   "bleiben": "bleiben",
+   "wechseln": "wechseln",
+   "titel5": "September 1990",
+   "marilyn": "Marilyn vos Savant",
+   "kolumne": "Kolumne „Ask Marilyn“, Zeitschrift Parade",
+   "antwort": "Wechseln!",
+   "zweidrei": "2 von 3",
+   "titel6": "Rund 10 000 Briefe",
+   "phd": "fast 1000 mit Doktortitel",
+   "falsch": "Falsch!",
+   "fifty": "50 : 50",
+   "titel7": "Doch sie hat recht",
+   "eins": "1/3",
+   "zwei": "2/3",
+   "erste": "deine Wahl",
+   "titel8": "Übrigens",
+   "erdos": "Paul Erdős",
+   "sim": "Computer-Simulation",
+   "w": "wechseln",
+   "b": "bleiben",
+   "quelle": "Quellen: Wikipedia · A. Vázsonyi · Science Friday · Utah State Univ.",
+   "kw": {
+    "raetsel": "Ziegen-Rätsel",
+    "tausend": "tausend",
+    "dr": "Doktoren",
+    "show": "Gameshow",
+    "tueren": "drei Türen",
+    "auto": "Auto",
+    "ziegen": "Ziege",
+    "eins": "Tür eins",
+    "mod": "Moderator",
+    "weiss": "weiss",
+    "steht": "steht",
+    "drei": "Tür drei",
+    "z": "Ziege",
+    "zwei": "Tür zwei",
+    "wechseln": "wechseln",
+    "sept": "September",
+    "marilyn": "Marilyn",
+    "kolumne": "Kolumne",
+    "antwort": "Wechseln",
+    "zweidrei": "zwei von drei",
+    "brief": "zehntausend",
+    "phd": "Doktortitel",
+    "falsch": "Falsch",
+    "fifty": "fünfzig",
+    "recht": "recht",
+    "erste": "erste Wahl",
+    "drittel": "einem von drei",
+    "sonst": "Sonst",
+    "andere": "anderen Tür",
+    "erdos": "Paul Erdős",
+    "glaubte": "glaubte",
+    "sim": "Computer-Simulation"
+   }
+  },
+  "en": {
+   "hook": "Which goat puzzle fooled almost a thousand PhDs?",
+   "dr": "≈ 1000 × PhD",
+   "titel2": "The game show",
+   "auto1": "1 × car",
+   "ziege2": "2 × goat",
+   "titel3": "You pick door 1",
+   "weiss": "knows everything",
+   "titel4": "Stay or switch?",
+   "bleiben": "stay",
+   "wechseln": "switch",
+   "titel5": "September 1990",
+   "marilyn": "Marilyn vos Savant",
+   "kolumne": "“Ask Marilyn” column, Parade magazine",
+   "antwort": "Switch!",
+   "zweidrei": "2 out of 3",
+   "titel6": "About 10,000 letters",
+   "phd": "nearly 1,000 from PhDs",
+   "falsch": "Wrong!",
+   "fifty": "50 : 50",
+   "titel7": "But she's right",
+   "eins": "1/3",
+   "zwei": "2/3",
+   "erste": "your pick",
+   "titel8": "Fun fact",
+   "erdos": "Paul Erdős",
+   "sim": "computer simulation",
+   "w": "switch",
+   "b": "stay",
+   "quelle": "Sources: Wikipedia · A. Vázsonyi · Science Friday · Utah State Univ.",
+   "kw": {
+    "raetsel": "goat puzzle",
+    "tausend": "thousand",
+    "dr": "PhDs",
+    "show": "game show",
+    "tueren": "three doors",
+    "auto": "car",
+    "ziegen": "goats",
+    "eins": "door one",
+    "mod": "host",
+    "weiss": "knows",
+    "steht": "car is",
+    "drei": "door three",
+    "z": "goat",
+    "zwei": "door two",
+    "wechseln": "switch",
+    "sept": "September",
+    "marilyn": "Marilyn",
+    "kolumne": "column",
+    "antwort": "Switch",
+    "zweidrei": "two times out of three",
+    "brief": "ten thousand",
+    "phd": "PhDs",
+    "falsch": "Wrong",
+    "fifty": "fifty-fifty",
+    "recht": "right",
+    "erste": "first pick",
+    "drittel": "one time in three",
+    "sonst": "Every other time",
+    "andere": "other door",
+    "erdos": "Paul Erdős",
+    "glaubte": "believed",
+    "sim": "computer simulation"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Das Ziegenproblem: Fast 1000 Doktoren lagen falsch",
+   "description": "Drei Türen, ein Auto, zwei Ziegen: Im September 1990 riet Marilyn vos Savant in ihrer Kolumne in der Zeitschrift Parade zum Wechseln – und bekam rund 10 000 Briefe, fast 1000 davon von Leuten mit Doktortitel, die meisten hielten sie für falsch. Sie hatte recht: Wechseln gewinnt in 2 von 3 Fällen. Sogar Paul Erdős glaubte es erst nach einer Computer-Simulation.",
+   "tags": [
+    "Ziegenproblem",
+    "Monty-Hall-Problem",
+    "Marilyn vos Savant",
+    "Paul Erdős",
+    "Wahrscheinlichkeit",
+    "Stochastik",
+    "Mathe-Rätsel",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "The Monty Hall problem: nearly 1,000 PhDs got it wrong",
+   "description": "Three doors, one car, two goats: in September 1990, Marilyn vos Savant told readers of her Parade magazine column to switch – and got about 10,000 letters, nearly 1,000 of them from PhDs, most saying she was wrong. She was right: switching wins 2 times out of 3. Even Paul Erdős only believed it after a computer simulation.",
+   "tags": [
+    "Monty Hall problem",
+    "Marilyn vos Savant",
+    "Paul Erdős",
+    "probability",
+    "goats and cars",
+    "math puzzle",
+    "statistics",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "Wikipedia, „Monty Hall problem“ – Steve Selvin stellte das Problem 1975 in Briefen an The American Statistician; Marilyn vos Savant, „Ask Marilyn“, Parade, 9. September 1990: Wechseln gewinnt mit 2/3; rund 10 000 Leserbriefe, fast 1000 von Promovierten, die meisten hielten sie für falsch; Erdős erst durch eine Computer-Simulation überzeugt (nach Vazsonyi 1999)",
+  "Andrew Vázsonyi, „Erdős, Cars and Goats, and Bayes' Theorem“ (EMIS, Erdős-Sammlung) – Erdős: „it should make no difference“; überzeugt erst durch Vázsonyis Monte-Carlo-Simulation in Excel",
+  "Science Friday, „When ‘Proof’ Isn't Enough“ – Tausende Briefe nach der Kolumne vom September 1990, viele auf Universitäts-Briefpapier; Erdős hielt das Wechseln zunächst für bedeutungslos",
+  "Utah State University, Statistics History, „Monty Hall“ – über 1000 Promovierte schrieben, ihre Lösung sei falsch; Erdős überzeugt erst durch eine Computer-Simulation"
+ ]
+}
