@@ -1,0 +1,215 @@
+{
+ "slug": "hamilton-bruecke",
+ "date": "2026-12-27",
+ "thema": "William Rowan Hamilton und die Quaternionen: Jahrelang sucht er eine Multiplikation für Zahlen-Tripel; Anfang Oktober 1843 fragen ihn seine Söhne jeden Morgen beim Frühstück, ob er Tripel multiplizieren kann; am 16. Oktober 1843 (Montag) kommt ihm auf dem Spaziergang mit seiner Frau am Royal Canal in Dublin die Idee mit vier Teilen; er ritzt i² = j² = k² = ijk = −1 mit einem Messer in einen Stein der Brougham (Broom) Bridge. Die Ritzung ist verwittert, heute erinnert eine Gedenktafel daran; seit 1990 jedes Jahr am 16. Oktober der Hamilton Walk",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Warum ritzte ein Mathematiker eine Formel in eine Brücke?",
+   "en": "Why did a mathematician carve a formula into a bridge?"
+  },
+  {
+   "id": "dublin",
+   "de": "Dublin, Oktober 1843. William Rowan Hamilton grübelt seit Jahren: Wie multipliziert man Zahlen-Tripel?",
+   "en": "Dublin, October 1843. William Rowan Hamilton has been stuck for years: how do you multiply triplets of numbers?"
+  },
+  {
+   "id": "fruehstueck",
+   "de": "Jeden Morgen beim Frühstück fragen seine Söhne: Papa, kannst du Tripel jetzt multiplizieren?",
+   "en": "Every morning at breakfast, his sons ask: Papa, can you multiply triplets yet?"
+  },
+  {
+   "id": "nein",
+   "de": "Und er muss sagen: Nein, ich kann sie nur addieren und subtrahieren.",
+   "en": "And he has to answer: No, I can only add and subtract them."
+  },
+  {
+   "id": "kanal",
+   "de": "Am sechzehnten Oktober spaziert er mit seiner Frau am Royal Canal entlang.",
+   "en": "On October sixteenth, he's walking with his wife along the Royal Canal."
+  },
+  {
+   "id": "blitz",
+   "de": "Plötzlich der Geistesblitz: Es braucht nicht drei Teile, sondern vier!",
+   "en": "Suddenly, a flash of insight: you don't need three parts, you need four!"
+  },
+  {
+   "id": "messer",
+   "de": "Er kann nicht widerstehen und ritzt die Formel mit einem Messer in einen Stein der Brougham Bridge.",
+   "en": "He can't resist. With a knife, he cuts the formula into a stone of Brougham Bridge."
+  },
+  {
+   "id": "formel",
+   "de": "i² = j² = k² = ijk = −1. Die Quaternionen sind geboren!",
+   "en": "i² = j² = k² = ijk = −1. Quaternions are born!"
+  },
+  {
+   "id": "pointe",
+   "de": "Übrigens: Die Ritzerei ist längst verwittert. Doch jedes Jahr am sechzehnten Oktober wandern Mathematiker zur Brücke.",
+   "en": "Fun fact: the carving wore away long ago. But every October sixteenth, mathematicians walk to the bridge."
+  }
+ ],
+ "say": {
+  "de": {
+   "i² = j² = k² = ijk = −1": "i Quadrat gleich jott Quadrat gleich ka Quadrat gleich i jott ka gleich minus eins",
+   "1843": "achtzehnhundertdreiundvierzig",
+   "William Rowan Hamilton": "Williäm Rouen Hämmilten",
+   "Royal Canal": "Reujel Kennäll",
+   "Brougham Bridge": "Bruhm Britsch",
+   "Quaternionen": "Kwaternionen"
+  },
+  "en": {
+   "i² = j² = k² = ijk = −1": "eye squared equals jay squared equals kay squared equals eye jay kay equals minus one",
+   "1843": "eighteen forty-three",
+   "Brougham": "Broom"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Warum ritzte ein Mathematiker eine Formel in eine Brücke?",
+   "titel2": "Dublin, Oktober 1843",
+   "name": "William Rowan Hamilton",
+   "tripel": "(a, b, c) × (d, e, f) = ?",
+   "jahre": "seit Jahren …",
+   "titel3": "Jeden Morgen",
+   "frage": "Papa, kannst du Tripel multiplizieren?",
+   "titel4": "„Nein …“",
+   "plus": "+",
+   "minus": "−",
+   "mal": "×",
+   "titel5": "16. Oktober 1843",
+   "kanal": "Royal Canal",
+   "titel6": "Geistesblitz!",
+   "drei": "3 Teile",
+   "vier": "4 Teile",
+   "quat": "a + bi + cj + dk",
+   "titel7": "Brougham Bridge",
+   "titel8": "Die Quaternionen",
+   "f1": "i² = j² = k²",
+   "f2": "= ijk = −1",
+   "geboren": "geboren!",
+   "titel9": "Übrigens",
+   "tafel": "Gedenktafel",
+   "datum": "jedes Jahr am 16. Oktober",
+   "walk": "Hamilton Walk",
+   "quelle": "Quellen: Hamilton, Brief an seinen Sohn (1865) · TCD Dublin · RIA",
+   "kw": {
+    "formel": "Formel",
+    "bruecke": "Brücke",
+    "name": "Hamilton",
+    "jahre": "seit Jahren",
+    "tripel": "Zahlen-Tripel",
+    "morgen": "Frühstück",
+    "soehne": "Söhne",
+    "papa": "Papa",
+    "nein": "Nein",
+    "add": "addieren",
+    "sub": "subtrahieren",
+    "frau": "Frau",
+    "kanal": "Royal Canal",
+    "blitz": "Geistesblitz",
+    "drei": "drei",
+    "vier": "vier",
+    "widerstehen": "widerstehen",
+    "messer": "Messer",
+    "stein": "Stein",
+    "f": "ijk",
+    "quat": "Quaternionen",
+    "geboren": "geboren",
+    "verwittert": "verwittert",
+    "jahr": "jedes Jahr",
+    "wandern": "wandern"
+   }
+  },
+  "en": {
+   "hook": "Why did a mathematician carve a formula into a bridge?",
+   "titel2": "Dublin, October 1843",
+   "name": "William Rowan Hamilton",
+   "tripel": "(a, b, c) × (d, e, f) = ?",
+   "jahre": "for years …",
+   "titel3": "Every morning",
+   "frage": "Papa, can you multiply triplets?",
+   "titel4": "“No …”",
+   "plus": "+",
+   "minus": "−",
+   "mal": "×",
+   "titel5": "16 October 1843",
+   "kanal": "Royal Canal",
+   "titel6": "Flash of insight!",
+   "drei": "3 parts",
+   "vier": "4 parts",
+   "quat": "a + bi + cj + dk",
+   "titel7": "Brougham Bridge",
+   "titel8": "Quaternions",
+   "f1": "i² = j² = k²",
+   "f2": "= ijk = −1",
+   "geboren": "are born!",
+   "titel9": "Fun fact",
+   "tafel": "plaque",
+   "datum": "every year on 16 October",
+   "walk": "Hamilton Walk",
+   "quelle": "Sources: Hamilton, letter to his son (1865) · TCD Dublin · RIA",
+   "kw": {
+    "formel": "formula",
+    "bruecke": "bridge",
+    "name": "Hamilton",
+    "jahre": "for years",
+    "tripel": "triplets",
+    "morgen": "breakfast",
+    "soehne": "sons",
+    "papa": "Papa",
+    "nein": "No",
+    "add": "add",
+    "sub": "subtract",
+    "frau": "wife",
+    "kanal": "Royal Canal",
+    "blitz": "flash",
+    "drei": "three",
+    "vier": "four",
+    "widerstehen": "resist",
+    "messer": "knife",
+    "stein": "stone",
+    "f": "ijk",
+    "quat": "Quaternions",
+    "geboren": "born",
+    "verwittert": "wore away",
+    "jahr": "every October",
+    "wandern": "walk"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Warum ritzte Hamilton eine Formel in eine Brücke?",
+   "description": "Jahrelang suchte William Rowan Hamilton, wie man Zahlen-Tripel multipliziert – und seine Söhne fragten jeden Morgen nach. Am 16. Oktober 1843 kam ihm am Royal Canal in Dublin die Idee: Es braucht vier Teile. Vor Freude ritzte er i² = j² = k² = ijk = −1 in einen Stein der Brougham Bridge – die Quaternionen waren geboren.",
+   "tags": [
+    "William Rowan Hamilton",
+    "Quaternionen",
+    "Broom Bridge",
+    "Dublin",
+    "komplexe Zahlen",
+    "Algebra",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "Why did Hamilton carve a formula into a bridge?",
+   "description": "For years, William Rowan Hamilton tried to multiply triplets of numbers – and every morning his sons asked if he'd managed it. On 16 October 1843, walking along Dublin's Royal Canal, it clicked: he needed four parts. He cut i² = j² = k² = ijk = −1 into a stone of Brougham Bridge – and quaternions were born.",
+   "tags": [
+    "William Rowan Hamilton",
+    "quaternions",
+    "Broom Bridge",
+    "Dublin",
+    "complex numbers",
+    "algebra",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "W. R. Hamilton, Brief an seinen Sohn Archibald, 5. August 1865 (Trinity College Dublin, „Letters describing the Discovery of Quaternions“) – Söhne fragen Anfang Oktober 1843 jeden Morgen beim Frühstück „Well, Papa, can you multiply triplets?“; Antwort „No, I can only add and subtract them“; 16. Oktober (Montag), Spaziergang mit seiner Frau am Royal Canal; Formel mit dem Messer in einen Stein der Brougham Bridge geritzt, „long since mouldered away“",
+  "Trinity College Dublin, School of Mathematics, „Hamilton's Research on Quaternions“ – Entdeckung am 16. Oktober 1843 auf dem Weg von Dunsink nach Dublin; Vortrag vor der Royal Irish Academy am 13. November 1843",
+  "Royal Irish Academy, „Hamilton's Quaternions“ – Gedenktafel an der Broom Bridge, 1958 von Éamon de Valera enthüllt",
+  "Wikipedia, „Hamilton Walk“ / „Broom Bridge“ – jährlicher Spaziergang von Dunsink zur Broom Bridge am 16. Oktober seit 1990 (Maynooth); Originalritzung nicht erhalten"
+ ]
+}
