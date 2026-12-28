@@ -1,0 +1,150 @@
+{
+ "slug": "duerer-quadrat",
+ "date": "2026-12-28",
+ "thema": "Albrecht Dürers magisches Quadrat im Kupferstich „Melencolia I“ (Nürnberg, 1514): 4×4-Quadrat mit den Zahlen 1 bis 16 (16 3 2 13 / 5 10 11 8 / 9 6 7 12 / 4 15 14 1); Zeilen, Spalten, Diagonalen, die vier Ecken, die vier Viertel und die vier Mittelfelder ergeben je 34; die beiden mittleren Felder der untersten Reihe zeigen das Entstehungsjahr 1514; gilt als erstes magisches Quadrat in der europäischen (westlichen) Kunst; insgesamt 86 Kombinationen mit Summe 34",
+ "beats": [
+  {"id": "hook", "de": "Wie versteckte ein Künstler eine Jahreszahl in einem Zahlenrätsel?", "en": "How did an artist hide a date inside a number puzzle?"},
+  {"id": "nuernberg", "de": "Nürnberg, 1514. Albrecht Dürer sticht ein Bild in Kupfer: Melencolia I.", "en": "Nuremberg, 1514. Albrecht Dürer engraves a picture in copper: Melencolia I."},
+  {"id": "engel", "de": "Darauf grübelt eine Gestalt mit Flügeln, umgeben von Werkzeugen, einer Sanduhr – und einem Quadrat voller Zahlen.", "en": "A brooding winged figure sits among tools, an hourglass – and a square full of numbers."},
+  {"id": "quadrat", "de": "Vier mal vier Felder mit den Zahlen eins bis sechzehn. Zähl jede Zeile zusammen: immer vierunddreissig!", "en": "Four by four cells, holding the numbers one to sixteen. Add up any row: always thirty-four!"},
+  {"id": "spalten", "de": "Jede Spalte? Vierunddreissig. Beide Diagonalen? Auch vierunddreissig!", "en": "Every column? Thirty-four. Both diagonals? Thirty-four again!"},
+  {"id": "mehr", "de": "Sogar die vier Ecken, die vier Viertel und die vier Felder in der Mitte ergeben vierunddreissig.", "en": "Even the four corners, the four quarters and the four middle cells add up to thirty-four."},
+  {"id": "datum", "de": "Und jetzt schau in die unterste Reihe. In der Mitte stehen fünfzehn und vierzehn.", "en": "Now look at the bottom row. Right in the middle sit fifteen and fourteen."},
+  {"id": "jahr", "de": "Zusammen: 1514. Genau das Jahr, in dem Dürer das Bild gestochen hat!", "en": "Together: 1514. Exactly the year Dürer made the engraving!"},
+  {"id": "pointe", "de": "Übrigens: Mathematiker haben in diesem Quadrat sechsundachtzig Wege gefunden, auf vierunddreissig zu kommen.", "en": "Fun fact: mathematicians have found eighty-six different ways to make thirty-four in this one square."}
+ ],
+ "say": {
+  "de": {
+   "1514": "fünfzehnhundertvierzehn",
+   "vierunddreissig": "vierunddreißig",
+   "Melencolia I": "Melenkolia eins"
+  },
+  "en": {
+   "1514": "fifteen fourteen",
+   "Melencolia I": "Melencolia One",
+   "Dürer": "Doorer"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Wie versteckte ein Künstler eine Jahreszahl in einem Zahlenrätsel?",
+   "titel2": "Nürnberg, 1514",
+   "name": "Albrecht Dürer",
+   "kupfer": "Kupferstich",
+   "werk": "Melencolia I",
+   "titel3": "Melencolia I",
+   "werkzeug": "Werkzeuge",
+   "sanduhr": "Sanduhr",
+   "titel4": "Vier mal vier",
+   "titel5": "Spalten und Diagonalen",
+   "titel6": "Und noch mehr …",
+   "ecken": "Ecken",
+   "viertel": "Viertel",
+   "mitte": "Mitte",
+   "titel7": "Unterste Reihe",
+   "titel8": "Das Jahr des Bildes",
+   "jahrzahl": "1514",
+   "titel9": "Übrigens",
+   "wege": "Wege zur 34",
+   "quelle": "Quellen: NGA Washington · MathWorld · Wikipedia „Melencolia I“",
+   "kw": {
+    "jahr": "Jahreszahl",
+    "raetsel": "Zahlenrätsel",
+    "name": "Albrecht Dürer",
+    "kupfer": "Kupfer",
+    "werk": "Melencolia",
+    "fluegel": "Flügeln",
+    "werkzeug": "Werkzeugen",
+    "sanduhr": "Sanduhr",
+    "quadrat": "Quadrat",
+    "zahlen": "eins bis sechzehn",
+    "zeile": "Zeile",
+    "immer": "immer",
+    "spalte": "Spalte",
+    "diag": "Diagonalen",
+    "auch": "Auch",
+    "ecken": "Ecken",
+    "viertel": "Viertel",
+    "mitte": "Mitte",
+    "reihe": "unterste Reihe",
+    "f15": "fünfzehn",
+    "f14": "vierzehn",
+    "zusammen": "Zusammen",
+    "genau": "Genau",
+    "gestochen": "gestochen",
+    "mathe": "Mathematiker",
+    "zahl86": "sechsundachtzig",
+    "wege": "Wege"
+   }
+  },
+  "en": {
+   "hook": "How did an artist hide a date inside a number puzzle?",
+   "titel2": "Nuremberg, 1514",
+   "name": "Albrecht Dürer",
+   "kupfer": "copper engraving",
+   "werk": "Melencolia I",
+   "titel3": "Melencolia I",
+   "werkzeug": "tools",
+   "sanduhr": "hourglass",
+   "titel4": "Four by four",
+   "titel5": "Columns and diagonals",
+   "titel6": "And there's more …",
+   "ecken": "corners",
+   "viertel": "quarters",
+   "mitte": "middle",
+   "titel7": "Bottom row",
+   "titel8": "The year of the picture",
+   "jahrzahl": "1514",
+   "titel9": "Fun fact",
+   "wege": "ways to make 34",
+   "quelle": "Sources: NGA Washington · MathWorld · Wikipedia “Melencolia I”",
+   "kw": {
+    "jahr": "date",
+    "raetsel": "number puzzle",
+    "name": "Albrecht Dürer",
+    "kupfer": "copper",
+    "werk": "Melencolia",
+    "fluegel": "winged",
+    "werkzeug": "tools",
+    "sanduhr": "hourglass",
+    "quadrat": "square",
+    "zahlen": "one to sixteen",
+    "zeile": "row",
+    "immer": "always",
+    "spalte": "column",
+    "diag": "diagonals",
+    "auch": "again",
+    "ecken": "corners",
+    "viertel": "quarters",
+    "mitte": "middle cells",
+    "reihe": "bottom row",
+    "f15": "fifteen",
+    "f14": "fourteen",
+    "zusammen": "Together",
+    "genau": "Exactly",
+    "gestochen": "engraving",
+    "mathe": "mathematicians",
+    "zahl86": "eighty-six",
+    "wege": "ways"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Dürers Zahlenrätsel: Wie versteckt man ein Datum in einem Quadrat?",
+   "description": "1514 sticht Albrecht Dürer in Nürnberg den Kupferstich „Melencolia I“ – mit einem magischen Quadrat aus den Zahlen 1 bis 16. Zeilen, Spalten, Diagonalen, Ecken und Viertel ergeben immer 34. Und unten in der Mitte steht das Jahr des Bildes: 15 und 14.",
+   "tags": ["Albrecht Dürer", "Melencolia I", "magisches Quadrat", "1514", "Kupferstich", "Zahlenrätsel", "Geschichte der Mathematik"]
+  },
+  "en": {
+   "title": "Dürer's number puzzle: how do you hide a date in a square?",
+   "description": "In 1514, Albrecht Dürer engraved “Melencolia I” in Nuremberg – complete with a magic square of the numbers 1 to 16. Rows, columns, diagonals, corners and quarters always add up to 34. And in the bottom row sits the year of the picture: 15 and 14.",
+   "tags": ["Albrecht Dürer", "Melencolia I", "magic square", "1514", "engraving", "number puzzle", "math history"]
+  }
+ },
+ "quellen": [
+  "National Gallery of Art, Washington, „Melencolia I“ (Albrecht Dürer, 1514, Kupferstich) – Quadrat 16 3 2 13 / 5 10 11 8 / 9 6 7 12 / 4 15 14 1 über dem Kopf der Melencolia neben der Sanduhr; signiert und datiert 1514",
+  "Eric W. Weisstein, MathWorld, „Dürer's Magic Square“ – magische Konstante 34; 15 und 14 in der Mitte der untersten Reihe ergeben 1514; Viertel und die vier Mittelfelder ergeben je 34",
+  "Wikipedia, „Melencolia I“ und „Albrecht Dürer's magic square“ – Ecken und Viertel ergeben 34; 86 Kombinationen mit Summe 34",
+  "The Irish Times, „The enduring enigmas of Albrecht Dürer's ‘Melencolia I’“ – erstes magisches Quadrat in der westlichen Kunst"
+ ]
+}
