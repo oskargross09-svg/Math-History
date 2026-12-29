@@ -1,0 +1,153 @@
+{
+ "slug": "bourbaki",
+ "date": "2026-12-29",
+ "thema": "Nicolas Bourbaki – der berühmte Mathematiker, den es nie gab: Erstes Treffen am 10. Dezember 1934 im Café Capoulade (Boulevard Saint-Michel, Paris) mit Henri Cartan, Claude Chevalley, Jean Delsarte, Jean Dieudonné, René de Possel und André Weil; Plan eines neuen Lehrbuchs, daraus wurden die „Éléments de mathématique“ (ab 1939, über 7000 Seiten); Name nach General Charles Bourbaki (Deutsch-Französischer Krieg 1870/71), bekannt aus einem Studentenstreich an der ENS (Raoul Husson, verkleidet, Scherz-Vortrag mit dem „Satz von Bourbaki“); Mitglieder sollten mit 50 aufhören; Ralph Boas schrieb (Encyclopaedia Britannica), Bourbaki sei eine Gruppe – darauf kam ein Brief, unterzeichnet von Bourbaki, und die Gruppe behauptete, B.O.A.S. sei nur ein Akronym der Herausgeber der Mathematical Reviews",
+ "beats": [
+  {"id": "hook", "de": "Wie wurde ein Mathematiker berühmt, den es gar nicht gab?", "en": "How did a mathematician become famous without ever existing?"},
+  {"id": "cafe", "de": "Paris, Dezember 1934. Junge Mathematiker treffen sich im Café Capoulade.", "en": "Paris, December 1934. Young mathematicians meet at the Café Capoulade."},
+  {"id": "plan", "de": "Ihr Plan: ein neues Lehrbuch. Daraus wird ein Riesenwerk über die ganze Mathematik.", "en": "Their plan: a new textbook. It grows into a giant work on all of mathematics."},
+  {"id": "name", "de": "Aber alles erscheint unter einem einzigen Namen: Nicolas Bourbaki.", "en": "But everything is published under one single name: Nicolas Bourbaki."},
+  {"id": "general", "de": "Der Name stammt von einem echten General. Ein Student beendete damit einst einen Scherz-Vortrag: mit dem Satz von Bourbaki!", "en": "The surname came from a real general. A student had once ended a prank lecture with it: Bourbaki's theorem!"},
+  {"id": "buecher", "de": "Ab 1939 erscheinen die Bücher, am Ende über siebentausend Seiten. Und mit fünfzig sollte jedes Mitglied aufhören.", "en": "From 1939 on, the books appear – more than seven thousand pages in the end. And at fifty, members were supposed to quit."},
+  {"id": "boas", "de": "Später schrieb der Amerikaner Ralph Boas in einem Lexikon: Bourbaki ist nur eine Gruppe!", "en": "Later, the American Ralph Boas wrote in an encyclopedia: Bourbaki is just a group!"},
+  {"id": "brief", "de": "Prompt kam ein empörter Brief – unterschrieben von Nicolas Bourbaki.", "en": "Promptly, an outraged letter arrived – signed by Nicolas Bourbaki."},
+  {"id": "geruecht", "de": "Und die Gruppe streute das Gerücht: Boas gibt es gar nicht, das sei nur eine Abkürzung!", "en": "And the group spread a rumor: Boas doesn't exist – his name is just an acronym!"}
+ ],
+ "say": {
+  "de": {
+   "1934": "neunzehnhundertvierunddreißig",
+   "1939": "neunzehnhundertneununddreißig",
+   "Capoulade": "Kapulahd",
+   "Bourbaki": "Burbaki",
+   "Nicolas": "Nikola"
+  },
+  "en": {
+   "1934": "nineteen thirty-four",
+   "1939": "nineteen thirty-nine",
+   "Capoulade": "Kapoolahd",
+   "Bourbaki": "Boorbahkee"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Wie wurde ein Mathematiker berühmt, den es gar nicht gab?",
+   "titel2": "Paris, Dezember 1934",
+   "cafe": "Café Capoulade",
+   "titel3": "Der Plan",
+   "lehrbuch": "Lehrbuch",
+   "ganze": "die ganze Mathematik",
+   "titel4": "Ein einziger Name",
+   "name": "Nicolas Bourbaki",
+   "titel5": "Woher kommt der Name?",
+   "general": "General Bourbaki",
+   "krieg": "Krieg 1870/71",
+   "satz1": "Satz von",
+   "satz2": "Bourbaki",
+   "titel6": "Ab 1939",
+   "seiten": "Seiten",
+   "regel": "Mit 50: Schluss!",
+   "titel7": "Ralph Boas",
+   "lexikon": "Lexikon",
+   "gruppe": "Bourbaki = Gruppe",
+   "titel8": "Ein empörter Brief",
+   "sign": "N. Bourbaki",
+   "titel9": "Die Retourkutsche",
+   "akronym": "B.O.A.S.",
+   "quelle": "Quellen: MacTutor St Andrews · DSB · The Conversation",
+   "kw": {
+    "beruehmt": "berühmt",
+    "nicht": "gar nicht gab",
+    "junge": "Junge Mathematiker",
+    "cafe": "Café Capoulade",
+    "lehrbuch": "Lehrbuch",
+    "riesen": "Riesenwerk",
+    "ganze": "ganze Mathematik",
+    "einzig": "einzigen Namen",
+    "name": "Nicolas Bourbaki",
+    "general": "General",
+    "student": "Student",
+    "satz": "Satz von Bourbaki",
+    "buecher": "Bücher",
+    "seiten": "siebentausend",
+    "fuenfzig": "fünfzig",
+    "boas": "Ralph Boas",
+    "lexikon": "Lexikon",
+    "gruppe": "eine Gruppe",
+    "brief": "Brief",
+    "unter": "unterschrieben",
+    "geruecht": "Gerücht",
+    "gibt": "gibt es gar nicht",
+    "abk": "Abkürzung"
+   }
+  },
+  "en": {
+   "hook": "How did a mathematician become famous without ever existing?",
+   "titel2": "Paris, December 1934",
+   "cafe": "Café Capoulade",
+   "titel3": "The plan",
+   "lehrbuch": "textbook",
+   "ganze": "all of mathematics",
+   "titel4": "One single name",
+   "name": "Nicolas Bourbaki",
+   "titel5": "Where's the name from?",
+   "general": "General Bourbaki",
+   "krieg": "War of 1870/71",
+   "satz1": "Bourbaki's",
+   "satz2": "theorem",
+   "titel6": "From 1939 on",
+   "seiten": "pages",
+   "regel": "At 50: time to go!",
+   "titel7": "Ralph Boas",
+   "lexikon": "encyclopedia",
+   "gruppe": "Bourbaki = a group",
+   "titel8": "An outraged letter",
+   "sign": "N. Bourbaki",
+   "titel9": "The comeback",
+   "akronym": "B.O.A.S.",
+   "quelle": "Sources: MacTutor St Andrews · DSB · The Conversation",
+   "kw": {
+    "beruehmt": "famous",
+    "nicht": "without ever existing",
+    "junge": "Young mathematicians",
+    "cafe": "Café Capoulade",
+    "lehrbuch": "textbook",
+    "riesen": "giant work",
+    "ganze": "all of mathematics",
+    "einzig": "one single name",
+    "name": "Nicolas Bourbaki",
+    "general": "general",
+    "student": "student",
+    "satz": "Bourbaki's theorem",
+    "buecher": "books",
+    "seiten": "seven thousand",
+    "fuenfzig": "fifty",
+    "boas": "Ralph Boas",
+    "lexikon": "encyclopedia",
+    "gruppe": "just a group",
+    "brief": "letter",
+    "unter": "signed",
+    "geruecht": "rumor",
+    "gibt": "doesn't exist",
+    "abk": "acronym"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Nicolas Bourbaki: der berühmte Mathematiker, den es nie gab",
+   "description": "Im Dezember 1934 treffen sich junge Mathematiker in einem Pariser Café – und erfinden einen Kollegen: Nicolas Bourbaki. Unter seinem Namen erscheinen über 7000 Seiten Mathematik. Und als ein Amerikaner das Geheimnis verrät, schlägt Bourbaki zurück. Übrigens: Die Armee des echten Generals Bourbaki flüchtete 1871 in die Schweiz – zu sehen im Bourbaki-Panorama in Luzern.",
+   "tags": ["Nicolas Bourbaki", "André Weil", "Henri Cartan", "Ralph Boas", "Pseudonym", "Paris 1934", "Geschichte der Mathematik"]
+  },
+  "en": {
+   "title": "Nicolas Bourbaki: the famous mathematician who never existed",
+   "description": "In December 1934, young mathematicians meet in a Paris café – and invent a colleague: Nicolas Bourbaki. More than 7,000 pages of mathematics appear under his name. And when an American gives the secret away, Bourbaki strikes back.",
+   "tags": ["Nicolas Bourbaki", "André Weil", "Henri Cartan", "Ralph Boas", "pseudonym", "Paris 1934", "math history"]
+  }
+ },
+ "quellen": [
+  "MacTutor History of Mathematics (St Andrews), „Bourbaki: the pre-war years“ – erstes Treffen am Montag, 10. Dezember 1934, Café Capoulade, Boulevard Saint-Michel; Cartan, Chevalley, Delsarte, Dieudonné, de Possel, Weil; Name nach General Bourbaki (Krieg 1870/71) und Husson-Streich an der ENS („Satz von Bourbaki“); erste Veröffentlichung der Éléments 1939",
+  "Dictionary of Scientific Biography (via MacTutor), „Bourbaki, Nicolas“ – über 7000 Seiten; ältere Mitglieder sollten mit fünfzig aufhören",
+  "The Conversation, „Nicolas Bourbaki: the greatest mathematician who never was“ (2019) – Ralph Boas nannte Bourbaki ein Pseudonym; Antwort: B.O.A.S. sei ein Akronym der Herausgeber der Mathematical Reviews",
+  "Science News, „Founder of the Secret Society of Mathematicians“ – Boas' Britannica-Artikel und empörter Brief, unterschrieben von Nicolas Bourbaki; Historisches Lexikon der Schweiz, „Bourbaki-Armee“ – Übertritt in die Schweiz Februar 1871"
+ ]
+}
