@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-29_bourbaki.json
+run: 20261229T005203
+Fertig: https://youtu.be/8mM_cpDBI6o
+Status: private
+VIDEO_ID=8mM_cpDBI6o
+Veröffentlichung geplant: 2026-12-29T21:00:00Z
+rc=0
