@@ -1,0 +1,257 @@
+{
+ "slug": "kalender-1582",
+ "date": "2026-12-30",
+ "thema": "Die Gregorianische Kalenderreform 1582: Der Julianische Kalender (Julius Cäsar, 365,25 Tage, Schalttag alle 4 Jahre) ist rund 11 Minuten länger als das Sonnenjahr (≈ 365,2422 Tage) – etwa 1 Tag in 128 Jahren. Bis 1582 war die Frühlings-Tagundnachtgleiche seit dem Konzil von Nicäa (325, 21. März) um 10 Tage auf den 10./11. März verrutscht, was die Osterberechnung störte. Vorschlag des Arztes Aloysius Lilius, ausgearbeitet von Christoph Clavius; Bulle Inter gravissimas (24. Februar 1582) von Papst Gregor XIII.: Auf Donnerstag, 4. Oktober 1582 folgte Freitag, 15. Oktober 1582. Neue Regel: Jahrhundertjahre nur Schaltjahre, wenn durch 400 teilbar (2000 ja, 1900 nein), mittleres Jahr 365,2425 Tage, Fehler rund 1 Tag in ca. 3000 Jahren. In Graubünden stellten reformierte Gemeinden erst 1783–1812 um; Schiers und Grüsch 1812 als letzte Gemeinden West- und Mitteleuropas (HLS; laut swissinfo hielt Avers bis 7. Januar 1812 aus).",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Wie können zehn Tage einfach verschwinden?",
+   "en": "How can ten days simply vanish?"
+  },
+  {
+   "id": "julian",
+   "de": "Seit Julius Cäsar hatte das Jahr 365 und ein Viertel Tage: alle vier Jahre ein Schalttag.",
+   "en": "Since Julius Caesar, the year had 365 and a quarter days: a leap day every four years."
+  },
+  {
+   "id": "fehler",
+   "de": "Doch das Sonnenjahr ist rund elf Minuten kürzer. Alle 128 Jahre ein Tag zu viel!",
+   "en": "But the solar year is eleven minutes shorter. Every 128 years, one day too many!"
+  },
+  {
+   "id": "drift",
+   "de": "Bis 1582 war der Frühlingsanfang zehn Tage verrutscht. Das störte das Osterdatum.",
+   "en": "By 1582, the start of spring had slipped by ten days, throwing off the date of Easter."
+  },
+  {
+   "id": "team",
+   "de": "Aloysius Lilius fand eine Lösung, Christoph Clavius rechnete sie aus.",
+   "en": "Aloysius Lilius found a fix; Christopher Clavius worked it out."
+  },
+  {
+   "id": "sprung",
+   "de": "Papst Gregor der Dreizehnte befahl: Auf Donnerstag, den 4. Oktober, folgt Freitag, der 15. Oktober!",
+   "en": "Pope Gregory the Thirteenth decreed: Thursday, October 4th, is followed by Friday, October 15th!"
+  },
+  {
+   "id": "regel",
+   "de": "Neue Regel: Jahrhundertjahre sind nur Schaltjahre, wenn sie durch 400 teilbar sind. 2000 ja, 1900 nein.",
+   "en": "New rule: century years are leap years only if divisible by 400. 2000 yes, 1900 no."
+  },
+  {
+   "id": "genau",
+   "de": "Jetzt liegt der Kalender erst nach rund dreitausend Jahren einen Tag daneben.",
+   "en": "Now it's off by just one day in about three thousand years."
+  },
+  {
+   "id": "schiers",
+   "de": "Übrigens: Schiers und Grüsch in Graubünden stellten erst 1812 um. Sie gehörten zu den Letzten in Westeuropa.",
+   "en": "Fun fact: Schiers and Grüsch in Switzerland only switched in 1812 – among the last places in Western Europe."
+  }
+ ],
+ "say": {
+  "de": {
+   "den 4. Oktober": "den vierten Oktober",
+   "der 15. Oktober": "der fünfzehnte Oktober",
+   "1582": "fünfzehnhundertzweiundachtzig",
+   "1812": "achtzehnhundertzwölf",
+   "365": "dreihundertfünfundsechzig",
+   "128": "hundertachtundzwanzig",
+   "400": "vierhundert",
+   "2000": "zweitausend",
+   "1900": "neunzehnhundert",
+   "Cäsar": "Zäsar",
+   "Aloysius": "Alo-ysius",
+   "Clavius": "Klawius"
+  },
+  "en": {
+   "October 4th": "October fourth",
+   "October 15th": "October fifteenth",
+   "1582": "fifteen eighty-two",
+   "1812": "eighteen twelve",
+   "365": "three hundred sixty-five",
+   "128": "one hundred twenty-eight",
+   "400": "four hundred",
+   "2000": "two thousand",
+   "1900": "nineteen hundred",
+   "Clavius": "Klahvius",
+   "Schiers": "Sheers",
+   "Grüsch": "Grewsh"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Wie können zehn Tage einfach verschwinden?",
+   "okt": "Oktober",
+   "titel2": "Seit Julius Cäsar",
+   "jahr": "365,25 Tage",
+   "schalt": "alle 4 Jahre: +1 Tag",
+   "feb": "Februar",
+   "titel3": "Das Problem",
+   "kal": "Kalender: 365,25 Tage",
+   "sonne": "Sonne: 365,2422 Tage",
+   "minuten": "11 Minuten zu lang",
+   "j128": "128 Jahre = 1 Tag",
+   "titel4": "Bis 1582",
+   "m11": "11. März",
+   "m21": "21. März",
+   "fruehling": "Frühlingsanfang",
+   "ostern": "Ostern?",
+   "titel5": "Die Lösung",
+   "lilius": "Aloysius Lilius",
+   "arzt": "Arzt",
+   "clavius": "Christoph Clavius",
+   "mathe": "Mathematiker",
+   "formel": "365,2425 Tage",
+   "titel6": "Oktober 1582",
+   "papst": "Gregor XIII.",
+   "do": "Do",
+   "fr": "Fr",
+   "weg": "10 Tage weg!",
+   "titel7": "Neue Regel",
+   "regel1": "Jahrhundertjahr:",
+   "regel2": "nur wenn durch 400 teilbar",
+   "j2000": "2000",
+   "j1900": "1900",
+   "titel8": "Fast perfekt",
+   "genau1": "1 Tag",
+   "genau2": "in rund 3000 Jahren",
+   "titel9": "Graubünden",
+   "dorf": "Schiers & Grüsch",
+   "j1812": "1812",
+   "quelle": "Quellen: Hist. Lexikon der Schweiz · MacTutor St Andrews · swissinfo",
+   "kw": {
+    "zehn": "zehn Tage",
+    "weg": "verschwinden",
+    "caesar": "Julius Cäsar",
+    "jahr": "365",
+    "schalt": "Schalttag",
+    "sonne": "Sonnenjahr",
+    "minuten": "elf Minuten",
+    "j128": "128 Jahre",
+    "fruehling": "Frühlingsanfang",
+    "verrutscht": "verrutscht",
+    "ostern": "Osterdatum",
+    "lilius": "Aloysius Lilius",
+    "clavius": "Christoph Clavius",
+    "rechnete": "rechnete",
+    "papst": "Papst",
+    "vier": "4. Oktober",
+    "fuenfzehn": "15. Oktober",
+    "regel": "Regel",
+    "teilbar": "400",
+    "j2000": "2000 ja",
+    "j1900": "1900 nein",
+    "tag": "einen Tag",
+    "tausend": "dreitausend",
+    "schiers": "Schiers und Grüsch",
+    "j1812": "1812",
+    "letzte": "Letzten"
+   }
+  },
+  "en": {
+   "hook": "How can ten days simply vanish?",
+   "okt": "October",
+   "titel2": "Since Julius Caesar",
+   "jahr": "365.25 days",
+   "schalt": "every 4 years: +1 day",
+   "feb": "February",
+   "titel3": "The problem",
+   "kal": "Calendar: 365.25 days",
+   "sonne": "Sun: 365.2422 days",
+   "minuten": "11 minutes too long",
+   "j128": "128 years = 1 day",
+   "titel4": "By 1582",
+   "m11": "March 11",
+   "m21": "March 21",
+   "fruehling": "Start of spring",
+   "ostern": "Easter?",
+   "titel5": "The fix",
+   "lilius": "Aloysius Lilius",
+   "arzt": "physician",
+   "clavius": "Christopher Clavius",
+   "mathe": "mathematician",
+   "formel": "365.2425 days",
+   "titel6": "October 1582",
+   "papst": "Gregory XIII",
+   "do": "Thu",
+   "fr": "Fri",
+   "weg": "10 days gone!",
+   "titel7": "The new rule",
+   "regel1": "Century year:",
+   "regel2": "only if divisible by 400",
+   "j2000": "2000",
+   "j1900": "1900",
+   "titel8": "Almost perfect",
+   "genau1": "1 day",
+   "genau2": "in about 3,000 years",
+   "titel9": "Graubünden, Switzerland",
+   "dorf": "Schiers & Grüsch",
+   "j1812": "1812",
+   "quelle": "Sources: Historical Dictionary of Switzerland · MacTutor · swissinfo",
+   "kw": {
+    "zehn": "ten days",
+    "weg": "vanish",
+    "caesar": "Julius Caesar",
+    "jahr": "365",
+    "schalt": "leap day",
+    "sonne": "solar year",
+    "minuten": "eleven minutes",
+    "j128": "128 years",
+    "fruehling": "start of spring",
+    "verrutscht": "slipped",
+    "ostern": "Easter",
+    "lilius": "Aloysius Lilius",
+    "clavius": "Christopher Clavius",
+    "rechnete": "worked it out",
+    "papst": "Pope",
+    "vier": "October 4th",
+    "fuenfzehn": "October 15th",
+    "regel": "rule",
+    "teilbar": "400",
+    "j2000": "2000 yes",
+    "j1900": "1900 no",
+    "tag": "one day",
+    "tausend": "three thousand",
+    "schiers": "Schiers and Grüsch",
+    "j1812": "1812",
+    "letzte": "last places"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "1582: Als zehn Tage einfach aus dem Kalender verschwanden",
+   "description": "Der Kalender von Julius Cäsar war pro Jahr rund elf Minuten zu lang – bis 1582 hatten sich zehn Tage angesammelt. Papst Gregor XIII. liess sie streichen: Auf den 4. Oktober folgte direkt der 15. Oktober. Und Schiers und Grüsch in Graubünden machten erst 1812 mit.",
+   "tags": [
+    "Gregorianischer Kalender",
+    "Kalenderreform",
+    "Schaltjahr",
+    "Christoph Clavius",
+    "Aloysius Lilius",
+    "Gregor XIII.",
+    "Graubünden",
+    "Geschichte der Mathematik"
+   ]
+  },
+  "en": {
+   "title": "1582: The year ten days vanished from the calendar",
+   "description": "Julius Caesar's calendar ran about eleven minutes too long every year – by 1582, ten whole days had piled up. Pope Gregory XIII had them cut: October 4th was followed directly by October 15th. And two Swiss villages held out until 1812.",
+   "tags": [
+    "Gregorian calendar",
+    "calendar reform",
+    "leap year",
+    "Christopher Clavius",
+    "Aloysius Lilius",
+    "Pope Gregory XIII",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "Historisches Lexikon der Schweiz (HLS), Hellmut Gutzwiller, „Kalender“ – Graubünden: reformierte Gemeinden 1783–1812; Schiers und Grüsch 1812 als letzte Gemeinden West- und Mitteleuropas",
+  "MacTutor History of Mathematics (St Andrews), „Christopher Clavius“ (Strick) – Kommission unter Aloysius Lilius, Clavius als Hauptautor und Verteidiger; Bulle Inter gravissimas 24.2.1582; auf den 4. folgte der 15. Oktober 1582; Nicäa 325: Frühlingsanfang 21. März",
+  "swissinfo.ch, „Time is money: why the Swiss switched calendars“ – Graubünden erklärte den Gregorianischen Kalender im Mai 1811 für allein gültig; Schiers, Grüsch und Avers widersetzten sich (Avers bis 7.1.1812)",
+  "Wikipedia, „Gregorian calendar“ – Donnerstag 4. / Freitag 15. Oktober 1582; Julianisch 365,25 Tage (1 Tag in ca. 128 Jahren), Gregorianisch 365,2425 Tage (1 Tag in ca. 3030 Jahren); Frühlingsanfang 1582 am 10./11. März"
+ ]
+}
