@@ -1,0 +1,208 @@
+{
+ "slug": "gauss-ceres",
+ "date": "2026-12-31",
+ "thema": "Gauss findet den verlorenen Zwergplaneten Ceres wieder (Piazzi entdeckt Ceres am 1. Januar 1801; Wiederfund im Dezember 1801 dank Gauss' Bahnberechnung)",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Wie findest du einen Planeten, den niemand mehr sehen kann?",
+   "en": "How do you find a planet that nobody can see anymore?"
+  },
+  {
+   "id": "neujahr",
+   "de": "Am Neujahrstag 1801 entdeckte Giuseppe Piazzi in Palermo einen neuen Lichtpunkt am Himmel.",
+   "en": "On New Year's Day 1801, Giuseppe Piazzi spotted a new point of light in the sky above Palermo."
+  },
+  {
+   "id": "ceres",
+   "de": "Er nannte ihn Ceres und verfolgte ihn sechs Wochen lang.",
+   "en": "He named it Ceres and followed it for six weeks."
+  },
+  {
+   "id": "weg",
+   "de": "Dann verschwand Ceres im Glanz der Sonne. Weg!",
+   "en": "Then Ceres vanished into the glare of the Sun. Gone!"
+  },
+  {
+   "id": "suche",
+   "de": "Die Astronomen suchten monatelang. Doch wo genau sollten sie hinschauen?",
+   "en": "Astronomers searched for months. But where exactly should they look?"
+  },
+  {
+   "id": "gauss",
+   "de": "Da setzte sich ein Vierundzwanzigjähriger hin: Carl Friedrich Gauss.",
+   "en": "That's when a twenty-four-year-old sat down to work: Carl Friedrich Gauss."
+  },
+  {
+   "id": "rechnen",
+   "de": "Aus nur drei Beobachtungen berechnete er die ganze Umlaufbahn – und wo Ceres jetzt sein musste.",
+   "en": "From just three observations, he worked out the whole orbit – and where Ceres had to be now."
+  },
+  {
+   "id": "fund",
+   "de": "Im Dezember 1801 richteten Zach und Olbers ihre Fernrohre dorthin. Da war sie! Fast genau dort, wo Gauss es vorhergesagt hatte.",
+   "en": "In December 1801, Zach and Olbers pointed their telescopes there. There it was! Almost exactly where Gauss had predicted."
+  },
+  {
+   "id": "funfact",
+   "de": "Übrigens: Ceres galt damals als Planet. Heute ist sie ein Zwergplanet – wie Pluto.",
+   "en": "Fun fact: back then, Ceres counted as a planet. Today it's a dwarf planet – just like Pluto."
+  }
+ ],
+ "say": {
+  "de": {
+   "1801": "achtzehnhunderteins",
+   "Giuseppe": "Dschuseppe",
+   "Piazzi": "Pjattsi",
+   "Gauss": "Gauß",
+   "Ceres": "Zeres"
+  },
+  "en": {
+   "1801": "eighteen oh one",
+   "Giuseppe": "Jooseppay",
+   "Piazzi": "Pyahtsee",
+   "Gauss": "Gowss",
+   "Zach": "Tsahk"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Wie findest du einen Planeten, den niemand mehr sehen kann?",
+   "ort": "Palermo, 1. Januar 1801",
+   "neu": "neu?",
+   "piazzi": "Giuseppe Piazzi",
+   "titel3": "Ceres",
+   "wochen": "6 Wochen",
+   "daten": "1. Januar – 11. Februar 1801",
+   "titel4": "Februar 1801",
+   "sonne": "Sonne",
+   "weg": "Weg!",
+   "titel5": "Monatelange Suche",
+   "wo": "Wo?",
+   "titel6": "Carl Friedrich Gauss",
+   "alter": "24 Jahre alt",
+   "titel7": "Die Rechnung",
+   "beob": "3 Beobachtungen",
+   "bahn": "Umlaufbahn",
+   "jetzt": "Ceres jetzt?",
+   "titel8": "Dezember 1801",
+   "zach": "Zach",
+   "olbers": "Olbers",
+   "vorher": "Vorhersage",
+   "gefunden": "Gefunden!",
+   "titel9": "Übrigens",
+   "p1": "1801: Planet",
+   "p2": "2006: Zwergplanet",
+   "ceresL": "Ceres",
+   "plutoL": "Pluto",
+   "quelle": "Quellen: MacTutor St Andrews · NASA JPL · Rutgers (Weiss)",
+   "kw": {
+    "niemand": "niemand",
+    "lichtpunkt": "Lichtpunkt",
+    "ceres": "Ceres",
+    "wochen": "sechs Wochen",
+    "sonne": "Sonne",
+    "weg": "Weg!",
+    "suchten": "suchten",
+    "wo": "wo genau",
+    "jahre": "Vierundzwanzig",
+    "gauss": "Carl Friedrich",
+    "drei": "drei",
+    "bahn": "Umlaufbahn",
+    "jetzt": "jetzt",
+    "da": "Da war",
+    "genau": "Fast genau",
+    "planet": "Planet.",
+    "zwerg": "Zwergplanet",
+    "pluto": "Pluto"
+   }
+  },
+  "en": {
+   "hook": "How do you find a planet that nobody can see anymore?",
+   "ort": "Palermo, January 1, 1801",
+   "neu": "new?",
+   "piazzi": "Giuseppe Piazzi",
+   "titel3": "Ceres",
+   "wochen": "6 weeks",
+   "daten": "January 1 – February 11, 1801",
+   "titel4": "February 1801",
+   "sonne": "Sun",
+   "weg": "Gone!",
+   "titel5": "Months of searching",
+   "wo": "Where?",
+   "titel6": "Carl Friedrich Gauss",
+   "alter": "24 years old",
+   "titel7": "The calculation",
+   "beob": "3 observations",
+   "bahn": "orbit",
+   "jetzt": "Ceres now?",
+   "titel8": "December 1801",
+   "zach": "Zach",
+   "olbers": "Olbers",
+   "vorher": "prediction",
+   "gefunden": "Found it!",
+   "titel9": "Fun fact",
+   "p1": "1801: planet",
+   "p2": "2006: dwarf planet",
+   "ceresL": "Ceres",
+   "plutoL": "Pluto",
+   "quelle": "Sources: MacTutor St Andrews · NASA JPL · Rutgers (Weiss)",
+   "kw": {
+    "niemand": "nobody",
+    "lichtpunkt": "point of light",
+    "ceres": "Ceres",
+    "wochen": "six weeks",
+    "sonne": "Sun",
+    "weg": "Gone!",
+    "suchten": "searched",
+    "wo": "where exactly",
+    "jahre": "twenty-four",
+    "gauss": "Carl Friedrich",
+    "drei": "three",
+    "bahn": "orbit",
+    "jetzt": "now.",
+    "da": "There it was",
+    "genau": "Almost exactly",
+    "planet": "planet.",
+    "zwerg": "dwarf planet",
+    "pluto": "Pluto"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Gauss findet einen verlorenen Planeten – mit Mathe",
+   "description": "Am Neujahrstag 1801 entdeckte Giuseppe Piazzi in Palermo die Ceres – und verlor sie nach sechs Wochen im Glanz der Sonne. Der 24-jährige Carl Friedrich Gauss berechnete aus nur drei Beobachtungen ihre Bahn. Im Dezember 1801 tauchte Ceres genau dort wieder auf.",
+   "tags": [
+    "Gauss",
+    "Ceres",
+    "Piazzi",
+    "Astronomie",
+    "Umlaufbahn",
+    "Zwergplanet",
+    "Geschichte der Mathematik",
+    "Mathematik"
+   ]
+  },
+  "en": {
+   "title": "How Gauss found a lost planet with math",
+   "description": "On New Year's Day 1801, Giuseppe Piazzi discovered Ceres in Palermo – then lost it in the Sun's glare six weeks later. Twenty-four-year-old Carl Friedrich Gauss worked out its orbit from just three observations, and in December 1801 Ceres reappeared right where he said it would.",
+   "tags": [
+    "Gauss",
+    "Ceres",
+    "Piazzi",
+    "astronomy",
+    "orbit",
+    "dwarf planet",
+    "history of math",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "MacTutor History of Mathematics (St Andrews), „The Missing Planet“ – Piazzi entdeckt Ceres am 1.1.1801 in Palermo, verliert sie im Februar 1801 nahe der Sonne; Gauss nutzt drei Beobachtungen; von Zach findet Ceres am 7.12.1801 nahe der vorhergesagten Position",
+  "MacTutor (St Andrews), Kurzbiografie Giuseppe Piazzi – letzte Beobachtung 11.2.1801; von Zach und Olbers finden Ceres am 31.12.1801 nahe der Gauss-Position",
+  "NASA JPL (2016), „Ceres: Keeping Well-Guarded Secrets for 215 Years“ – Gauss damals 24; von Zach sieht Ceres am 7.12.1801 wieder; 2006 Zwergplanet (IAU)",
+  "B. Weiss, „Gauss and Ceres“ (Rutgers University, History of Mathematics) – 41 Tage beobachtet; Gauss nutzt zunächst drei Beobachtungen (1.1., 21.1., 11.2.1801)"
+ ]
+}
