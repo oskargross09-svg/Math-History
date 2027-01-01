@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2027-01-01_bernoulli-brachistochrone.json
+run: 20270101T005147
+Fertig: https://youtu.be/ZWC5dGSA4MA
+Status: private
+VIDEO_ID=ZWC5dGSA4MA
+Veröffentlichung geplant: 2027-01-01T21:00:00Z
+rc=0
