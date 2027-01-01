@@ -1,0 +1,213 @@
+{
+ "slug": "bernoulli-brachistochrone",
+ "date": "2027-01-01",
+ "thema": "Das Brachistochrone-Problem: Johann Bernoulli fordert Europa heraus (Juni 1696, Neujahrs-Programma 1697) – Newton löst es in einer Nacht, die Antwort ist die Zykloide",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Wie kann ein Umweg schneller sein als der kürzeste Weg?",
+   "en": "How can a detour be faster than the shortest path?"
+  },
+  {
+   "id": "aufgabe",
+   "de": "Im Juni 1696 stellte der Basler Johann Bernoulli ganz Europa eine Aufgabe.",
+   "en": "In June 1696, Johann Bernoulli from Basel set all of Europe a challenge."
+  },
+  {
+   "id": "kugel",
+   "de": "Eine Kugel rollt von A nach B. Welche Bahn ist die schnellste?",
+   "en": "A ball rolls from A to B. Which track is the fastest?"
+  },
+  {
+   "id": "neujahr",
+   "de": "An Neujahr 1697 schickte er die Aufgabe noch einmal herum – bis nach England.",
+   "en": "On New Year's Day 1697, he sent the challenge out again – all the way to England."
+  },
+  {
+   "id": "newton",
+   "de": "Isaac Newton fand sie, als er müde von der königlichen Münze heimkam.",
+   "en": "Isaac Newton found it waiting when he came home, exhausted, from the Royal Mint."
+  },
+  {
+   "id": "nacht",
+   "de": "Laut seiner Nichte ging er nicht schlafen, bis er die Lösung hatte – um vier Uhr morgens.",
+   "en": "According to his niece, he didn't go to bed until he had solved it – at four in the morning."
+  },
+  {
+   "id": "zykloide",
+   "de": "Die Antwort: eine Zykloide. Die Kurve, die ein Punkt auf einem rollenden Rad zeichnet.",
+   "en": "The answer: a cycloid. The curve traced by a point on a rolling wheel."
+  },
+  {
+   "id": "loewe",
+   "de": "Newtons Lösung erschien ohne Namen. Doch Bernoulli schrieb: Man erkennt den Löwen an der Klaue.",
+   "en": "Newton's solution appeared without his name. But Bernoulli wrote: you can tell the lion by its claw."
+  },
+  {
+   "id": "funfact",
+   "de": "Übrigens: Auf dieser Kurve kommen Kugeln gleichzeitig unten an, egal wo sie starten.",
+   "en": "Fun fact: on this curve, balls reach the bottom at the same time, no matter where they start."
+  }
+ ],
+ "say": {
+  "de": {
+   "1696": "sechzehnhundertsechsundneunzig",
+   "1697": "sechzehnhundertsiebenundneunzig",
+   "Johann Bernoulli": "Johann Bernulli",
+   "Bernoulli": "Bernulli",
+   "Isaac Newton": "Eisek Njuten",
+   "Newtons": "Njutens"
+  },
+  "en": {
+   "1696": "sixteen ninety-six",
+   "1697": "sixteen ninety-seven",
+   "Johann": "Yo-hahn",
+   "Bernoulli": "Ber-noo-lee",
+   "Basel": "Bahzel"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Wie kann ein Umweg schneller sein als der kürzeste Weg?",
+   "titel2": "Juni 1696",
+   "johann": "Johann Bernoulli",
+   "basel": "aus Basel",
+   "acta": "Acta Eruditorum",
+   "europa": "an ganz Europa",
+   "titel3": "Die Aufgabe",
+   "a": "A",
+   "b": "B",
+   "frage": "Welche Bahn ist am schnellsten?",
+   "titel4": "Neujahr 1697",
+   "england": "England",
+   "titel5": "London, Januar 1697",
+   "newton": "Isaac Newton",
+   "muenze": "Königliche Münze",
+   "titel6": "Eine lange Nacht",
+   "abends": "16 Uhr",
+   "morgens": "4 Uhr morgens",
+   "titel7": "Zykloide",
+   "rad": "rollendes Rad",
+   "titel8": "Ohne Namen",
+   "autor": "Autor: ?",
+   "latein": "„ex ungue leonem“",
+   "loewe": "den Löwen an der Klaue",
+   "titel9": "Übrigens",
+   "gleich": "gleichzeitig!",
+   "quelle": "Quellen: MacTutor St Andrews · Purdue University · Wikipedia",
+   "kw": {
+    "umweg": "Umweg",
+    "kurz": "kürzeste",
+    "basel": "Basler",
+    "europa": "Europa",
+    "aufgabe": "Aufgabe.",
+    "kugel": "Kugel",
+    "schnell": "schnellste",
+    "neujahr": "Neujahr",
+    "england": "England",
+    "newton": "Isaac Newton",
+    "muede": "müde",
+    "muenze": "Münze",
+    "nichte": "Nichte",
+    "loesung": "Lösung",
+    "vier": "vier Uhr",
+    "zykl": "Zykloide",
+    "rad": "Rad",
+    "namen": "ohne Namen",
+    "loewe": "Löwen",
+    "klaue": "Klaue",
+    "gleich": "gleichzeitig",
+    "egal": "egal"
+   }
+  },
+  "en": {
+   "hook": "How can a detour be faster than the shortest path?",
+   "titel2": "June 1696",
+   "johann": "Johann Bernoulli",
+   "basel": "from Basel",
+   "acta": "Acta Eruditorum",
+   "europa": "to all of Europe",
+   "titel3": "The challenge",
+   "a": "A",
+   "b": "B",
+   "frage": "Which track is the fastest?",
+   "titel4": "New Year 1697",
+   "england": "England",
+   "titel5": "London, January 1697",
+   "newton": "Isaac Newton",
+   "muenze": "Royal Mint",
+   "titel6": "A long night",
+   "abends": "4 p.m.",
+   "morgens": "4 a.m.",
+   "titel7": "Cycloid",
+   "rad": "rolling wheel",
+   "titel8": "No name",
+   "autor": "Author: ?",
+   "latein": "“ex ungue leonem”",
+   "loewe": "the lion by its claw",
+   "titel9": "Fun fact",
+   "gleich": "same time!",
+   "quelle": "Sources: MacTutor St Andrews · Purdue University · Wikipedia",
+   "kw": {
+    "umweg": "detour",
+    "kurz": "shortest",
+    "basel": "Basel",
+    "europa": "Europe",
+    "aufgabe": "challenge.",
+    "kugel": "ball",
+    "schnell": "fastest",
+    "neujahr": "New Year",
+    "england": "England",
+    "newton": "Isaac Newton",
+    "muede": "exhausted",
+    "muenze": "Royal Mint",
+    "nichte": "niece",
+    "loesung": "solved",
+    "vier": "four in the morning",
+    "zykl": "cycloid",
+    "rad": "wheel",
+    "namen": "without his name",
+    "loewe": "lion",
+    "klaue": "claw",
+    "gleich": "same time",
+    "egal": "no matter"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Newton löst Bernoullis Rätsel in einer Nacht",
+   "description": "Im Juni 1696 fragte der Basler Johann Bernoulli: Auf welcher Bahn rollt eine Kugel am schnellsten von A nach B? Isaac Newton bekam die Aufgabe Anfang 1697 und hatte laut seiner Nichte bis vier Uhr morgens die Lösung – die Zykloide. Seine Lösung erschien ohne Namen, doch Bernoulli erkannte den Löwen an der Klaue.",
+   "tags": [
+    "Brachistochrone",
+    "Bernoulli",
+    "Newton",
+    "Zykloide",
+    "Basel",
+    "Physik",
+    "Geschichte der Mathematik",
+    "Mathematik"
+   ]
+  },
+  "en": {
+   "title": "Newton solved Bernoulli's puzzle in a single night",
+   "description": "In June 1696, Johann Bernoulli of Basel asked: along which track does a ball roll fastest from A to B? Isaac Newton got the challenge in early 1697 and, according to his niece, had the answer by four in the morning – the cycloid. His solution appeared anonymously, but Bernoulli recognized the lion by its claw.",
+   "tags": [
+    "brachistochrone",
+    "Bernoulli",
+    "Newton",
+    "cycloid",
+    "physics",
+    "calculus of variations",
+    "history of math",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "MacTutor History of Mathematics (St Andrews), „The brachistochrone problem“ – Johann Bernoulli stellt die Aufgabe im Juni 1696 in den Acta Eruditorum; Leibniz rät zu längerer Frist; Newton löst sie laut Conduitt an einem Abend nach der Rückkehr von der Royal Mint („did not sleep till he had solved it, which was by four in the morning“); anonym in den Philosophical Transactions; Lösung: Zykloide",
+  "MacTutor (St Andrews), „26th January“ – Newton erhält 1697 Bernoullis Brachistochrone-Aufgabe",
+  "A. Eremenko, „Bernoulli's challenge“ (Purdue University) – Newton erhält die Aufgabe im Januar 1697 aus Frankreich und schickt die Lösung am nächsten Tag an Montague",
+  "Wikipedia, „Brachistochrone curve“ – gedrucktes Programma vom 1. Januar 1697 (gregorianisch) mit Fristverlängerung bis Ostern; Bericht der Nichte Catherine Conduitt; Bernoulli an Basnage (30. März 1697): „ex ungue Leonem“; Brachistochrone und Tautochrone sind beide Zykloiden"
+ ]
+}
