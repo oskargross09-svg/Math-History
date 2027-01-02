@@ -1,0 +1,224 @@
+{
+ "slug": "pascal-rechenmaschine",
+ "date": "2027-01-02",
+ "thema": "Blaise Pascal baut mit 19 eine Rechenmaschine für seinen Vater, den Steuerbeamten in Rouen (ab Ende 1642; Pascaline 1645, königliches Privileg 1649)",
+ "beats": [
+  {
+   "id": "hook",
+   "de": "Was machst du, wenn dein Vater in Zahlen ertrinkt?",
+   "en": "What do you do when your dad is drowning in numbers?"
+  },
+  {
+   "id": "rouen",
+   "de": "Ab 1640 treibt Étienne Pascal in Rouen für den König Steuern ein.",
+   "en": "From 1640, Étienne Pascal collected taxes for the king in Rouen."
+  },
+  {
+   "id": "rechnen",
+   "de": "Dafür rechnet er endlose Zahlenkolonnen – alles von Hand.",
+   "en": "That meant endless columns of sums – all by hand."
+  },
+  {
+   "id": "idee",
+   "de": "Sein Sohn Blaise ist neunzehn und hat eine Idee: Das soll eine Maschine erledigen!",
+   "en": "His son Blaise, just nineteen, had an idea: let a machine do it!"
+  },
+  {
+   "id": "raeder",
+   "de": "Er baut Räder mit Ziffern. Dreht sich eins über die Neun, schubst es das nächste Rad weiter.",
+   "en": "He built wheels with digits. When one turns past nine, it nudges the next wheel along."
+  },
+  {
+   "id": "geld",
+   "de": "Extra knifflig war das Geld: Ein Livre hatte zwanzig Sols, ein Sol zwölf Deniers.",
+   "en": "Extra tricky: the money. A livre had twenty sols, and a sol twelve deniers."
+  },
+  {
+   "id": "modelle",
+   "de": "Rund fünfzig Modelle später, 1645, war seine Pascaline fertig.",
+   "en": "About fifty models later, in 1645, his Pascaline was ready."
+  },
+  {
+   "id": "koenig",
+   "de": "1649 gab ihm der König sogar das alleinige Recht darauf. Verkauft hat er trotzdem nur wenige.",
+   "en": "In 1649, the king even gave him the sole right to build it. Still, he sold only a few."
+  },
+  {
+   "id": "funfact",
+   "de": "Übrigens: Eine Programmiersprache heisst nach ihm – erfunden an der ETH Zürich.",
+   "en": "Fun fact: a programming language is named after him – created at ETH Zurich."
+  }
+ ],
+ "say": {
+  "de": {
+   "1640": "sechzehnhundertvierzig",
+   "1645": "sechzehnhundertfünfundvierzig",
+   "1649": "sechzehnhundertneunundvierzig",
+   "Étienne": "Etjenn",
+   "Pascaline": "Paskalien",
+   "Pascal": "Paskall",
+   "Blaise": "Bläs",
+   "Rouen": "Ruang",
+   "Livre": "Liewre",
+   "Deniers": "Denjehs",
+   "ETH": "E Te Ha",
+   "heisst": "heißt"
+  },
+  "en": {
+   "1640": "sixteen forty",
+   "1645": "sixteen forty-five",
+   "1649": "sixteen forty-nine",
+   "Étienne": "Ay-tyen",
+   "Rouen": "Roo-ahn",
+   "Blaise": "Blaze",
+   "Pascaline": "Pascaleen",
+   "livre": "leevruh",
+   "deniers": "den-yays",
+   "ETH": "E T H"
+  }
+ },
+ "text": {
+  "de": {
+   "hook": "Was machst du, wenn dein Vater in Zahlen ertrinkt?",
+   "titel2": "Rouen, 1640",
+   "etienne": "Étienne Pascal",
+   "steuern": "Steuern",
+   "koenig": "für den König",
+   "titel3": "Alles von Hand",
+   "titel4": "Die Idee",
+   "blaise": "Blaise, 19",
+   "titel5": "Räder mit Ziffern",
+   "plus": "+1",
+   "titel6": "Extra knifflig: Geld",
+   "livre": "1 Livre = 20 Sols",
+   "sol": "1 Sol = 12 Deniers",
+   "titel7": "1645",
+   "anzahl": "≈ 50 Modelle",
+   "name": "Pascaline",
+   "titel8": "1649",
+   "privileg": "Königliches Privileg",
+   "wenige": "nur wenige verkauft",
+   "titel9": "Übrigens",
+   "sprache": "Pascal (1970)",
+   "eth": "ETH Zürich",
+   "quelle": "Quellen: MacTutor St Andrews · DSB · Arithmeum Bonn",
+   "kw": {
+    "vater": "Vater",
+    "zahlen": "Zahlen",
+    "ertrinkt": "ertrinkt",
+    "etienne": "Étienne Pascal",
+    "rouen": "Rouen",
+    "koenig": "König",
+    "steuern": "Steuern",
+    "endlos": "endlose",
+    "hand": "von Hand",
+    "blaise": "Blaise",
+    "idee": "Idee",
+    "maschine": "Maschine",
+    "raeder": "Räder",
+    "neun": "Neun",
+    "schubst": "schubst",
+    "geld": "Geld",
+    "livre": "Livre",
+    "sol": "ein Sol",
+    "modelle": "Modelle",
+    "pascaline": "Pascaline",
+    "fertig": "fertig",
+    "recht": "Recht",
+    "verkauft": "Verkauft",
+    "wenige": "wenige",
+    "sprache": "Programmiersprache",
+    "eth": "ETH"
+   }
+  },
+  "en": {
+   "hook": "What do you do when your dad is drowning in numbers?",
+   "titel2": "Rouen, 1640",
+   "etienne": "Étienne Pascal",
+   "steuern": "Taxes",
+   "koenig": "for the king",
+   "titel3": "All by hand",
+   "titel4": "The idea",
+   "blaise": "Blaise, 19",
+   "titel5": "Wheels with digits",
+   "plus": "+1",
+   "titel6": "Extra tricky: money",
+   "livre": "1 livre = 20 sols",
+   "sol": "1 sol = 12 deniers",
+   "titel7": "1645",
+   "anzahl": "≈ 50 models",
+   "name": "Pascaline",
+   "titel8": "1649",
+   "privileg": "Royal privilege",
+   "wenige": "only a few sold",
+   "titel9": "Fun fact",
+   "sprache": "Pascal (1970)",
+   "eth": "ETH Zurich",
+   "quelle": "Sources: MacTutor St Andrews · DSB · Arithmeum Bonn",
+   "kw": {
+    "vater": "dad",
+    "zahlen": "numbers",
+    "ertrinkt": "drowning",
+    "etienne": "Étienne Pascal",
+    "rouen": "Rouen",
+    "koenig": "king",
+    "steuern": "taxes",
+    "endlos": "endless",
+    "hand": "by hand",
+    "blaise": "Blaise",
+    "idee": "idea",
+    "maschine": "machine",
+    "raeder": "wheels",
+    "neun": "nine",
+    "schubst": "nudges",
+    "geld": "money",
+    "livre": "livre",
+    "sol": "a sol",
+    "modelle": "models",
+    "pascaline": "Pascaline",
+    "fertig": "ready",
+    "recht": "sole right",
+    "verkauft": "sold",
+    "wenige": "only a few",
+    "sprache": "programming language",
+    "eth": "ETH"
+   }
+  }
+ },
+ "meta": {
+  "de": {
+   "title": "Mit 19 baute Pascal eine Rechenmaschine für seinen Vater",
+   "description": "Étienne Pascal trieb ab 1640 in Rouen Steuern für den König ein – und rechnete alles von Hand. Sein Sohn Blaise begann mit neunzehn, eine Rechenmaschine zu bauen, und hatte 1645 nach rund fünfzig Modellen die Pascaline fertig. 1649 bekam er vom König das alleinige Recht darauf, verkauft hat er aber nur wenige.",
+   "tags": [
+    "Pascal",
+    "Pascaline",
+    "Rechenmaschine",
+    "Blaise Pascal",
+    "Erfindung",
+    "Informatik",
+    "Geschichte der Mathematik",
+    "Mathematik"
+   ]
+  },
+  "en": {
+   "title": "At 19, Pascal built a calculator to help his tax-collector dad",
+   "description": "From 1640, Étienne Pascal collected taxes for the king in Rouen – doing every sum by hand. His son Blaise started building a calculating machine at nineteen and, after about fifty models, finished the Pascaline in 1645. In 1649 the king gave him the sole right to make it, but he sold only a few.",
+   "tags": [
+    "Pascal",
+    "Pascaline",
+    "mechanical calculator",
+    "Blaise Pascal",
+    "invention",
+    "computer history",
+    "history of math",
+    "math history"
+   ]
+  }
+ },
+ "quellen": [
+  "MacTutor History of Mathematics (St Andrews), „Blaise Pascal“ – Familie zieht im Dezember 1639 nach Rouen, Étienne Steuerbeamter für die Obernormandie; Maschine als Hilfe für den Vater, Arbeit 1642–1645; 20 Sols pro Livre, 12 Deniers pro Sol; wenige verkauft",
+  "Dictionary of Scientific Biography (via MacTutor), „Pascal, Blaise“ – Beginn Ende 1642, Étienne seit 1640 königlicher Steuerbeamter in Rouen; über fünfzig verschiedene Modelle; endgültiges Modell 1645, Widmung an Kanzler Séguier; königliches Privileg vom 22. Mai 1649",
+  "Arithmeum, Universität Bonn, „Blaise Pascal's calculating machine“ – erfunden in Rouen mit 19 Jahren für den Vater, einen Steuerbeamten in der Normandie; Zehnerübertrag über alle Stellen",
+  "IEEE Computer Society, „Niklaus Wirth“ / Hackaday (2024) – Wirth entwickelte die Sprache Pascal 1968–1970 an der ETH Zürich, benannt nach Blaise Pascal"
+ ]
+}
